@@ -40,7 +40,7 @@ function dollar(s: Story) {
 
 // ---------- change the invoice
 function lab() {
-  let call: ReturnType<typeof caller> | null = null, change: Change = { ...asAgreed }, answers: Record<string, Decision> = {}, turn = 0
+  let call: ReturnType<typeof caller> | null = null, change: Change = { ...asAgreed }, sent: Change = change, answers: Record<string, Decision> = {}, turn = 0
   const form = $('bill'), out = $('out')
   const num = (id: string, value: string, step: string) => el('input', { id, type: 'number', value, step, min: '0', inputMode: 'decimal' })
   const price = num('f-price', '18.50', '0.01'), count = num('f-count', '48', '6'), bank = el('input', { id: 'f-bank', type: 'text', value: asAgreed.bank, spellcheck: false, maxLength: 30 }), twice = el('input', { type: 'checkbox', id: 'f-twice' })
@@ -58,11 +58,11 @@ function lab() {
     if (!call) { out.replaceChildren(el('p', {}, 'Bringing Postgres to your browser, about 5 MB. Only the first time.')); const w = new Worker('lab-worker.js', { type: 'module' }); call = caller(w as any); w.onerror = () => out.replaceChildren(el('p', {}, 'This browser could not start the engine. The recorded parts of the page still work.')) }
     try {
       clean ??= await call<LabResult>('run', asAgreed, {})
-      const r = await call<LabResult>('run', change, answers)
-      if (mine === turn) draw(r)
+      const r = await call<LabResult>('run', sent, answers)
+      if (mine === turn) draw(r, sent)
     } catch (e) { out.replaceChildren(el('p', {}, `The engine stopped: ${(e as Error).message}`)) } finally { send.disabled = false }
   }
-  const draw = (r: LabResult) => {
+  const draw = (r: LabResult, change: Change) => {
     const kids: Node[] = [], bills = r.bills.filter(b => b.doc.startsWith('INVOICE'))
     if (r.waiting) {
       const second = r.waiting.doc === 'INVOICE-2', newBank = r.waiting.findings.some(f => f.includes('account')), full = change.price * change.count
@@ -83,7 +83,7 @@ function lab() {
     kids.push(el('p', { class: 'fact' }, `Your version ran ${r.waiting ? 'up to this question' : 'from the invoice to the last payment'} in ${(r.ms / 1000).toFixed(1)} s: ${r.entries} entries in the books, ${r.balanced ? 'balanced to the cent' : 'NOT balanced'}. The page itself is read by a saved answer with your changes put in.`))
     out.replaceChildren(...kids)
   }
-  form.addEventListener('submit', e => { e.preventDefault(); read(); answers = {}; void run() })
+  form.addEventListener('submit', e => { e.preventDefault(); read(); sent = change; answers = {}; void run() })
   out.append(el('h3', {}, 'Try this first'), el('p', {}, 'Raise the price to 21.00 and send it. Then try another bank account.'))
 }
 
@@ -149,7 +149,7 @@ function exam(s: Story) {
     $('exam-note').textContent = `The bills asked for ${whole(x.billed)}. We owed ${whole(x.owed)}. If a person had accepted every suggestion, the company would have paid ${whole(x.overpaid)} too much and ${whole(x.underpaid)} too little. The same model with all the papers in one prompt and nobody checking got ${a.right} of ${a.papers} amounts right${a.right === a.papers ? '' : `, and was off by ${whole(a.overpaid + a.underpaid)} in total`}. ${a.right / a.papers > 0.95 ? 'So the amount is not the hard part. The rest of the system finds those papers, pays each bill once, keeps the books and corrects the old orders.' : 'That is why code works out the amounts here.'}`
   }
   const b = s.scans?.before?.system, f = s.scans?.fresh?.system
-  if (b && f) $('scans').textContent = `Then we damaged every page the way a bad scan does: letters in place of digits, lost characters, stains. The first version paid nothing wrong, but it stopped ${b.falseStops.length} of ${b.goodPapers} good bills. Now a damaged number counts only when what is left of it fits and the page still adds up. On a new damaged quarter it stopped ${f.caught} of ${f.mistakes} wrong bills and ${f.falseStops.length} of ${f.goodPapers} good ones, and paid ${whole(f.overpaid)} too much.`
+  if (b && f) $('scans').textContent = `Then we damaged every page the way a bad scan does: letters in place of digits, lost characters, stains. The first version paid nothing wrong, but it stopped ${b.falseStops.length} of ${b.goodPapers} good bills. Now a damaged number counts only when what is left of it fits and the page still adds up. On a new damaged quarter it stopped ${f.caught} of ${f.mistakes} wrong bills and ${f.falseStops.length} of ${f.goodPapers} good ones, and paid ${whole(f.overpaid)} too much and ${whole(f.underpaid)} too little.`
   $('cases').replaceChildren(...s.cases.map((c: CaseStory) => {
     const sheet = el('div', { class: 'paper' }); paper(sheet, c.lines, c.at, c.kind)
     return el('details', {}, el('summary', {}, el('span', {}, c.from), el('span', { class: 'f' }, c.findings[0]! + (c.findings.length > 1 ? ` And ${c.findings.length - 1} more.` : '')), el('span', { class: `act${c.ok ? '' : ' bad'}` }, c.said ? ACT[c.said]! : 'Not read')),

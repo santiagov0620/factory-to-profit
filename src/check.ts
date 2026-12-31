@@ -69,7 +69,8 @@ export function checkInvoice(r: InvoiceReading, f: InvoiceFacts): Checked {
   if (f.earlier) add('repeated', `${f.earlier} already bills order ${po.id}.`)
   if (c !== po.currency) add('currency', `The order is in ${po.currency} and the invoice is in ${c}.`)
   if (!looksLike(r.bank, po.bank)) add('bank account', `The invoice asks for payment to ${r.bank}. The account we have on file is ${po.bank}.`)
-  for (const x of r.lines) {
+  for (const [i, x] of r.lines.entries()) {
+    if (x.sku && r.lines.findIndex(y => y.sku === x.sku) < i) add('repeated', `${nameOf(x.sku)} is billed on more than one line.`, x.at)
     const amount = cents(x.amount), units = x.count * (x.unit === 'dozen' ? 12 : x.unit === 'carton' ? x.per_carton! : 1), o = po.lines.find(l => l.sku === x.sku)
     if (!o) { add('unknown item', `"${x.text}" is not on order ${po.id}. It costs ${show(amount, c)}.`, x.at); parts.billed['?'] = (parts.billed['?'] ?? 0) + amount; continue }
     parts.billed[o.sku] = (parts.billed[o.sku] ?? 0) + amount
@@ -90,14 +91,16 @@ export interface FreightFacts { shipment: { id: string; size: string; quote: { l
 export function checkFreight(r: FreightReading, f: FreightFacts): Checked {
   const billed = cents(r.total), findings: Finding[] = []
   if (!f.shipment) return { findings: [{ code: 'not ours', text: `We never booked shipment ${r.shipment}.` }], billed, matched: 0, currency: 'USD', date: r.date, atRisk: billed, parts: { billed: {}, matched: {} } }
-  const quote = f.shipment.quote, size = new RegExp(`\\s*${clean(r.size)}$`)
+  const used = new Set<object>(), quote = f.shipment.quote, size = new RegExp(`\\s*${clean(r.size)}$`)
   const name = (s: string) => clean(s).replace(size, '').replace(new RegExp(`${clean(f.shipment!.size)}$`), '')
   if (f.earlier) findings.push({ code: 'repeated', text: `${f.earlier} already bills shipment ${r.shipment}.` })
   if (!near(r.size, f.shipment.size)) findings.push({ code: 'size', text: `We booked ${f.shipment.size} and the bill says ${r.size}.` })
   for (const x of r.charges) {
     const q = (quote.find(y => name(y.label) === name(x.label)) ?? quote.find(y => near(name(y.label), name(x.label)) || near(y.label, x.label))), amount = cents(x.amount)
     if (!q) findings.push({ code: 'extra charge', text: `"${x.label}" for ${show(amount)} was not in the quote.`, at: x.at })
+    else if (used.has(q)) findings.push({ code: 'repeated', text: `${q.label} is billed on more than one line.`, at: x.at })
     else if (q.amount !== amount) findings.push({ code: 'price', text: `${q.label}: quoted ${show(q.amount)}, billed ${show(amount)}.`, at: x.at })
+    if (q) used.add(q)
   }
   const lines = sum(r.charges.map(x => cents(x.amount)))
   if (lines !== billed) findings.push({ code: 'total', text: `The lines add up to ${show(lines)} and the total says ${show(billed)}.` })
@@ -111,7 +114,8 @@ export function checkCustoms(r: CustomsReading, f: CustomsFacts): Checked {
   if (!f.shipment) return { findings: [{ code: 'not ours', text: `We have no shipment ${r.shipment}.` }], billed, matched: 0, currency: 'USD', date: r.date, atRisk: billed, parts }
   if (f.earlier) findings.push({ code: 'repeated', text: `${f.earlier} already covers shipment ${r.shipment}.` })
   for (const [hs, value] of Object.entries(f.goods)) parts.matched[hs] = Math.round((value * f.rates[hs]!) / 10000)
-  for (const x of r.lines) {
+  for (const [i, x] of r.lines.entries()) {
+    if (r.lines.findIndex(y => y.code === x.code) < i) findings.push({ code: 'repeated', text: `Code ${x.code} is billed on more than one line.`, at: x.at })
     const bps = Math.round(Number(x.rate) * 100), value = cents(x.value)
     parts.billed[x.code] = cents(x.duty)
     if (!(x.code in f.goods)) { findings.push({ code: 'unknown item', text: `Nothing in this shipment has code ${x.code}.`, at: x.at }); continue }

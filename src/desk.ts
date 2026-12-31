@@ -28,12 +28,15 @@ export interface Decision { action: Action | 'book_fee' | 'wait' | 'keep_erp' | 
 export const decide = (db: Db, at: string, id: string, person: string, d: Decision) => db.tx(async q => {
   const [x] = await q.query('select * from exceptions where id = $1 for update', [id]), [who] = await q.query('select * from people where name = $1', [person])
   if (!x || !who) throw new Error('unknown case or person')
-  if (x.status !== 'open') throw new Error(`${id} was already decided`)
-  const pays = d.action === 'pay_billed' || d.action === 'pay_matched'
+  // A bill on hold is the one case that is decided twice: first hold it, later let it go.
+  const bill = x.run.startsWith('document/'), release = d.action === 'release'
+  if (release ? x.status !== 'decided' || x.decision.action !== 'hold' : x.status !== 'open') throw new Error(release ? `${id} is not on hold` : `${id} was already decided`)
+  if (bill && !['pay_billed', 'pay_matched', 'hold', 'reject', 'release'].includes(d.action)) throw new Error(`"${d.action}" is not an answer for a bill`)
+  const pays = d.action === 'pay_billed' || d.action === 'pay_matched' || release
   if (pays && x.at_risk > who.pay_limit) throw new Error(`${person} can decide up to ${who.pay_limit / 100} dollars and this case has ${x.at_risk / 100}`)
   const bank = x.findings.some((f: any) => f.code === 'bank account')
-  if (bank && (pays || d.action === 'release') && who.role !== 'owner') throw new Error('Only the owner can pay when the bank account changed')
+  if (bank && pays && who.role !== 'owner') throw new Error('Only the owner can pay when the bank account changed')
   await q.query(`update exceptions set status = 'decided', decision = $2 where id = $1`, [id, { ...d, by: person, at }])
   await log(q, at, person, `decided: ${d.action.replace('_', ' ')}`, x.ref, { case: id, note: d.note ?? null })
-  await signal(q, x.run, 'decision', { ...d, by: person })
+  await signal(q, x.run, release ? 'release' : 'decision', { ...d, by: person })
 })

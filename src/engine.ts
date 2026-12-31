@@ -122,7 +122,8 @@ export class Engine {
       } else if (e instanceof Busy) {
         const stuck = run.attempts + 1 >= RETRIES
         await db.query(`update runs set status = $3, wake_at = $4, attempts = attempts + 1, error = $5 where id = $1 and epoch = $2`, [run.id, run.epoch, stuck ? 'stuck' : 'waiting', plus(clock.now(), 0, 2 ** run.attempts), e.message])
-      } else throw e
+      } else if (e instanceof Crash) throw e
+      else await db.query(`update runs set status = 'stuck', wake_at = null, error = $3 where id = $1 and epoch = $2`, [run.id, run.epoch, String((e as Error).message)])
     }
   }
 }

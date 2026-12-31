@@ -248,7 +248,7 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
 }
 
 async function compare(q: Q, kind: DocKind, doc: string, ref: string, reading: Reading): Promise<Checked> {
-  const [twin] = await q.query(`select d.id, d.reading->>'number' as number from documents d, documents me where me.id = $1 and d.id <> me.id and d.kind = me.kind and d.ref = me.ref and d.status <> 'rejected' and (d.at, d.id) < (me.at, me.id) order by d.at limit 1`, [doc])
+  const [twin] = await q.query(`select d.id, d.reading->>'number' as number from documents d, documents me where me.id = $1 and d.id <> me.id and d.kind = me.kind and d.ref = me.ref and d.status <> 'rejected' and exists(select 1 from steps where run = 'document/' || d.id and name = 'compare') order by d.at limit 1`, [doc])
   const earlier = twin ? `${kind === 'invoice' ? 'Invoice' : 'Bill'} ${twin.number}` : null
   if (kind === 'invoice') {
     const r = reading as InvoiceReading, [po] = await q.query('select o.*, s.bank from purchase_orders o join suppliers s on s.id = o.factory where o.id = $1', [ref])

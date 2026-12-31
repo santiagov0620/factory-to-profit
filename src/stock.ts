@@ -15,9 +15,9 @@ export async function addLot(q: Q, lot: { id: string; sku: string; shipment: str
   await q.query(`insert into holdings(lot, lo, hi, state) values($1, 0, $2, 'stock')`, [lot.id, lot.units])
 }
 
-/** Sets one part of a lot's cost and moves the difference to whoever holds the units now. */
-export async function setCost(q: Q, entry: string, at: string, lot: string, kind: CostKind, total: number, estimate: boolean, doc: string | null) {
-  const [l] = await q.query('select l.units, coalesce(c.total, 0) as total from lots l left join lot_costs c on c.lot = l.id and c.kind = $2 where l.id = $1 for update of l', [lot, kind])
+/** Sets one part of a lot's cost and moves the difference to whoever holds the units now. A second real bill adds to the first: only an estimate is replaced. */
+export async function setCost(q: Q, entry: string, at: string, lot: string, kind: CostKind, amount: number, estimate: boolean, doc: string | null) {
+  const [l] = await q.query('select l.units, coalesce(c.total, 0) as total, c.estimate from lots l left join lot_costs c on c.lot = l.id and c.kind = $2 where l.id = $1 for update of l', [lot, kind]), total = !estimate && l!.estimate === false ? l!.total + amount : amount
   await q.query(`insert into lot_costs(lot, kind, total, estimate, doc) values($1, $2, $3, $4, $5)
     on conflict(lot, kind) do update set total = excluded.total, estimate = excluded.estimate, doc = excluded.doc`, [lot, kind, total, estimate, doc])
   if (total === l!.total) return
