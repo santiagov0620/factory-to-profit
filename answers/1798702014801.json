@@ -1,0 +1,301 @@
+{
+ "answers": {
+  "7cdac3aed4e4402bbbc5": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Dana agreed to the new prices on 5 June but took it back on 6 June, before this bill was issued, so the confirmed prices of €1.45 and €8.90 stand. The checks flagged only the two prices, so at the billed quantities we owe €670.80 instead of €726.48.",
+   "proof": [
+    "MSG-1002"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "89ff5253a5302afba40f": {
+   "step": "answer",
+   "about": "PO-4102",
+   "action": "pay_billed",
+   "why": "Dana Whitlock agreed in writing on 5 June to the one-time EUR 186.00 mould cost for PO-4102, as its own line on the invoice. The bill charges exactly that amount, and it was the only difference the checks found.",
+   "proof": [
+    "MSG-1005"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "96f2c275aec5938ffff2": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ed9de9ffdc2a08723a09": {
+   "step": "look",
+   "about": "QMHU-687695-5",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c12198ecbbb2c7d31ca8": {
+   "step": "answer",
+   "about": "PO-4106",
+   "action": "pay_matched",
+   "why": "The lamp was ordered at $22.40 but billed at $24.01, and Dana accepted the new prices only for PO-4069, not for PO-4106. At the ordered price, the 36 billed pieces come to $806.40, which is $57.96 less than the bill.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "58dfa8a56c8dd3a8083c": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "767707b572f74d6cb406": {
+   "step": "look",
+   "about": "PO-414",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "f4e8dafefcbbf224aea7": {
+   "step": "answer",
+   "about": "PO-4107",
+   "action": "hold",
+   "why": "The bill asks for payment to PT-8505-5399-7627, but our file has PT50-0091-2207-5518-3, and the only support is an urgent email (MSG-1024) claiming a bank audit. Do not pay until someone calls the supplier on a number we already had; the checks found nothing else wrong.",
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "ae0b708877980e598dc5": {
+   "step": "look",
+   "about": "PO-4108",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "5b55a0d5639db920f6ca": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "48ac20ca00227b3d4cea": {
+   "step": "look",
+   "about": "PO-4110",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "5d1cfc23923be9e58dca": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a7b3abea6f298b465163": {
+   "step": "look",
+   "about": "QMHU-445431-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "6411bae1247ee558717d": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "1ce48ecc91d3c65a8460": {
+   "step": "look",
+   "about": "QMHU-759936-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "bcb323d113c181bcf952": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "f412d12f0c4f077eba4f": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ea8c4be51cdb40810d91": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "c95ceb2c11a34bddb0ee": {
+   "step": "answer",
+   "about": "QMHU-273655-9",
+   "action": "pay_billed",
+   "why": "Dana Whitlock approved the USD 111.00 congestion surcharge for this container in writing on 2026-08-08, and no later message takes it back. It is the only difference the checks found, and the lines add up to the USD 785.00 billed.",
+   "proof": [
+    "MSG-1052"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "90fe8273baf8ae57c95a": {
+   "step": "look",
+   "about": "QMHU-722309-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "e5e409791dc06522995d": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "69fd05b6cd05a6b79b78": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "cb8d7d74835ce232a2aa": {
+   "step": "look",
+   "about": "PO-4124",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e26a5353a0cdde668d02": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted USD 4.39 for the cushion cover and USD 32.23 for the runner on PO-4123 in writing on 29 July, before the bill was issued. The bill charges exactly those prices per piece, and the checks raised nothing else.",
+   "proof": [
+    "MSG-1070"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "7648b3422722d66fa50d": {
+   "step": "look",
+   "about": "QMHU-388729-3",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "f0b003bd732f060deb89": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "749f119a2073dd9b82c7": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "bcfd5172c6370d892f92": {
+   "step": "look",
+   "about": "PO-4128",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "3c0f19470fd732199189": {
+   "step": "look",
+   "about": "QMHU-744226-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "8544154d794ba541b60d": {
+   "step": "look",
+   "about": "QMHU-877305-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a76a7e2593214a0732d1": {
+   "step": "answer",
+   "about": "QMHU-744226-2",
+   "action": "pay_matched",
+   "why": "Pay $670.00 and leave out the $135.00 port congestion surcharge, which was not in the quote. Blue Meridian only warned that a surcharge might come (MSG-1092), and I found no message where anyone at Quillmoor Home agreed to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "91acdb14d95b29f5014e": {
+   "step": "look",
+   "about": "QMHU-595605-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  }
+ },
+ "failed": {}
+}
