@@ -1,0 +1,191 @@
+{
+ "answers": {
+  "c497bcfcfa6f9da44813": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3736f67bd075e1db4d9e": {
+   "step": "answer",
+   "about": "PO-4104",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted both higher prices for PO-4104 in writing on 2026-06-02, before the invoice date, and no later message takes it back. The billed prices match what she accepted, and the bank account is the one on file.",
+   "proof": [
+    "MSG-1011"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "6bdce399a469e3353b4a": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "78558243bf009aed6e3e": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2d917fb89a7fd1850324": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "4107a5a006200c8b795f": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "bf77142f0c6bf847d22f": {
+   "step": "answer",
+   "about": "QMHU-695502-4",
+   "action": "reject",
+   "why": "We never booked shipment QMHU-695502-4, and there are no emails or other bills about it. This 686.00 USD freight bill appears to belong to somebody else, so we do not owe it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "260514449784d7068d9e": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "Ninh Phu billed its new prices, but Dana only said she had to check with finance (MSG-1047), and nobody agreed to the increase in the messages. At the ordered prices the 180 plates and 180 bowls come to $1,314.00, which is $109.80 less than the bill.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "35ff11f09bb167bca4cf": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "280d233538c3ec95f476": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "ec0335d4bc364c5cc378": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ccfcd82e0e95a9bcdf9d": {
+   "step": "look",
+   "about": "PO-4120",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2df1ce9929fe54cc8c70": {
+   "step": "answer",
+   "about": "PO-4119",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted both higher prices for PO-4119 in writing on 2026-07-21, and the bill uses exactly those prices. The bank account matches the one on file.",
+   "proof": [
+    "MSG-1058"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "dc73d9b235ed81c14522": {
+   "step": "answer",
+   "about": "PO-4122",
+   "action": "pay_matched",
+   "why": "Dana Whitlock refused the new price for PO-4122 in writing on 30 July and asked for the bill at the confirmed €8.90, but they billed €9.50. Pay €640.80 for the 72 vases instead of €684.00; the bank account matches the one on file.",
+   "proof": [
+    "MSG-1067"
+   ],
+   "names": [],
+   "tool": "order"
+  },
+  "b1189b761fdfaeff4e9c": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3c8d33a19fe75dd58c49": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "e80ed1bc0e9b02115429": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_matched",
+   "why": "Code 6911.10 was charged at 16.5% instead of 12%, so its duty should be USD 29.48, not 40.54, and the total USD 250.74, not 261.80. Nobody here agreed to the higher rate: Dana's only approval for this container was a USD 64.00 congestion surcharge from the forwarder, which is unrelated to duty.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "b31fedaaa2977f0a21ac": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "d0b76d3296ce4589a77f": {
+   "step": "answer",
+   "about": "PO-4126",
+   "action": "pay_matched",
+   "why": "The $182.00 export packing surcharge is not on our order, and I found no message where anyone here agreed to it. Pay $460.80 for the 72 trays, which the checks did not question; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "18cc6d83729e2c12e192": {
+   "step": "answer",
+   "about": "QMHU-703992-2",
+   "action": "pay_matched",
+   "why": "Code 4602.12 pays 5%, but the broker charged 9.5%, so duty on 1,251.60 USD should be 62.58 USD, not 118.90 USD (56.32 USD too much). I found no message from anyone at Quillmoor Home agreeing to the higher rate, and no other bill for this container.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
