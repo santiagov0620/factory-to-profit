@@ -1,0 +1,23 @@
+{
+ "answers": {
+  "db831b6c4568547dc043": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "The smudged order number fits PO-4113: same supplier, bank account, quantities and prices, EUR 1,532.40 in total. We found no warehouse count, so confirm the goods arrived before any money goes out.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "91fdb2eb94a8f7747711": {
+   "step": "answer",
+   "about": "PO-4109",
+   "action": "pay_matched",
+   "why": "Quantities and prices match our order and count, USD 1,278.00 in all, and the account digits match the one on file with only the \"ID-\" prefix printed as \"###\", so pay to the account on file. A later invoice for the same order and amount, DOC-019 (JRS-5244), looks like a repeat and should be checked before anyone pays it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
