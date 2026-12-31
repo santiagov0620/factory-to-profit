@@ -1,0 +1,198 @@
+{
+ "answers": {
+  "4e01a0d8effbbf0d45dd": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "e8563de12566dad0a1b8": {
+   "step": "answer",
+   "about": "PO-4103",
+   "action": "reject",
+   "why": "Invoice NP18388 (DOC-005, already approved) bills PO-4103 for the same 847.20 USD, which is the full value of the order. NP18406 charges that full amount again under a new number, and we found no messages about a second order or a replacement invoice.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "03826734a7058be732ee": {
+   "step": "look",
+   "about": "QMHU-838162-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "5cdc3b7afa932ffc4efa": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "3e90240b8d7c7fd9cf20": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "6cbfe6380f4df4669aee": {
+   "step": "look",
+   "about": "QMHU-650024-8",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "99ec8488e9b84c649826": {
+   "step": "answer",
+   "about": "QMHU-682200-2",
+   "action": "pay_matched",
+   "why": "The ocean freight line reads $12.00, but our quote is $412.00, and with that figure the lines add up to exactly the $686.00 total, so a digit was probably lost on the page. Pay the quoted $686.00; I found no other bill for this container and no emails about it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "11e2a266d21d278da035": {
+   "step": "look",
+   "about": "QMHU-3344",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "5dcc60961260cad69e27": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "98121254cad6dd1cf94c": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "fa0c009cd8468b40e830": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "040dcb30a6c178f143e2": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "e5138c8f162de1a84e16": {
+   "step": "answer",
+   "about": "PO-4119",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted USD 36.61 and USD 24.17 for PO-4119 in writing on 2026-07-21, and the bill uses exactly those prices. The bank account matches our file, and no other bill for this order turned up.",
+   "proof": [
+    "MSG-1058"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "15bc2feb3a8890bece18": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "ac11ad1db5090be97c2f": {
+   "step": "answer",
+   "about": "PO-4124",
+   "action": "hold",
+   "why": "The warehouse counted all the goods billed, but the invoice asks for payment to a different bank account than the one on file, and the only support is an urgent email from the supplier's side (MSG-1074). Call the supplier on a number we already had, not one from the email or invoice, before anyone pays.",
+   "proof": [
+    "MSG-1074"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "c4e50befb25c10124c24": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "reject",
+   "why": "FT 2026/740 bills EUR 1,116.80 for PO-4123, the same amount as FT 2026/719 (DOC-047), which is already approved. The warehouse counted only one delivery, 80 bowls and 96 cups, and we found no messages explaining a second bill.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "d7424a7861c29916a50f": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "9444061d313f688512a9": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e1c4f9aaecf156f833f6": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "316aed81644e39c5f23c": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "6bbe70605387d36a39e5": {
+   "step": "answer",
+   "about": "QMHU-406584-0",
+   "action": "pay_matched",
+   "why": "The $95.00 terminal handling charge was not in the quote, and I found no message where anyone at Quillmoor Home agreed to it. Pay the $594.00 for ocean freight and delivery, which the checks did not question, and leave out the $95.00.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
