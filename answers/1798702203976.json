@@ -1,0 +1,82 @@
+{
+ "answers": {
+  "410c53822129a926cbb9": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "cb3eca288670ab53c5b7": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "82ad0c2a6d0c068a76c8": {
+   "step": "answer",
+   "about": "PO-4110",
+   "action": "pay_matched",
+   "why": "JR-B28 looks like our 28 cm bread basket under the supplier's own name: it is the only product on the order, with the same 108 pieces and USD 3.30 price. The warehouse counted only 84, so pay USD 277.20 instead of 356.40, leaving out USD 79.20 for the 24 missing pieces.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "19cf4a4d0d1c3afc347c": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "Pay $1,416.00: we ordered and counted 48 runners, and the billed rate of $354.00 per dozen equals our agreed $29.50 each. The invoice total of $1,780.00 is $364.00 higher, with no line explaining it and no message from us agreeing to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "2560ffec2d1b9a43475c": {
+   "step": "answer",
+   "about": "QMHU-759936-2",
+   "action": "pay_matched",
+   "why": "Code 5702.42 was charged at 7.1% instead of 4.1%, so that line supports 58.06 USD, not 100.54, and nothing in this shipment has code 634.92, billed at 129.96. I found no message in which anyone here agreed to either charge, so pay only the supported duty and ask the broker to correct the entry.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "d408361e6ae724b1b41f": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "The bill says EUR 1,095.60, but our order and the supplier's file are in USD, and nobody here agreed in writing to a change. Quantities, prices and bank account all match, so pay USD 1,095.60.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "31c01899cfefce48a694": {
+   "step": "answer",
+   "about": "PO-4117",
+   "action": "pay_matched",
+   "why": "Pay $1,075.20 for the 48 dome pendants, which match our order, price and count. Leave out $888.00 for the swing arm wall light: its quantity and price match the arc table lamp we ordered, but the description is a different product and the warehouse counted no arc table lamps.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "9590e3d14236b5124d8e": {
+   "step": "answer",
+   "about": "QMHU-595605-9",
+   "action": "pay_matched",
+   "why": "The container number is missing its last digit and appears to be QMHU-595605-9, which our warehouse counted in on 2026-09-03. Nobody here agreed to the 145.00 congestion surcharge, only the forwarder mentioned it, so leave it out and check the other 721.00 against our freight quote, which I did not find.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
