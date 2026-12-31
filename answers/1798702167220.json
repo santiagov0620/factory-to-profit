@@ -1,0 +1,122 @@
+{
+ "answers": {
+  "b54b3e804ad900f54fcb": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "eea458adef64cd02d8ee": {
+   "step": "answer",
+   "about": "PO-414",
+   "action": "reject",
+   "why": "We have no order PO-414, and there are no emails or warehouse count for it, so nothing shows we owe this EUR 208.80. If the supplier meant another order, they should send a corrected bill with the right number.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "83fba1fe34634d9c5376": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "034c8fa45b0e3e8a7b75": {
+   "step": "look",
+   "about": "PO-4110",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "0ebd6b8e5534e3ce16da": {
+   "step": "answer",
+   "about": "PO-4109",
+   "action": "reject",
+   "why": "JRS-5244 bills PO-4109 for USD 1,278.00, the same amount as JRS-5212 (DOC-018), which is still waiting for a person. The warehouse counted only one delivery of 42 baskets and 96 trays, and we found no messages explaining a second bill.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8a40c3e9439fb3544b26": {
+   "step": "answer",
+   "about": "QMHU-445431-6",
+   "action": "pay_matched",
+   "why": "We booked 4 pallets at a quoted $732.00 for ocean freight, but the bill charges $1,042.00 for 8 pallets, and I found no message from us agreeing to that. Pay the quoted freight plus the two charges the checks did not question, $1,002.00 in total, which is $310.00 less than billed.",
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "d92501a8f8c976050922": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "b72ddbbf315cd6d8af59": {
+   "step": "look",
+   "about": "QMHU-759936-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "f1b5e0c0fce717a58d86": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "1268a46ac12b4a47b345": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "fc7388c3bd44cc9b7e57": {
+   "step": "answer",
+   "about": "QMHU-722309-9",
+   "action": "pay_matched",
+   "why": "The broker declared $412.29 under code 6911.10 but our goods are worth $374.81, so duty at 12% should be $44.98 instead of $49.47, making the total $331.47 instead of $335.96. I found no message agreeing to the higher value, and I could not compare the bank account on the page with one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "eb34fe4aa7a708df55d6": {
+   "step": "answer",
+   "about": "PO-4122",
+   "action": "pay_matched",
+   "why": "Pay USD 505.60 for the 32 baskets, which match our order, price and count; the USD 247.00 for documentation and handling is not on the order, and we found no message agreeing to it. The account matches the one on file except that its last character reads as \"l\" instead of \"1\", which looks like a scanning error, so pay to the account on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "348920b36cc827616cc7": {
+   "step": "look",
+   "about": "QMHU-595605-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  }
+ },
+ "failed": {}
+}
