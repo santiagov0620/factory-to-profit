@@ -1,0 +1,68 @@
+{
+ "answers": {
+  "3d90d36c04f4219e5cb5": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "The supplier billed new, higher prices, but Dana only replied that she had to check with finance, and no agreement is on file. Pay $1,314.00 at the ordered prices instead of $1,423.80; the bank account matches the one we have.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "289cc2487196abd4d92f": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "676f839b23e7b3c70288": {
+   "step": "answer",
+   "about": "########858-8",
+   "action": "reject",
+   "why": "We have no shipment matching container ########858-8, and there are no emails or other bills about it, so nothing shows we owe this 202.68 USD duty. The first part of the container number is not legible on our copy, so ask the broker for the full number and the entry papers if you think it could be ours.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "10c48fc5e396c82bc10b": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "f69392d8f098c9058f4c": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_matched",
+   "why": "Code 6911.10 was charged at 16.5% instead of 12%, so its duty should be USD 29.48, not 40.54, and the total due USD 250.74, not 261.80. The only written approval for this container is Dana's for a USD 64.00 congestion surcharge from the forwarder, which does not cover this duty difference.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "a1f782e273d2ecdffab9": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "72345ce8e953f674a7eb": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices only for PO-4090 (MSG-1088), not for PO-4127, so the ordered prices of $3.90 and $2.80 still apply. At the billed 216 pieces each that is $1,447.20 instead of $1,557.36, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
