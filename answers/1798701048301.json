@@ -1,0 +1,415 @@
+{
+ "answers": {
+  "56dc17bf54c4f315323f": {
+   "number": "QW26-9701",
+   "date": "2026-06-28",
+   "order": "PO-4108",
+   "currency": "USD",
+   "bank": "CN-6602-1180-9045",
+   "total": "896.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "LMP-PEN-DOM",
+     "text": "QW-41 HANGIG SHADE DOME 35",
+     "count": 0,
+     "unit": "carton",
+     "per_carton": 4,
+     "amount": "896.00"
+    }
+   ],
+   "charges": []
+  },
+  "1512cd44ac4c90d51273": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "344347c7c0a5bf7d5f89": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "ebda0fbc6c53f1ce4476": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "7ed540c62565fc631c54": {
+   "step": "look",
+   "about": "QMHU-838162-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "1068a52ed7f21c2124a1": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "8d3769e1e31d24a720df": {
+   "number": "E-445847",
+   "date": "2026-07-Z0",
+   "shipment": "QMHU-410924-9",
+   "lines": [
+    {
+     "at": 9,
+     "code": "9405.21",
+     "value": "2687.00",
+     "rate": "3.90",
+     "duty": "104.79"
+    }
+   ],
+   "total": "104.79"
+  },
+  "9003559fddcc442fb8df": {
+   "number": "E-825064",
+   "date": "206-07-25",
+   "shipment": "QMHU-682200-2",
+   "lines": [
+    {
+     "at": 9,
+     "code": "7013.49",
+     "value": "1294.91",
+     "rate": "11.30",
+     "duty": "146.32"
+    }
+   ],
+   "total": "146.32"
+  },
+  "98e8c59a62b5a524a63c": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "8710c5d5caefc94fb7bc": {
+   "step": "look",
+   "about": "QMHU-650024-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "b62b35c7fbeb1c07db13": {
+   "step": "look",
+   "about": "QMHU-682200-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ab7acb19d808d0fc84b6": {
+   "step": "look",
+   "about": "QMHU-3344####",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "164dc5be616d4a55f604": {
+   "step": "answer",
+   "about": "PO-4114",
+   "action": "pay_billed",
+   "why": "Dana Whitlock agreed in writing on 2026-06-30 to the one-time USD 204.00 mould cost for PO-4114, as its own line on the invoice. The bill charges exactly that amount, and the checks raised nothing else.",
+   "proof": [
+    "MSG-1040"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "3b73bf6375f002813082": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "76146ce5fb222fc7b8fc": {
+   "step": "look",
+   "about": "QMHU-695502-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a9aaa5b16456117b4351": {
+   "number": "BM-65831",
+   "date": "",
+   "shipment": "QMHU-328377-6",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "397.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "173.00"
+    }
+   ],
+   "total": "665.00"
+  },
+  "ca481ed0ac69dba08ff9": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "1eefeeffe1686321e613": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "337f4cf5f8c8289533f2": {
+   "number": "JRS-2695",
+   "date": "2026-08-12",
+   "order": "PO-4126",
+   "currency": "USD",
+   "bank": "ID-8812-S503-7721",
+   "total": "642.80",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "TRY-SRV-45",
+     "text": "JR-T45 ROUND TRAY W/ HANDLE 4S - 7Z pieces at USD 6.40 each",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "460.80"
+    }
+   ],
+   "charges": [
+    {
+     "at": 9,
+     "label": "Export packing #########",
+     "amount": "182.00"
+    }
+   ]
+  },
+  "e2c4aa529d05b168aa08": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "5e564c2ff4570b1e8b8c": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "8bd4b311c21737b5db92": {
+   "number": "BM-35481",
+   "date": "2026-08-2",
+   "shipment": "QMHU-650024-0",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "410.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "174.00"
+    }
+   ],
+   "total": "679.00"
+  },
+  "5d05712504a9211bbd12": {
+   "step": "answer",
+   "about": "PO-4122",
+   "action": "pay_matched",
+   "why": "Karaburan billed the 72 vases at €9.50 instead of the ordered €8.90, and Dana Whitlock refused the new price for PO-4122 in writing on 30 July. At the agreed price the bill comes to €640.80, which is €43.20 less than the €684.00 they ask for.",
+   "proof": [
+    "MSG-1067"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "40e5b6cb11782b3f47a3": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e350237de1d1e51a01ca": {
+   "number": "E-965829",
+   "date": "2026-08-27",
+   "shipment": "########858-8",
+   "lines": [
+    {
+     "at": 9,
+     "code": "7013.49",
+     "value": "1793.66",
+     "rate": "11.30",
+     "duty": "202.6B"
+    }
+   ],
+   "total": "202.68"
+  },
+  "7ed6f10f16126f3b3837": {
+   "step": "look",
+   "about": "PO-4124",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "8fc6ade0765659a24246": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "6acb218e1ff3e41f65b2": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "54815cc1a4c64fa23b8f": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a650b9aef1b60f3ef5df": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "41bcc44bfd77fdaf944a": {
+   "number": "E-800314",
+   "date": "2026-09-07",
+   "shipment": "QMHU-703992-2",
+   "lines": [
+    {
+     "at": 9,
+     "code": "4602.12",
+     "value": "1251.60",
+     "rate": "9.50",
+     "duty": "118.90"
+    }
+   ],
+   "total": "118.90"
+  },
+  "9dc6543498d5a661e2c2": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "b88bd7148393d30114a9": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "898f69154b8c70a2c131": {
+   "step": "answer",
+   "about": "QMHU-403059-1",
+   "action": "pay_matched",
+   "why": "Pay $975.00 and leave out the $95.00 port congestion surcharge, which was not in the quote. The only message about it is the forwarder's own warning that a surcharge might come (MSG-1063), and I found no written agreement from anyone at Quillmoor Home.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "889e44719bbb221f7418": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "da6d7477472384a1a61a": {
+   "step": "look",
+   "about": "QMHU-406584-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  }
+ },
+ "failed": {}
+}
