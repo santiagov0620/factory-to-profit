@@ -5,7 +5,7 @@
 //
 // Steps that touch another system cannot share our transaction, so they are written down before the call. If we crash without
 // knowing whether the call arrived, the next attempt asks the other system first, or repeats the call with the same key.
-import type { Db, Q } from './db.ts'
+import type { Db, Q, Row } from './db.ts'
 import { plus } from './time.ts'
 
 export class Crash extends Error {}
@@ -25,6 +25,11 @@ export interface Outside<T> { find?: (key: string) => Promise<T | null>; send: (
 
 export interface Ctx {
   run: string
+  db: Db
+  /** Reads without saving anything. */
+  look(sql: string, params?: unknown[]): Promise<Row[]>
+  /** A place where a test may crash us. */
+  bomb(where: string): void
   now(): string
   /** Changes in our own database. Happens once. */
   step<T>(name: string, fn: (q: Q) => Promise<T>): Promise<T>
@@ -74,7 +79,7 @@ export class Engine {
     const save = (q: Q, name: string, status: string, result: unknown) =>
       q.query(`insert into steps(run, name, status, result, at) values($1, $2, $3, $4, $5) on conflict(run, name) do update set status = excluded.status, result = excluded.result`, [run.id, name, status, JSON.stringify(result ?? null), clock.now()])
     const ctx: Ctx = {
-      run: run.id, now: () => clock.now(),
+      run: run.id, db, now: () => clock.now(), look: (sql, params) => db.query(sql, params), bomb: where => chaos.point(`${run.id} ${where}`),
       async step(name, fn) {
         const old = done.get(name)
         if (old) return old.result
