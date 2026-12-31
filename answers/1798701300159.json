@@ -1,0 +1,23 @@
+{
+ "answers": {
+  "201ea8ff7d1bde2cbab9": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "a384b3916f0ad9526f63": {
+   "step": "answer",
+   "about": "PO-4118",
+   "action": "hold",
+   "why": "The bill asks for payment to IN-3390-0027-614, but our file has IN-3390-0027-6614, so call Sethia Loom Works on a number we already had before paying. Also ask what was shipped: the quantity and price match our 36 runner rugs ($1,062.00), but the line says kitchen towels and we have no warehouse count.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
