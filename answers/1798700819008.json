@@ -1,0 +1,16 @@
+{
+ "answers": {
+  "8857c4c53d9a4d5119fe": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The bill charges 96 bread baskets but we received 72, and the supplier wrote that they left 24 out by mistake. Pay for the 72 received plus the 30 lidded baskets, USD 711.60 instead of USD 790.80.",
+   "proof": [
+    "MSG-1081"
+   ],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
