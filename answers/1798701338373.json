@@ -1,0 +1,14 @@
+{
+ "answers": {
+  "d127f7fb24c583c31a21": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Both prices are above our order, and the phone approval by D. Whitlock is only the supplier's claim, with no message from us to back it up. Pay USD 856.80 at the agreed prices instead of USD 922.56; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
