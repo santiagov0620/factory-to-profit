@@ -1,7 +1,8 @@
 // Plays a quarter with the saved answers of the model and prints the score.
 //   node exam/run.ts dev               the quarter we were allowed to look at while building
 //   node exam/run.ts exam              the quarter nobody had seen. It was run once, after the code was frozen
-//   node exam/run.ts scans             the exam quarter again, with every page damaged like a bad scan
+//   node exam/run.ts scans             the exam quarter again, with every page damaged like a bad scan. results/scans-before.json is the first try
+//   node exam/run.ts fresh             a third quarter, damaged too, run once after the system learned to read bad scans
 //   add --live to ask the model for the answers that are missing (VIA=claude-code, VIA=relay or an API key)
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import type { Ai } from '../src/ai/ai.ts'
@@ -16,12 +17,12 @@ import { alone, scoreAlone } from './alone.ts'
 import { scanned } from './scan.ts'
 import { score } from './score.ts'
 
-export const SEEDS = { dev: 11, exam: 20261231, scans: 20261231 } as const
-const args = process.argv.slice(2), which = args[0] === 'exam' || args[0] === 'scans' ? args[0] : 'dev', live = args.includes('--live')
+export const SEEDS = { dev: 11, exam: 20261231, scans: 20261231, fresh: 20270101 } as const
+const args = process.argv.slice(2), which = (['exam', 'scans', 'fresh'] as const).find(x => x === args[0]) ?? 'dev', live = args.includes('--live')
 const file = new URL(`./answers/${which}.json`, import.meta.url)
 const saved: Saved = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { model: MODEL, date: new Date().toISOString().slice(0, 10), answers: {} }
 
-const sharp = build(SEEDS[which]), w = which === 'scans' ? scanned(sharp, 1) : sharp
+const sharp = build(SEEDS[which]), w = which === 'scans' ? scanned(sharp, 1) : which === 'fresh' ? scanned(sharp, 2) : sharp
 const page = new Map(sharp.events.flatMap(e => (e.type === 'document' ? [[e.doc.id, e.doc.text] as const] : []))), db = await Db.open()
 let missing = new Map<string, Question>()
 const used = new Set<string>(), recall: Ask = async q => { const a = await remember(saved)(q); used.add(await keyOf(q)); return a }

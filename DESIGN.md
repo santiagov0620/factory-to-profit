@@ -10,6 +10,8 @@ Code computes every amount. A suggestion to pay more than we agreed is lowered b
 
 The practice quarter also showed that the system asked about the same strange product name on every bill of one factory. Now the investigator may say which product it is. If the person approves, code saves the name for that supplier and the next bill passes without a question. A name only counts for a line nobody could place, and for a product on that order that no other line bills.
 
+**Damaged pages.** The first version refused any number it could not see on the page. On bad scans that was safe and useless: it sent back or stopped half of the good bills. Now a damaged number is accepted when what is left of it fits and the page still adds up ([`src/blur.ts`](src/blur.ts)). `4##.00` can be 410.00 only if the lines then match the printed total. A letter that looks like a digit is read as that digit, a name may miss a letter, and a digit may never differ.
+
 ## 2. A step and its effect are saved together
 
 [`src/engine.ts`](src/engine.ts) is a small durable workflow engine on Postgres. A workflow is an ordinary function made of named steps. Each step commits its changes and its journal line in one transaction. After a crash the function runs again from the top and finished steps return what they saved.
@@ -50,7 +52,7 @@ It was written by the same author, so it protects against bugs and not against a
 
 ## What is missing for a real company
 
-* The papers are text. Real ones are scans and PDFs, and reading those is harder than what this exam measures.
+* The papers are text. The damage of a scan is imitated, but no real scan or PDF was read.
 * One currency besides the dollar, one warehouse, no sales tax, no partial payments.
 * The store, the ERP, the bank and the accounting app are stand-ins that fail in realistic ways. No real account was connected.
 * One database and one worker. The locking is written for more, and only the case of two workers on one run is tested.

@@ -1,5 +1,6 @@
 // The work itself. Each function below is one piece of work from start to finish, even if it takes six weeks.
 import { guard, looker, newNames, type Ai, type CaseFile, type Proposal } from './ai/ai.ts'
+import { looksLike, tidy } from './blur.ts'
 import { accrued, post, type Account } from './books.ts'
 import { checkCustoms, checkFreight, checkInvoice, clean, proof, type Checked, type CustomsReading, type FreightReading, type InvoiceReading, type Reading } from './check.ts'
 import type { Q, Row } from './db.ts'
@@ -47,10 +48,11 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
     async document(ctx, { doc }: { doc: string }) {
       const [d] = await ctx.look('select * from documents where id = $1', [doc]) as [Row]
       const kind = d.kind as DocKind, page = { id: d.id, kind, sender: d.sender, text: d.text as string[] }
-      let reading = await ctx.outside<Reading>('read the page', { send: () => ai.read(page, []) })
+      let reading = tidy(await ctx.outside<Reading>('read the page', { send: () => ai.read(page, []) }), d.at)
       let bad = proof(kind, reading, page.text)
-      if (bad.length) { reading = await ctx.outside<Reading>('read it again', { send: () => ai.read(page, bad) }); bad = proof(kind, reading, page.text) }
-      const ref = kind === 'invoice' ? (reading as InvoiceReading).order : (reading as FreightReading).shipment
+      if (bad.length) { reading = tidy(await ctx.outside<Reading>('read it again', { send: () => ai.read(page, bad) }), d.at); bad = proof(kind, reading, page.text) }
+      const said = kind === 'invoice' ? (reading as InvoiceReading).order : (reading as FreightReading).shipment
+      const ref = ((await ctx.look(`select id from ${kind === 'invoice' ? 'purchase_orders' : 'shipments'} order by id`)).find(x => looksLike(x.id, String(said)))?.id ?? said) as string
 
       const filed = await ctx.step('file it', async q => {
         if (!bad.length) await q.query('update documents set reading = $2, ref = $3, billed = $4, currency = $5 where id = $1', [doc, reading, ref, cents(reading.total), (reading as InvoiceReading).currency ?? 'USD'])

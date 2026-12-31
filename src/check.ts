@@ -1,5 +1,6 @@
 // Code decides. These checks compare what the AI read with what we ordered, received and agreed.
 // No model is asked whether two numbers are the same.
+import { fits, looksLike, near, unblur } from './blur.ts'
 import { cents, show, toUsd } from './money.ts'
 import { nameOf } from './world/paper.ts'
 
@@ -27,24 +28,31 @@ export const clean = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 const digits = (s: string) => s.replace(/\D/g, '').replace(/^0+/, '')
 const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0)
 
-/** The AI must point at the line it read. If the number is not on that line, the reading is refused. */
+/**
+ * The AI must point at the line it read. If the number is not on that line, the reading is refused.
+ * On a damaged page a number may be hard to see. Then it needs a second witness: what is left of it must fit, and the page must add up.
+ */
 export function proof(kind: string, r: any, text: string[]): string[] {
   const bad: string[] = [], line = (n: number) => text[n - 1] ?? ''
   const numbers = (l: string) => (l.match(/\d[\d.,]*/g) ?? []).map(digits)
-  const on = (l: string, amount: string) => numbers(l).includes(digits(String(cents(amount))))
-  const has = (n: number, amount: string, what: string) => { if (!on(line(n), amount)) bad.push(`${what} ${amount} is not on line ${n}`) }
+  const on = (l: string, amount: string) => { const d = digits(String(cents(amount))); return numbers(l).includes(d) || numbers(unblur(l)).includes(d) }
+  const weak: string[] = [], blurred = (l: string, amount: string) => fits(l, digits(String(cents(amount))))
+  const has = (n: number, amount: string, what: string) => { if (!on(line(n), amount)) (blurred(line(n), amount) ? weak : bad).push(`${what} ${amount} is not on line ${n}`) }
   /** The same letters and digits in the same order, as a whole word. Spaces and dashes may differ. */
-  const anywhere = (v: string, what: string) => { const c = clean(v); if (!c || !new RegExp(`(?<![a-z0-9])${[...c].join('[^a-z0-9]*')}(?![a-z0-9])`).test(text.join('\n').toLowerCase())) bad.push(`${what} ${v} is not on the page`) }
+  const anywhere = (v: string, what: string) => { const c = clean(v); if (!c || (!new RegExp(`(?<![a-z0-9])${[...c].join('[^a-z0-9]*')}(?![a-z0-9])`).test(text.join('\n').toLowerCase()) && !text.join(' ').split(/\s+/).some(t => looksLike(t, v)))) bad.push(`${what} ${v} is not on the page`) }
   try {
     anywhere(r.number, 'number'); anywhere(kind === 'invoice' ? r.order : r.shipment, 'reference')
-    if (!text.some(t => on(t, r.total))) bad.push(`total ${r.total} is not on the page`)
+    if (!text.some(t => on(t, r.total))) (text.some(t => blurred(t, r.total)) ? weak : bad).push(`total ${r.total} is not on the page`)
     if (!/^\d{4}-\d\d-\d\d$/.test(r.date)) bad.push(`date ${r.date}`)
     if (kind === 'invoice') {
       anywhere(r.bank, 'account')
-      for (const x of r.lines) { has(x.at, x.amount, 'amount'); if (!numbers(line(x.at)).includes(String(x.count))) bad.push(`count ${x.count} is not on line ${x.at}`); if (x.unit === 'carton' && !x.per_carton) bad.push(`line ${x.at} has cartons without their size`) }
+      for (const x of r.lines) { has(x.at, x.amount, 'amount'); if (!numbers(line(x.at)).includes(String(x.count)) && !fits(line(x.at), String(x.count))) bad.push(`count ${x.count} is not on line ${x.at}`); if (x.unit === 'carton' && !x.per_carton) bad.push(`line ${x.at} has cartons without their size`) }
     }
-    if (kind === 'customs_entry') for (const x of r.lines) { has(x.at, x.value, 'value'); has(x.at, x.duty, 'duty'); if (!line(x.at).includes(x.code)) bad.push(`code ${x.code} is not on line ${x.at}`) }
+    if (kind === 'customs_entry') for (const x of r.lines) { has(x.at, x.value, 'value'); has(x.at, x.duty, 'duty'); if (!line(x.at).includes(x.code) && !unblur(line(x.at)).includes(x.code)) bad.push(`code ${x.code} is not on line ${x.at}`) }
     else for (const x of r.charges) has(x.at, x.amount, 'charge')
+    const parts = kind === 'customs_entry' ? r.lines.map((x: any) => x.duty) : [...(r.lines ?? []), ...r.charges].map((x: any) => x.amount)
+    const follows = kind !== 'customs_entry' || r.lines.every((x: any) => Math.abs(cents(x.duty) - (cents(x.value) * Number(x.rate)) / 100) <= 1)
+    if (weak.length && !(follows && sum(parts.map(cents)) === cents(r.total))) bad.push(...weak)
   } catch (e) { bad.push((e as Error).message) }
   return bad
 }
@@ -60,7 +68,7 @@ export function checkInvoice(r: InvoiceReading, f: InvoiceFacts): Checked {
   const po = f.po, parts = { billed: {} as Record<string, number>, matched: {} as Record<string, number> }
   if (f.earlier) add('repeated', `${f.earlier} already bills order ${po.id}.`)
   if (c !== po.currency) add('currency', `The order is in ${po.currency} and the invoice is in ${c}.`)
-  if (clean(r.bank) !== clean(po.bank)) add('bank account', `The invoice asks for payment to ${r.bank}. The account we have on file is ${po.bank}.`)
+  if (!looksLike(r.bank, po.bank)) add('bank account', `The invoice asks for payment to ${r.bank}. The account we have on file is ${po.bank}.`)
   for (const x of r.lines) {
     const amount = cents(x.amount), units = x.count * (x.unit === 'dozen' ? 12 : x.unit === 'carton' ? x.per_carton! : 1), o = po.lines.find(l => l.sku === x.sku)
     if (!o) { add('unknown item', `"${x.text}" is not on order ${po.id}. It costs ${show(amount, c)}.`, x.at); parts.billed['?'] = (parts.billed['?'] ?? 0) + amount; continue }
@@ -85,9 +93,9 @@ export function checkFreight(r: FreightReading, f: FreightFacts): Checked {
   const quote = f.shipment.quote, size = new RegExp(`\\s*${clean(r.size)}$`)
   const name = (s: string) => clean(s).replace(size, '').replace(new RegExp(`${clean(f.shipment!.size)}$`), '')
   if (f.earlier) findings.push({ code: 'repeated', text: `${f.earlier} already bills shipment ${r.shipment}.` })
-  if (clean(r.size) !== clean(f.shipment.size)) findings.push({ code: 'size', text: `We booked ${f.shipment.size} and the bill says ${r.size}.` })
+  if (!near(r.size, f.shipment.size)) findings.push({ code: 'size', text: `We booked ${f.shipment.size} and the bill says ${r.size}.` })
   for (const x of r.charges) {
-    const q = quote.find(y => name(y.label) === name(x.label)), amount = cents(x.amount)
+    const q = (quote.find(y => name(y.label) === name(x.label)) ?? quote.find(y => near(name(y.label), name(x.label)) || near(y.label, x.label))), amount = cents(x.amount)
     if (!q) findings.push({ code: 'extra charge', text: `"${x.label}" for ${show(amount)} was not in the quote.`, at: x.at })
     else if (q.amount !== amount) findings.push({ code: 'price', text: `${q.label}: quoted ${show(q.amount)}, billed ${show(amount)}.`, at: x.at })
   }

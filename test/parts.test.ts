@@ -5,6 +5,7 @@ import { agreeable } from '../src/ai/people.ts'
 import { post } from '../src/books.ts'
 import { proof, type InvoiceReading } from '../src/check.ts'
 import { Db } from '../src/db.ts'
+import { fits, looksLike, near, unblur } from '../src/blur.ts'
 import { decide, log, logIsIntact } from '../src/desk.ts'
 import { allocate, cents, slice, toUsd } from '../src/money.ts'
 import { rng } from '../src/rng.ts'
@@ -32,6 +33,18 @@ test('a reading is refused when its numbers are not on the page', () => {
   const at = e.doc.text.findIndex(l => l.startsWith('Terminal')) + 1
   const r = { number: 'BM-1', date: '2026-07-10', shipment: 'QMHU-000000-0', size: '2 pallets', total: '999999.00', charges: [{ at, label: 'Terminal handling', amount: '96.00' }] }
   assert.equal(proof('freight_bill', r, e.doc.text).length, 4)
+})
+
+test('a damaged number needs a second witness', () => {
+  assert.equal(unblur('SURAHI 1G8  S,74  964,32'), 'SURAHI 168  5,74  964,32')
+  assert.ok(looksLike('TR33-OOO6', 'TR33-0006')); assert.ok(!looksLike('TR33-0007', 'TR33-0006'))
+  assert.ok(fits('total 1,0##.20', '105120')); assert.ok(fits('total 105.20', '105120')); assert.ok(!fits('total 1,061.20', '105120')); assert.ok(!fits('total ########', '105120'))
+  assert.ok(near('Ocean freigh 2 pallets', 'Ocean freight 2 pallets')); assert.ok(!near('2 pallets', '4 pallets')); assert.ok(!near('Terminal handling', 'Export handling'))
+  const page = ['Freight invoice BM-1', 'Container QMHU-000000-0  (2 pallets)', 'Ocean freight      4##.00', 'Terminal handling   95.00', 'Total due USD      505.00']
+  const r = (freight: string, total = '505.00') => ({ number: 'BM-1', date: '2026-07-10', shipment: 'QMHU-000000-0', size: '2 pallets', total, charges: [{ at: 3, label: 'Ocean freight', amount: freight }, { at: 4, label: 'Terminal handling', amount: '95.00' }] })
+  assert.deepEqual(proof('freight_bill', r('410.00'), page), [])
+  assert.equal(proof('freight_bill', r('420.00'), page).length, 1, 'it fits the stain and the page does not add up')
+  assert.equal(proof('freight_bill', r('510.00'), page).length, 1, 'it does not fit the stain')
 })
 
 test('an entry that does not balance is refused by the database, and saved lines are frozen', async () => {

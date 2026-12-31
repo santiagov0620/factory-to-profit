@@ -216,35 +216,6 @@
    ],
    "charges": []
   },
-  "9995ff84eeca611727dd": {
-   "number": "QW26-4448",
-   "date": "2026-06-28",
-   "order": "PO-4107",
-   "currency": "USD",
-   "bank": "CN-6602-1180-9045",
-   "total": "1791.00",
-   "lines": [
-    {
-     "at": 7,
-     "sku": "LMP-TBL-ARC",
-     "text": "QW-88 DESK LIGHT CURVED BRASS",
-     "count": 7,
-     "unit": "carton",
-     "per_carton": 6,
-     "amount": "777.00"
-    },
-    {
-     "at": 8,
-     "sku": "LMP-FLR-TRI",
-     "text": "QW-60 STANDING LIGHT 3 LEG",
-     "count": 15,
-     "unit": "carton",
-     "per_carton": 2,
-     "amount": "1014.00"
-    }
-   ],
-   "charges": []
-  },
   "b22a281eda2c2c5c0593": {
    "number": "QW26-9701",
    "date": "2026-06-28",
@@ -462,58 +433,7 @@
    ],
    "charges": []
   },
-  "1f5b0dcf2c797a831bfa": {
-   "number": "NP12405",
-   "date": "2026-07-15",
-   "order": "PO-4116",
-   "currency": "USD",
-   "bank": "VN-0711-4420-1186",
-   "total": "1423.80",
-   "lines": [
-    {
-     "at": 12,
-     "sku": "PLT-DIN-27",
-     "text": "FLAT PLATE 10.5IN REACTIVE GLAZE",
-     "count": 180,
-     "unit": "piece",
-     "per_carton": null,
-     "amount": "6S1.60"
-    },
-    {
-     "at": 13,
-     "sku": "BWL-RAM-900",
-     "text": "DEEP NOODLE BOWL 32OZ",
-     "count": 180,
-     "unit": "piece",
-     "per_carton": null,
-     "amount": "772.20"
-    }
-   ],
-   "charges": []
-  },
   "126b68cc0ebb55560c62": {
-   "number": "E-994988",
-   "date": "2026-07-14",
-   "shipment": "QMHU-334419-1",
-   "lines": [
-    {
-     "at": 9,
-     "code": "5702.42",
-     "value": "708.00",
-     "rate": "4.10",
-     "duty": "29.03"
-    },
-    {
-     "at": 10,
-     "code": "6304.92",
-     "value": "1761.60",
-     "rate": "6.30",
-     "duty": "110.98"
-    }
-   ],
-   "total": "140.01"
-  },
-  "3e27dcfc630d383f0022": {
    "number": "E-994988",
    "date": "2026-07-14",
    "shipment": "QMHU-334419-1",
@@ -717,35 +637,6 @@
      "at": 12,
      "sku": "THR-WOL-STR",
      "text": "WOVEN BLANKET STRIPE 130X170",
-     "count": 6,
-     "unit": "dozen",
-     "per_carton": null,
-     "amount": "1051.20"
-    },
-    {
-     "at": 13,
-     "sku": "CSH-LIN-50",
-     "text": "CUSHION CVR FLAX 20X20IN",
-     "count": 15,
-     "unit": "dozen",
-     "per_carton": null,
-     "amount": "738.00"
-    }
-   ],
-   "charges": []
-  },
-  "9333744609aeb8417b20": {
-   "number": "SLW/26-27/706",
-   "date": "2026-07-22",
-   "order": "PO-4117",
-   "currency": "USD",
-   "bank": "IN-3390-0027-6614",
-   "total": "1789.20",
-   "lines": [
-    {
-     "at": 12,
-     "sku": "THR-WOL-STR",
-     "text": "WOVEN BLANKET STRIPE 130Xl70",
      "count": 6,
      "unit": "dozen",
      "per_carton": null,
@@ -1105,28 +996,6 @@
    ],
    "total": "229.54"
   },
-  "333df73a654b077506f8": {
-   "number": "E-773657",
-   "date": "2026-08-11",
-   "shipment": "QMHU-632708-2",
-   "lines": [
-    {
-     "at": 9,
-     "code": "6911.10",
-     "value": "673.20",
-     "rate": "12.00",
-     "duty": "80.78"
-    },
-    {
-     "at": 10,
-     "code": "6912.O0",
-     "value": "1518.00",
-     "rate": "9.80",
-     "duty": "148.76"
-    }
-   ],
-   "total": "229.54"
-  },
   "3428931cd1442efa18b2": {
    "number": "JRS-7776",
    "date": "2026-08-12",
@@ -1234,35 +1103,6 @@
    "charges": []
   },
   "d42f84b0a27f99b6dc47": {
-   "number": "NP26987",
-   "date": "2026-08-17",
-   "order": "PO-4127",
-   "currency": "USD",
-   "bank": "VN-0711-4420-1186",
-   "total": "1557.36",
-   "lines": [
-    {
-     "at": 12,
-     "sku": "BWL-RAM-900",
-     "text": "DEEP NOODLE BOWL 32OZ",
-     "count": 216,
-     "unit": "piece",
-     "per_carton": null,
-     "amount": "905.04"
-    },
-    {
-     "at": 13,
-     "sku": "VAS-BUD-18",
-     "text": "VASE SLIM H18 MATT",
-     "count": 216,
-     "unit": "piece",
-     "per_carton": null,
-     "amount": "652.32"
-    }
-   ],
-   "charges": []
-  },
-  "12befa4bc47d97a0de6c": {
    "number": "NP26987",
    "date": "2026-08-17",
    "order": "PO-4127",
@@ -1407,30 +1247,6 @@
    "total": "112.90"
   },
   "6450a189436ab980be70": {
-   "number": "BM-24430",
-   "date": "2026-08-25",
-   "shipment": "QMHU-683304-4",
-   "size": "2 pallets",
-   "charges": [
-    {
-     "at": 7,
-     "label": "Ocean freight 2 pallets",
-     "amount": "429.00"
-    },
-    {
-     "at": 8,
-     "label": "Terminal handling",
-     "amount": "95.00"
-    },
-    {
-     "at": 9,
-     "label": "elivery to warehouse",
-     "amount": "188.00"
-    }
-   ],
-   "total": "712.00"
-  },
-  "b72ac84052b12d737d1e": {
    "number": "BM-24430",
    "date": "2026-08-25",
    "shipment": "QMHU-683304-4",
@@ -2089,15 +1905,6 @@
    "names": [],
    "tool": "messages"
   },
-  "7ed540c62565fc631c54": {
-   "step": "look",
-   "about": "QMHU-838162-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
   "1068a52ed7f21c2124a1": {
    "step": "look",
    "about": "PO-4105",
@@ -2107,36 +1914,6 @@
    "names": [],
    "tool": "messages"
   },
-  "8d3769e1e31d24a720df": {
-   "number": "E-445847",
-   "date": "2026-07-Z0",
-   "shipment": "QMHU-410924-9",
-   "lines": [
-    {
-     "at": 9,
-     "code": "9405.21",
-     "value": "2687.00",
-     "rate": "3.90",
-     "duty": "104.79"
-    }
-   ],
-   "total": "104.79"
-  },
-  "9003559fddcc442fb8df": {
-   "number": "E-825064",
-   "date": "206-07-25",
-   "shipment": "QMHU-682200-2",
-   "lines": [
-    {
-     "at": 9,
-     "code": "7013.49",
-     "value": "1294.91",
-     "rate": "11.30",
-     "duty": "146.32"
-    }
-   ],
-   "total": "146.32"
-  },
   "98e8c59a62b5a524a63c": {
    "step": "look",
    "about": "PO-4112",
@@ -2145,15 +1922,6 @@
    "proof": [],
    "names": [],
    "tool": "messages"
-  },
-  "8710c5d5caefc94fb7bc": {
-   "step": "look",
-   "about": "QMHU-650024-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
   },
   "b62b35c7fbeb1c07db13": {
    "step": "look",
@@ -2193,30 +1961,6 @@
    "names": [],
    "tool": "papers"
   },
-  "a9aaa5b16456117b4351": {
-   "number": "BM-65831",
-   "date": "",
-   "shipment": "QMHU-328377-6",
-   "size": "2 pallets",
-   "charges": [
-    {
-     "at": 7,
-     "label": "Ocean freight 2 pallets",
-     "amount": "397.00"
-    },
-    {
-     "at": 8,
-     "label": "Terminal handling",
-     "amount": "95.00"
-    },
-    {
-     "at": 9,
-     "label": "Delivery to warehouse",
-     "amount": "173.00"
-    }
-   ],
-   "total": "665.00"
-  },
   "ca481ed0ac69dba08ff9": {
    "step": "look",
    "about": "PO-4115",
@@ -2225,41 +1969,6 @@
    "proof": [],
    "names": [],
    "tool": "supplier"
-  },
-  "1eefeeffe1686321e613": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
-  "337f4cf5f8c8289533f2": {
-   "number": "JRS-2695",
-   "date": "2026-08-12",
-   "order": "PO-4126",
-   "currency": "USD",
-   "bank": "ID-8812-S503-7721",
-   "total": "642.80",
-   "lines": [
-    {
-     "at": 7,
-     "sku": "TRY-SRV-45",
-     "text": "JR-T45 ROUND TRAY W/ HANDLE 4S - 7Z pieces at USD 6.40 each",
-     "count": 72,
-     "unit": "piece",
-     "per_carton": null,
-     "amount": "460.80"
-    }
-   ],
-   "charges": [
-    {
-     "at": 9,
-     "label": "Export packing #########",
-     "amount": "182.00"
-    }
-   ]
   },
   "e2c4aa529d05b168aa08": {
    "step": "look",
@@ -2288,30 +1997,6 @@
    "names": [],
    "tool": "messages"
   },
-  "8bd4b311c21737b5db92": {
-   "number": "BM-35481",
-   "date": "2026-08-2",
-   "shipment": "QMHU-650024-0",
-   "size": "2 pallets",
-   "charges": [
-    {
-     "at": 7,
-     "label": "Ocean freight 2 pallets",
-     "amount": "410.00"
-    },
-    {
-     "at": 8,
-     "label": "Terminal handling",
-     "amount": "95.00"
-    },
-    {
-     "at": 9,
-     "label": "Delivery to warehouse",
-     "amount": "174.00"
-    }
-   ],
-   "total": "679.00"
-  },
   "5d05712504a9211bbd12": {
    "step": "answer",
    "about": "PO-4122",
@@ -2322,30 +2007,6 @@
    ],
    "names": [],
    "tool": null
-  },
-  "40e5b6cb11782b3f47a3": {
-   "step": "look",
-   "about": "PO-4121",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
-  "e350237de1d1e51a01ca": {
-   "number": "E-965829",
-   "date": "2026-08-27",
-   "shipment": "########858-8",
-   "lines": [
-    {
-     "at": 9,
-     "code": "7013.49",
-     "value": "1793.66",
-     "rate": "11.30",
-     "duty": "202.6B"
-    }
-   ],
-   "total": "202.68"
   },
   "7ed6f10f16126f3b3837": {
    "step": "look",
@@ -2365,24 +2026,6 @@
    "names": [],
    "tool": "receipt"
   },
-  "6acb218e1ff3e41f65b2": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
-  "54815cc1a4c64fa23b8f": {
-   "step": "look",
-   "about": "QMHU-383465-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
   "a650b9aef1b60f3ef5df": {
    "step": "look",
    "about": "PO-4125",
@@ -2391,21 +2034,6 @@
    "proof": [],
    "names": [],
    "tool": "order"
-  },
-  "41bcc44bfd77fdaf944a": {
-   "number": "E-800314",
-   "date": "2026-09-07",
-   "shipment": "QMHU-703992-2",
-   "lines": [
-    {
-     "at": 9,
-     "code": "4602.12",
-     "value": "1251.60",
-     "rate": "9.50",
-     "duty": "118.90"
-    }
-   ],
-   "total": "118.90"
   },
   "9dc6543498d5a661e2c2": {
    "step": "look",
@@ -2433,24 +2061,6 @@
    "proof": [],
    "names": [],
    "tool": null
-  },
-  "889e44719bbb221f7418": {
-   "step": "look",
-   "about": "QMHU-703992-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
-  "da6d7477472384a1a61a": {
-   "step": "look",
-   "about": "QMHU-406584-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
   },
   "dd0b006a24a5cade08c3": {
    "step": "look",
@@ -2481,15 +2091,6 @@
    "names": [],
    "tool": "order"
   },
-  "d402129483ebff1839a2": {
-   "step": "look",
-   "about": "QMHU-838162-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
   "b3a917a2ce13010eacf7": {
    "step": "look",
    "about": "PO-4105",
@@ -2502,15 +2103,6 @@
   "4fadc947442fb2fa327d": {
    "step": "look",
    "about": "PO-4112",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
-  "8d2507351093bb99152a": {
-   "step": "look",
-   "about": "QMHU-650024-0",
    "action": null,
    "why": null,
    "proof": [],
@@ -2553,15 +2145,6 @@
    "names": [],
    "tool": "order"
   },
-  "9239cc4aec03b61daa08": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
   "e3ecaf368aaae1a88e32": {
    "step": "look",
    "about": "PO-4118",
@@ -2589,15 +2172,6 @@
    "names": [],
    "tool": "supplier"
   },
-  "0f781c5211f653113511": {
-   "step": "look",
-   "about": "PO-4121",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "supplier"
-  },
   "81980982924e2f45b33a": {
    "step": "look",
    "about": "PO-4124",
@@ -2615,24 +2189,6 @@
    "proof": [],
    "names": [],
    "tool": "messages"
-  },
-  "ea0823bfd63f2837d50b": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
-  "3f34d3cf0a7b4c5e9c7b": {
-   "step": "look",
-   "about": "QMHU-383465-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
   },
   "f4d37eb728f18a013944": {
    "step": "look",
@@ -2663,24 +2219,6 @@
    "names": [],
    "tool": null
   },
-  "e74f1360ee8f2363e821": {
-   "step": "look",
-   "about": "QMHU-703992-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
-  "a706cd376559be73492c": {
-   "step": "look",
-   "about": "QMHU-406584-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "papers"
-  },
   "4e01a0d8effbbf0d45dd": {
    "step": "look",
    "about": "PO-4101",
@@ -2698,15 +2236,6 @@
    "proof": [],
    "names": [],
    "tool": null
-  },
-  "03826734a7058be732ee": {
-   "step": "look",
-   "about": "QMHU-838162-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
   },
   "5cdc3b7afa932ffc4efa": {
    "step": "look",
@@ -2726,24 +2255,6 @@
    "names": [],
    "tool": "supplier"
   },
-  "6cbfe6380f4df4669aee": {
-   "step": "look",
-   "about": "QMHU-650024-8",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
-  "99ec8488e9b84c649826": {
-   "step": "answer",
-   "about": "QMHU-682200-2",
-   "action": "pay_matched",
-   "why": "The ocean freight line reads $12.00, but our quote is $412.00, and with that figure the lines add up to exactly the $686.00 total, so a digit was probably lost on the page. Pay the quoted $686.00; I found no other bill for this container and no emails about it.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
   "11e2a266d21d278da035": {
    "step": "look",
    "about": "QMHU-3344",
@@ -2756,15 +2267,6 @@
   "98121254cad6dd1cf94c": {
    "step": "look",
    "about": "PO-4115",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
-  },
-  "fa0c009cd8468b40e830": {
-   "step": "look",
-   "about": "QMHU-632708-2",
    "action": null,
    "why": null,
    "proof": [],
@@ -2800,15 +2302,6 @@
    "names": [],
    "tool": null
   },
-  "15bc2feb3a8890bece18": {
-   "step": "look",
-   "about": "PO-4121",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
   "ac11ad1db5090be97c2f": {
    "step": "answer",
    "about": "PO-4124",
@@ -2829,24 +2322,6 @@
    "names": [],
    "tool": null
   },
-  "d7424a7861c29916a50f": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
-  "9444061d313f688512a9": {
-   "step": "look",
-   "about": "QMHU-383465-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
   "e1c4f9aaecf156f833f6": {
    "step": "look",
    "about": "PO-4125",
@@ -2856,24 +2331,6 @@
    "names": [],
    "tool": "supplier"
   },
-  "316aed81644e39c5f23c": {
-   "step": "look",
-   "about": "QMHU-703992-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
-  "6bbe70605387d36a39e5": {
-   "step": "answer",
-   "about": "QMHU-406584-0",
-   "action": "pay_matched",
-   "why": "The $95.00 terminal handling charge was not in the quote, and I found no message where anyone at Quillmoor Home agreed to it. Pay the $594.00 for ocean freight and delivery, which the checks did not question, and leave out the $95.00.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
   "4619686f2685447e44c0": {
    "step": "look",
    "about": "PO-4101",
@@ -2882,15 +2339,6 @@
    "proof": [],
    "names": [],
    "tool": "order"
-  },
-  "857642a6a999a0ad7ebe": {
-   "step": "look",
-   "about": "QMHU-838162-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
   },
   "20bafda1fcd68286fab9": {
    "step": "look",
@@ -2910,15 +2358,6 @@
    "names": [],
    "tool": "receipt"
   },
-  "22776c4a7ddde8d63990": {
-   "step": "look",
-   "about": "QMHU-650024-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "messages"
-  },
   "e9eeabb9bad7dac9d08d": {
    "step": "answer",
    "about": "QMHU-3344####",
@@ -2937,15 +2376,6 @@
    "names": [],
    "tool": "papers"
   },
-  "1a771380dd88c88b1c56": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "order"
-  },
   "84dbb4ef2c9d648f3cb5": {
    "step": "look",
    "about": "PO-4118",
@@ -2954,33 +2384,6 @@
    "proof": [],
    "names": [],
    "tool": "papers"
-  },
-  "26ee3a50964d3950f757": {
-   "step": "look",
-   "about": "PO-4121",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
-  },
-  "42ebaa67b3dcde8d5f35": {
-   "step": "look",
-   "about": "QMHU-632708-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
-  },
-  "68bbf2e8ccca5072f911": {
-   "step": "look",
-   "about": "QMHU-383465-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
   },
   "e8a41ac0fa72cc62e850": {
    "step": "answer",
@@ -2996,15 +2399,6 @@
    ],
    "tool": null
   },
-  "8142f9e7b5b5a17271d0": {
-   "step": "look",
-   "about": "QMHU-703992-2",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "names": [],
-   "tool": "receipt"
-  },
   "fd74f5f9c4e727395dfe": {
    "step": "answer",
    "about": "PO-4101",
@@ -3019,15 +2413,6 @@
      "sku": "BSK-BRD-28"
     }
    ],
-   "tool": null
-  },
-  "11e893fe33fe6ed8fddb": {
-   "step": "answer",
-   "about": "QMHU-838162-4",
-   "action": "pay_matched",
-   "why": "Code 69l2.00 on line 10 looks like a misread 6912.00 (letter l for digit 1), the duty sums add up to $206.30, and we received this container with no other bill for it. I found no order or messages for the shipment, so check the entered values and the broker's bank account against our records before paying.",
-   "proof": [],
-   "names": [],
    "tool": null
   },
   "11230c2c7e0c641608ca": {
@@ -3048,29 +2433,11 @@
    "names": [],
    "tool": null
   },
-  "8ffd54a0fbd1954e8600": {
-   "step": "answer",
-   "about": "QMHU-650024-0",
-   "action": "reject",
-   "why": "We found no shipment, order, email or other bill for QMHU-650024-0, and no order under the close variant ending in 8, so nothing shows we owe this 294.40 USD duty. The entry does name us as importer, so ask the broker, through a contact we already have, to confirm the container number and send a corrected entry if it is ours.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
   "e15f5a1536eefbfa056f": {
    "step": "answer",
    "about": "PO-4115",
    "action": "pay_matched",
    "why": "Both prices are above our order (mug $2.29 vs $2.15, vase $3.02 vs $2.80), and we found no message from anyone here agreeing to that. All 192 mugs and 144 vases were counted and the bank account matches our file, so pay $816.00 instead of the billed $874.56, which is $58.56 less.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
-  "3f6146c16e0357a75a85": {
-   "step": "answer",
-   "about": "QMHU-632708-2",
-   "action": "pay_matched",
-   "why": "The broker declared $673.20 under 6911.10 but our goods are worth $612.00, so duty at 12% should be $73.44, not $80.78, and I found no message agreeing to the difference. The other code is printed 6912.O0 with a letter O, probably a misprint of 6912.00, so check that line's $1,518.00 value against our goods before paying its $148.76.",
    "proof": [],
    "names": [],
    "tool": null
@@ -3083,42 +2450,6 @@
    "proof": [],
    "names": [],
    "tool": "supplier"
-  },
-  "47d882b8879254b03f60": {
-   "step": "answer",
-   "about": "PO-4121",
-   "action": "pay_matched",
-   "why": "The account differs from ours only by a letter l where we have a 1, and the same scan misreads other characters (KARA8URAN, KCAl71556), so pay EUR 957.60 to the account on file. Quantities and prices match our order and the warehouse count exactly.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
-  "b497d374c67d06a517f7": {
-   "step": "answer",
-   "about": "QMHU-632708-2",
-   "action": "pay_matched",
-   "why": "Blue Meridian billed ocean freight for 4 pallets ($739.00), but we booked 2 and that charge is not in the quote. I found no message where anyone here agreed to the extra pallets, so pay only what our booking and quote support.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
-  "898912e5b75f4ca63f32": {
-   "step": "answer",
-   "about": "QMHU-383465-4",
-   "action": "pay_matched",
-   "why": "Code 69l1.10 on line 9 looks like 6911.10 with a letter l in place of the 1, and the duty sums on the page add up to USD 261.80. Pay only the duty our own records support for this shipment; I found no written approval for any difference, and I could not check the bank account.",
-   "proof": [],
-   "names": [],
-   "tool": null
-  },
-  "9d314e1ce19bdc326c12": {
-   "step": "answer",
-   "about": "QMHU-703992-2",
-   "action": "pay_matched",
-   "why": "The checks did not find the $414.00 \"Ocean freigh 2 pallets\" line in the quote, and no message shows anyone here agreed to it, so pay only what the quote supports. The line may just be a misprint of ocean freight, so compare it with the quote before you decide.",
-   "proof": [],
-   "names": [],
-   "tool": null
   },
   "201ea8ff7d1bde2cbab9": {
    "step": "look",
@@ -3146,6 +2477,249 @@
    "proof": [],
    "names": [],
    "tool": null
+  },
+  "2ef2e32744eedb997f64": {
+   "step": "answer",
+   "about": "QMHU-682200-2",
+   "action": "pay_matched",
+   "why": "The ocean freight line reads $12.00 but our quote is $412.00, and with $412.00 the lines add up to exactly the $686.00 total, so a digit was probably lost. Pay the $686.00 our quote supports; no other freight bill for this container turned up.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "5d0226cf3a2387aabfd7": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "7ac136a3c9215ce7cb69": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "adf579022bc51718929c": {
+   "step": "look",
+   "about": "########858-8",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "38b9fe59691b0fd3c7f5": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "8b9b2d78f1742b3e58f0": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "19bf502ec93f0af50208": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "7e26514b49d28b5da359": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c18e1212f8a9c6c31126": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "e09a7236e0a12b16dbec": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "b27c90787fce0017c0b4": {
+   "step": "look",
+   "about": "########858-8",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "9e6c58333b61de3a7a2c": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ef52c800c220559993ac": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "fa257049452220a77567": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "b1ce2c31a3c2f1e245db": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "3d90d36c04f4219e5cb5": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "The supplier billed new, higher prices, but Dana only replied that she had to check with finance, and no agreement is on file. Pay $1,314.00 at the ordered prices instead of $1,423.80; the bank account matches the one we have.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "289cc2487196abd4d92f": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "676f839b23e7b3c70288": {
+   "step": "answer",
+   "about": "########858-8",
+   "action": "reject",
+   "why": "We have no shipment matching container ########858-8, and there are no emails or other bills about it, so nothing shows we owe this 202.68 USD duty. The first part of the container number is not legible on our copy, so ask the broker for the full number and the entry papers if you think it could be ours.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "10c48fc5e396c82bc10b": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "f69392d8f098c9058f4c": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_matched",
+   "why": "Code 6911.10 was charged at 16.5% instead of 12%, so its duty should be USD 29.48, not 40.54, and the total due USD 250.74, not 261.80. The only written approval for this container is Dana's for a USD 64.00 congestion surcharge from the forwarder, which does not cover this duty difference.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "a1f782e273d2ecdffab9": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "72345ce8e953f674a7eb": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices only for PO-4090 (MSG-1088), not for PO-4127, so the ordered prices of $3.90 and $2.80 still apply. At the billed 216 pieces each that is $1,447.20 instead of $1,557.36, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "4491abc93c56964cd62e": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "b36ba94c1c62b6414e08": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "We booked 2 pallets at a quoted $429.00 for ocean freight, but the bill charges $739.00 for 4 pallets. I found no message where anyone at Quillmoor Home agreed to the extra $310.00, so pay only what the booking and quote support.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "1a11486a5b8de597284f": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "03d3e0c1c553f30727d2": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "The broker declared $673.20 under code 6911.10 but our goods are worth $612.00, so duty at 12% should be $73.44, not $80.78. Nobody here agreed to the higher value in the messages I found, so pay $222.20 instead of $229.54 and ask the broker to correct the entry.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "76dfee85e3bf3258892a": {
+   "step": "answer",
+   "about": "PO-4126",
+   "action": "pay_matched",
+   "why": "Pay USD 460.80 for the 72 trays we ordered and counted at the agreed USD 6.40, and leave out the USD 182.00 export packing, which is not on the order and which no message shows we agreed to. The account on the page reads S503 where ours on file is 5503, which looks like a scanning slip (72 also reads as 7Z), so pay only to the account on file.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
   }
  }
 }
