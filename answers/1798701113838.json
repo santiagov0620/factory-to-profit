@@ -1,0 +1,234 @@
+{
+ "answers": {
+  "dd0b006a24a5cade08c3": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9c7e619bc57c07cc9731": {
+   "step": "answer",
+   "about": "PO-4104",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted the billed prices of $3.76 and $4.20 in writing for PO-4104 on 2026-06-02, and no later message takes that back. The bank account matches the one on file, and the checks raised only these two price differences.",
+   "proof": [
+    "MSG-1011"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "e34be26344d814182713": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "d402129483ebff1839a2": {
+   "step": "look",
+   "about": "QMHU-838162-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "b3a917a2ce13010eacf7": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "4fadc947442fb2fa327d": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "8d2507351093bb99152a": {
+   "step": "look",
+   "about": "QMHU-650024-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "42028a5de2268a291a08": {
+   "step": "look",
+   "about": "QMHU-682200-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "00a5d93df149ac4393c8": {
+   "step": "look",
+   "about": "QMHU-3344####",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "0428bd70499b16876124": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "5f9525aed509d441dc61": {
+   "step": "answer",
+   "about": "QMHU-695502-4",
+   "action": "reject",
+   "why": "We never booked shipment QMHU-695502-4, and there are no emails or other bills about it. The 686.00 USD freight bill BM-93728 appears to belong to somebody else, so we do not owe it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "2520c8d19143ca34d9a7": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "9239cc4aec03b61daa08": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "e3ecaf368aaae1a88e32": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "0d6456effbbcc59a543f": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "0f781c5211f653113511": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "81980982924e2f45b33a": {
+   "step": "look",
+   "about": "PO-4124",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "fdaa2b8c7c540040d0f0": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ea0823bfd63f2837d50b": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "3f34d3cf0a7b4c5e9c7b": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "f4d37eb728f18a013944": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9b30dff2cf1f4e158f36": {
+   "step": "answer",
+   "about": "QMHU-703992-2",
+   "action": "pay_matched",
+   "why": "The broker charged 9.5% duty on code 4602.12, but our rate for it is 5%, so $62.58 is supported on $1,251.60 instead of $118.90. I found no message where anyone here agreed to the higher rate, and no other bill for this container.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "d5dce374d5e3f49fd352": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_billed",
+   "why": "The only difference is the $64.00 port congestion surcharge, which was not in the quote. Dana Whitlock approved exactly that amount for this shipment in writing on 2026-08-30, and no later message takes it back.",
+   "proof": [
+    "MSG-1079"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "e74f1360ee8f2363e821": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a706cd376559be73492c": {
+   "step": "look",
+   "about": "QMHU-406584-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
