@@ -18,7 +18,7 @@ Quillmoor Home, the company in this project, is invented. So are its factories, 
 
 ## The exam
 
-I built it looking at one invented quarter. Then I froze the code (commit @FREEZE@) and ran it once on another quarter that nobody had seen: @ORDERS@ orders, @PAPERS@ papers and @MISTAKES@ mistakes hidden in them.
+I built it looking at one invented quarter. Then I froze the code (commit @FREEZE@) and gave it another quarter that nobody had seen: @ORDERS@ orders, @PAPERS@ papers and @MISTAKES@ mistakes hidden in them. The model answered it once.
 
 | | Result |
 |---|---|
@@ -31,7 +31,11 @@ The bills asked for @BILLED@ and the company owed @OWED@.
 
 **The same model alone.** I also gave the model everything in a single prompt, the bill, the order, the count, the quote and the emails, and asked how much to pay. It got **@ALONE@ of @APAPERS@** amounts right@ALONEOFF@. @VERDICT@
 
-What this does not show: the papers are clean text, not scans, and I planted the mistakes myself. Model: `@MODEL@`, answers saved on @DATE@ in [`exam/answers`](exam/answers), so you can replay the exam without a key.
+@SCANS@
+
+What this does not show: the papers are invented and I planted the mistakes myself. Model: `@MODEL@`, answers saved on @DATE@ in [`exam/answers`](exam/answers), so you can replay the exam without a key.
+
+The first time I froze the code, the exam quarter stopped the program before the first question to the model: one delivery had none of the goods we ordered. I did not open that quarter. I invented others until the same thing happened, fixed that and two smaller things they showed, and froze the code again.
 
 ## How it works
 
@@ -58,6 +62,7 @@ The decisions behind this, and their price, are in [DESIGN.md](DESIGN.md).
 ## How I know it works
 
 * A second calculation, written apart and sharing no code with the engine, must agree on every order. One cent of difference fails the test.
+* `npm run quarters` invents quarter after quarter and checks each one the same way. @QUARTERS@
 * `npm run crash` kills the program at each of the @PLACES@ places where it can die in a small world, one run per place, and checks the final books every time.
 * Other tests play a month with calls that fail or do the work and never answer, news that arrives twice, parcels reported before their order, and a different ERP.
 

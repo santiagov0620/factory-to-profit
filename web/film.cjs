@@ -15,7 +15,7 @@ async function film(browser, name, act) {
   await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 92, maxWidth: 1920, maxHeight: 1080 })
   await act({ page, wait, look, click, point })
   await cdp.send('Page.stopScreencast'); await wait(200)
-  fs.writeFileSync(`${dir}/list.txt`, frames.map((f, i) => `file '${f.file}'\nduration ${Math.max(0.01, (frames[i + 1]?.t ?? f.t + 1) - f.t).toFixed(3)}`).join('\n') + `\nfile '${frames.at(-1).file}'\n`)
+  fs.writeFileSync(`${dir}/list.txt`, frames.map((f, i) => `file '${f.file}'\nduration ${Math.max(0.01, (frames[i + 1]?.t ?? f.t + 4) - f.t).toFixed(3)}`).join('\n') + `\nfile '${frames.at(-1).file}'\n`)
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-vf', 'fps=30,scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', `${out}/${name}.mp4`])
   await page.close(); console.log(name, frames.length, 'frames')
 }
@@ -29,7 +29,7 @@ const ACTS = {
   plug: async ({ page, wait, look, click }) => {
     await look('#plug', 'start', 30); await wait(1000); await click('#go'); await page.waitForFunction(() => document.querySelector('#go').textContent === 'Pull the plug', null, { timeout: 40000 })
     for (const ms of [3200, 2600, 3000]) { await wait(ms); await click('#go'); await page.waitForFunction(() => document.querySelector('#go').textContent === 'Start a new program'); await wait(1900); await click('#go'); await page.waitForFunction(() => document.querySelector('#go').textContent === 'Pull the plug') }
-    await page.waitForSelector('#verdict:not([hidden])', { timeout: 60000 }); await wait(3500)
+    await page.waitForSelector('#verdict:not([hidden])', { timeout: 60000 }); await look('#plug', 'start', 110); await wait(3500)
   },
 }
 ;(async () => { const browser = await chromium.launch(); for (const [n, a] of Object.entries(ACTS)) if (!only || only === n) await film(browser, n, a); await browser.close(); server.close() })()

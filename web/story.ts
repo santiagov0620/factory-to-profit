@@ -1,4 +1,4 @@
-// Plays the exam quarter with its saved answers and keeps what the page needs: a few orders with every paper behind them,
+// Plays both quarters with their saved answers and keeps what the page needs: a few orders with every paper behind them,
 // all the bills that were stopped, and the numbers a clean run of the plug demo must end with.
 import { existsSync, readFileSync } from 'node:fs'
 import { brain, remember } from '../src/ai/brain.ts'
@@ -18,18 +18,22 @@ export interface Trail { title: string; from: string; lines: string[]; at: numbe
 export interface Piece { kind: 'goods' | 'freight' | 'duty' | 'fee' | 'parcel' | 'profit'; label: string; amount: number; trail: Trail | null }
 export interface OrderStory { id: string; product: string; day: string; paid: number; pieces: Piece[]; late: { day: string; before: number; after: number; what: string } | null }
 export interface CaseStory { doc: string; kind: string; from: string; ref: string; lines: string[]; at: number[]; findings: string[]; said: string | null; why: string | null; proof: { from: string; text: string }[]; right: string; ok: boolean; billed: number; paid: number; currency: string }
-export interface Story { quarter: string; orders: OrderStory[]; cases: CaseStory[]; result: any; books: Record<string, number>; plug: { books: string; steps: number }; units: number }
+export interface Story { quarter: string; orders: OrderStory[]; cases: CaseStory[]; result: any; scans: any; books: Record<string, number>; plug: { books: string; steps: number }; units: number }
 
 const long = (t: string) => new Date(t.slice(0, 10) + 'T00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })
 
 export async function story(): Promise<Story> {
-  const exam = new URL('../exam/results/exam.json', import.meta.url), dev = new URL('../exam/results/dev.json', import.meta.url), file = existsSync(exam) ? exam : existsSync(dev) ? dev : null
-  const result = file ? JSON.parse(readFileSync(file, 'utf8')) : null, w = build(result?.seed ?? 11)
-  const ai = result ? brain(remember(JSON.parse(readFileSync(new URL(`../exam/answers/${result.quarter}.json`, import.meta.url), 'utf8')))) : standin(w)
-  const db = await Db.open()
-  await setup(db, w); await drive({ world: w, db, out: await outsiders(), ai, desk: agreeable })
+  const read = (f: string) => { const u = new URL(`../exam/${f}.json`, import.meta.url); return existsSync(u) ? JSON.parse(readFileSync(u, 'utf8')) : null }
+  /** A quarter as it went with the saved answers of the model. */
+  const quarter = async (which: 'dev' | 'exam') => {
+    const result = read(`results/${which}`), w = build(result.seed), db = await Db.open()
+    await setup(db, w); await drive({ world: w, db, out: await outsiders(), ai: brain(remember(read(`answers/${which}`))), desk: agreeable })
+    return { result, w, db, docs: new Map((await db.query('select * from documents')).map(d => [d.id, d])) }
+  }
+  // The orders come from the practice quarter, where a freight bill arrived late and changed some of them. The bills come from the exam.
+  const { db, docs } = await quarter('dev'), sat = await quarter('exam')
 
-  const docs = new Map((await db.query('select * from documents')).map(d => [d.id, d])), all = await profits(db), orders: OrderStory[] = []
+  const all = await profits(db), orders: OrderStory[] = []
   const taken = new Set<string>()
   const changes = await db.query('select order_id, doc, sum(amount)::int as v, max(at) as at from cost_changes group by order_id, doc order by order_id')
   const rows = await db.query(`select o.id, o.at, l.sku, h.lot, h.lo, h.hi, t.units, t.shipment, t.po from orders o join order_lines l on l.order_id = o.id join holdings h on h.order_id = o.id join lots t on t.id = h.lot and t.sku = l.sku
@@ -63,15 +67,15 @@ export async function story(): Promise<Story> {
     })
   }
 
-  const cases: CaseStory[] = [], said = new Map(w.events.flatMap(e => (e.type === 'message' ? [[e.message.id, e.message] as const] : [])))
-  for (const x of await db.query(`select * from exceptions where kind in ('invoice', 'freight_bill', 'customs_entry') order by at, id`)) {
-    const d = docs.get(x.ref)!, t = w.truth.find(t => t.doc === x.ref)!
+  const cases: CaseStory[] = [], said = new Map(sat.w.events.flatMap(e => (e.type === 'message' ? [[e.message.id, e.message] as const] : [])))
+  for (const x of await sat.db.query(`select * from exceptions where kind in ('invoice', 'freight_bill', 'customs_entry') order by at, id`)) {
+    const d = sat.docs.get(x.ref)!, t = sat.w.truth.find(t => t.doc === x.ref)!
     cases.push({ doc: d.id, kind: d.kind, from: d.sender, ref: d.ref ?? t.ref, lines: d.text, at: x.findings.flatMap((f: any) => (f.at ? [f.at] : [])), findings: x.findings.map((f: any) => f.text), said: x.proposal?.action ?? null, why: x.proposal?.why ?? null,
       proof: (x.proposal?.proof ?? []).flatMap((id: string) => (said.has(id) ? [{ from: said.get(id)!.from, text: said.get(id)!.text }] : [])), right: t.action, ok: !!x.proposal && goodCall(t, x.proposal.action, d.payable), billed: d.billed ?? t.billed, paid: d.payable ?? 0, currency: t.currency })
   }
   const pw = build(PLUG.seed, PLUG.plan), pdb = await Db.open(), pout = await outsiders()
   await setup(pdb, pw); await drive({ world: pw, db: pdb, out: pout, ai: standin(pw), desk: agreeable })
-  return { quarter: result?.quarter ?? 'none', orders, cases, result, books: await balances(db), plug: await ending(pdb), units: (await db.query('select sum(units)::int as n from lots'))[0]!.n }
+  return { quarter: 'exam', orders, cases, result: sat.result, scans: read('results/scans'), books: await balances(db), plug: await ending(pdb), units: (await db.query('select sum(units)::int as n from lots'))[0]!.n }
 }
 import { goodCall } from '../exam/score.ts'
 import { productBySku } from '../src/world/catalog.ts'

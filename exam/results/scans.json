@@ -1,0 +1,66 @@
+{
+ "quarter": "scans",
+ "seed": 20261231,
+ "model": "claude-opus-5-6",
+ "date": "2026-12-31",
+ "system": {
+  "papers": 59,
+  "readRight": 42,
+  "readWrong": [
+   "DOC-013",
+   "DOC-025",
+   "DOC-036",
+   "DOC-043"
+  ],
+  "readAgain": 15,
+  "unreadable": 13,
+  "mistakes": 22,
+  "caught": 22,
+  "missed": [],
+  "goodPapers": 33,
+  "agreedChanges": 4,
+  "falseStops": [
+   "DOC-008",
+   "DOC-012",
+   "DOC-014",
+   "DOC-015",
+   "DOC-016",
+   "DOC-020",
+   "DOC-021",
+   "DOC-025",
+   "DOC-026",
+   "DOC-030",
+   "DOC-035",
+   "DOC-038",
+   "DOC-043",
+   "DOC-045",
+   "DOC-055",
+   "DOC-059"
+  ],
+  "suggestions": 29,
+  "right": 26,
+  "wrong": [
+   "DOC-013 surcharge: said hold, right was pay_matched",
+   "DOC-025 clean: said reject, right was pay_billed",
+   "DOC-036 wrong_item: said hold, right was pay_matched"
+  ],
+  "lowered": 0,
+  "billed": 4730386,
+  "owed": 4161618,
+  "overpaid": 0,
+  "underpaid": 1133240,
+  "orders": 961,
+  "ordersExact": 961,
+  "profitTrue": 6380775,
+  "profitError": 0
+ },
+ "modelAlone": {
+  "papers": 59,
+  "right": 58,
+  "wrong": [
+   "DOC-036 wrong_item: said 0 and hold, right was 0"
+  ],
+  "overpaid": 0,
+  "underpaid": 0
+ }
+}
