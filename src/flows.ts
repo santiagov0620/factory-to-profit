@@ -65,7 +65,7 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
 
       let action: Decision['action'] = 'pay_billed', by = 'rules'
       if (checked.findings.length) {
-        const file: CaseFile = { doc, kind, ref, at: ctx.now(), reading, findings: checked.findings }
+        const file: CaseFile = { doc, kind, ref, at: ctx.now(), page: page.text, reading, findings: checked.findings }
         const idea = bad.length ? null : await ctx.outside<Proposal>('investigate', { send: () => ai.investigate(file, looker(ctx.db, ctx.now())) })
         await ctx.step('ask a person', async q => {
           const g = idea ? await guard(q, idea, file) : null

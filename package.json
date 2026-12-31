@@ -12,6 +12,7 @@
     "build": "node web/build.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "@electric-sql/pglite": "0.6.4"
   },
   "devDependencies": {

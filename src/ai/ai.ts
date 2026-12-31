@@ -5,7 +5,7 @@ import type { Action, DocKind } from '../world/build.ts'
 
 export interface Page { id: string; kind: DocKind; sender: string; text: string[] }
 export interface Proposal { action: Action; why: string; /** Ids of the messages that support it. */ proof: string[] }
-export interface CaseFile { doc: string; kind: DocKind; ref: string; at: string; reading: Reading; findings: Finding[] }
+export interface CaseFile { doc: string; kind: DocKind; ref: string; at: string; page: string[]; reading: Reading; findings: Finding[] }
 export type Tool = (name: string, about: string) => Promise<string>
 export interface Ai {
   read(page: Page, problems: string[]): Promise<Reading>
