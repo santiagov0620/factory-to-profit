@@ -1,0 +1,145 @@
+{
+ "answers": {
+  "4619686f2685447e44c0": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "857642a6a999a0ad7ebe": {
+   "step": "look",
+   "about": "QMHU-838162-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "20bafda1fcd68286fab9": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "29b3f0741254274f0326": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "22776c4a7ddde8d63990": {
+   "step": "look",
+   "about": "QMHU-650024-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e9eeabb9bad7dac9d08d": {
+   "step": "answer",
+   "about": "QMHU-3344####",
+   "action": "hold",
+   "why": "The last digits of the container number are unreadable on our copy, so \"never booked\" may only mean we could not look it up, and I cannot tell whether we owe this 789.00. Call Blue Meridian on a number we already had to get the full container number, then check the booking, the charges and the bank account before paying or rejecting.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "bef3d14daea8462543de": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "1a2a69768d173dec3ed7": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "1a771380dd88c88b1c56": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "84dbb4ef2c9d648f3cb5": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "26ee3a50964d3950f757": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "42ebaa67b3dcde8d5f35": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "68bbf2e8ccca5072f911": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "e8a41ac0fa72cc62e850": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The unknown line is our 28 cm bread basket under the supplier's own name (same quantity and price as our order), but we received 72 of the 96 billed, and the supplier admits in MSG-1081 that 24 were left out. Pay USD 711.60 instead of USD 790.80: 72 bread baskets at 3.30 plus 30 laundry baskets at 15.80.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "8142f9e7b5b5a17271d0": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  }
+ },
+ "failed": {}
+}
