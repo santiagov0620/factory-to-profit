@@ -1,0 +1,93 @@
+{
+ "answers": {
+  "09a089c63f3efd0a36b8": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Pay €208.80 for the 144 tumblers, which match our order, agreed price and warehouse count. Leave out €854.40 for 96 lidded sugar bowls: we ordered 96 smoked glass vases at that same price, the warehouse has counted neither item, and we found no message agreeing to a swap.",
+   "proof": [],
+   "tool": null
+  },
+  "191e43438dfc88050a16": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "2b2d197c8517f2856a19": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "We ordered and counted 48 lamps at an agreed 18.50 USD each, so we owe 888.00 USD, but the bill asks for 888.00 EUR and we found no message agreeing to a change of currency. The bank account matches the one on file and no other bill for this order was found, so pay 888.00 in USD.",
+   "proof": [],
+   "tool": null
+  },
+  "e40569ebf69896703a6b": {
+   "step": "answer",
+   "about": "PO-4111",
+   "action": "pay_matched",
+   "why": "Our order, the warehouse count and the bill's own lines all support $2,182.00, but the stated total is $2,456.00. Nothing on the bill explains the extra $274.00 and we found no message agreeing to it; the bank account matches the one on file.",
+   "proof": [],
+   "tool": "order"
+  },
+  "8ae967ea06c135ad19f0": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "be5da364753c74e35edc": {
+   "step": "answer",
+   "about": "PO-4121",
+   "action": "pay_matched",
+   "why": "Pay €1,250.80, not the billed €1,372.42: all 64 jugs and 78 dishes were counted in, but both are billed above our order prices, €121.62 in total. The bill says D. Whitlock approved new prices by phone, but we found no message from our side confirming that; the bank account matches the one on file.",
+   "proof": [],
+   "tool": "order"
+  },
+  "6916b1afdbdfab7c7a3c": {
+   "step": "answer",
+   "about": "PO-4122",
+   "action": "pay_matched",
+   "why": "Both unit prices are above our order and we found no message agreeing to the increase, so pay €1,192.80 instead of the billed €1,257.60 (€64.80 less). The warehouse counted all 72 bowls and 168 cups, the bank account matches the one on file, and there is no other bill for this order.",
+   "proof": [],
+   "tool": "papers"
+  },
+  "183a03bc3870fa395a11": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "pay_matched",
+   "why": "The $231.00 export packing surcharge is not on our order, and we found no message where anyone here agreed to it. Pay $1,852.20 for the 48 dome pendants and 42 arc table lamps, which match our order, agreed prices and warehouse count, to the bank account we have on file.",
+   "proof": [],
+   "tool": null
+  },
+  "7f4d2ae4530904f876fc": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The bill charges for 144 ribbed tumblers but the warehouse counted 96, and no message shows that we agreed to pay for the missing 48. Pay EUR 940.20 instead of EUR 1,009.80; prices, the 90 vases and the bank account all match our records.",
+   "proof": [],
+   "tool": null
+  },
+  "1c1f0a5c453188b10f0b": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "0ac3a0598e39565d845d": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "reject",
+   "why": "JRS-7859 bills USD 1,058.40 for PO-4127, the same total that JRS-7819 already billed on 2026-08-19, and we ordered and received these goods only once. JRS-7819 is still waiting for a person, so settle the order through that bill and do not pay this one.",
+   "proof": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
