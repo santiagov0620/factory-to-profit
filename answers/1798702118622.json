@@ -1,0 +1,183 @@
+{
+ "answers": {
+  "25fbfc6435f2f9da8f20": {
+   "step": "answer",
+   "about": "PO-4103",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted USD 2.37 for the mug and USD 4.11 for the bowl in writing on 2026-06-02, and the bill uses exactly those prices. The bank account reads the same as ours except for a letter O where we have a zero, which looks like a scanning slip (the page also has \"120Z\" for 12OZ), so pay to the account on file.",
+   "proof": [
+    "MSG-1011"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "85a3557e7110e876d849": {
+   "step": "answer",
+   "about": "QMHU-687695-5",
+   "action": "pay_matched",
+   "why": "The $95.00 terminal handling charge was not in the quote, and no message shows anyone at Quillmoor Home agreed to it. Pay the quoted freight and delivery, $591.00, and leave out the $95.00.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "a5be17ba145e53d317d7": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "45fbf00ceed1f65b5ce5": {
+   "step": "look",
+   "about": "PO-414",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "f477b287fa3a0b4bd0bf": {
+   "step": "answer",
+   "about": "PO-4108",
+   "action": "reject",
+   "why": "Invoice FT 2026/949, already approved, bills PO-4108 for the same total of EUR 1,145.60. The warehouse counted only one delivery of 80 jugs and 48 salad bowls, so this second bill repeats the first and is not owed.",
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "0d734033feb6f5145444": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "6842408a7d51fc3a2661": {
+   "step": "look",
+   "about": "PO-4110",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "749a04c02bd1ef620666": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "947ac49a7cba0f036523": {
+   "step": "look",
+   "about": "QMHU-445431-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ee16c3f4756adb93f04f": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "35a418d8e6cb4ad36ec9": {
+   "step": "look",
+   "about": "QMHU-759936-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "d0e10494d0b3a7bbe39a": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "a42588b5a1180685faa5": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "3dd39b540cd3251225b1": {
+   "step": "answer",
+   "about": "PO-4119",
+   "action": "pay_matched",
+   "why": "Both prices are above our order (bowl €11.90 against €11.20, jug €8.09 against €7.60), and we found no message agreeing to the increase. At the ordered prices the billed quantities come to €1,760.00, which is €111.44 less than the bill, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "c0bc1708d19ea78e9f04": {
+   "step": "look",
+   "about": "QMHU-722309-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "bd2d763f9f8f561ef003": {
+   "step": "answer",
+   "about": "PO-4121",
+   "action": "pay_matched",
+   "why": "\"Oval tray rattan 28\" looks like our bread basket, 28 cm: the size, the 168 pieces and the $3.30 price all match our order, and 168 were received but not billed. Pay $1,053.60, which is what our order and count support; the printed total is a misprint or misread, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 9,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": "papers"
+  },
+  "7a180e4d26b979f20fc0": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "c9a2288c7a28e4185cef": {
+   "step": "answer",
+   "about": "PO-4124",
+   "action": "pay_matched",
+   "why": "The bill is for 84 throws but we received 60, and the supplier admits in MSG-1072 that 24 were left out by mistake. Pay for the 60 received, which is 5 dozen at 175.20 or USD 876.00; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "c886435f9410390946b9": {
+   "step": "look",
+   "about": "QMHU-595605-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
