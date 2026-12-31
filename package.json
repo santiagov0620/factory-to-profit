@@ -9,6 +9,7 @@
     "test": "node --test --test-reporter=dot 'test/*.test.ts'",
     "types": "tsc --noEmit",
     "crash": "node test/crash-everywhere.ts",
+    "quarters": "node test/many-quarters.ts",
     "exam": "node exam/run.ts exam",
     "build": "node web/build.ts"
   },

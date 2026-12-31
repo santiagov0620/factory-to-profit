@@ -82,15 +82,16 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
           if (names.length) await log(q, ctx.now(), by, 'taught a name', doc, { names })
         })
       }
-      if (action === 'reject' || bad.length) { await ctx.step('reject', async q => { await q.query(`update documents set status = 'rejected', payable = 0 where id = $1`, [doc]); await log(q, ctx.now(), by, 'rejected', doc) }); return }
+      // When none of what we ordered came, our records support paying nothing.
+      if (action === 'reject' || bad.length || (action !== 'pay_billed' && !checked.matched)) { await ctx.step('reject', async q => { await q.query(`update documents set status = 'rejected', payable = 0 where id = $1`, [doc]); await log(q, ctx.now(), by, 'rejected', doc) }); return }
 
       const pay = await ctx.step('book it', async q => {
         const full = action === 'pay_billed', amount = full ? checked.billed : checked.matched, currency = full ? ((reading as InvoiceReading).currency ?? 'USD') : checked.currency
         const usd = toUsd(amount, await rate(q, currency, checked.date)), lots = await lotsOf(q, kind, ref), part = KIND[kind]
         const [v] = kind === 'invoice' ? await q.query('select s.* from suppliers s join purchase_orders p on p.factory = s.id where p.id = $1', [ref]) : await q.query('select * from suppliers where id = $1', [VENDOR[kind]])
-        const shares = share(kind, lots, usd, full ? checked.parts.billed : checked.parts.matched)
+        const shares = !lots.length ? [] : share(kind, lots, usd, full ? checked.parts.billed : checked.parts.matched)
         for (const [i, l] of lots.entries()) await setCost(q, `bill/${doc}`, ctx.now(), l.id, part, shares[i]!, false, doc)
-        await post(q, `bill/${doc}`, ctx.now(), `Bill from ${d.sender}`, doc, [[accrued[part], usd], ['owed to suppliers', -usd]])
+        await post(q, `bill/${doc}`, ctx.now(), `Bill from ${d.sender}`, doc, [[lots.length ? accrued[part] : 'paid without goods', usd], ['owed to suppliers', -usd]])
         const held = action === 'hold', due = plus(checked.date, v!.terms, 600)
         await q.query(`insert into payments(id, doc, payee, bank, currency, amount, usd, due, status) values($1, $2, $3, $4, $5, $6, $7, $8, $9)`, [`PAY-${doc}`, doc, v!.name, v!.bank, currency, amount, usd, due, held ? 'held' : 'planned'])
         await q.query('update documents set status = $2, payable = $3 where id = $1', [doc, held ? 'held' : 'approved', amount])
@@ -224,7 +225,8 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
         if (s.price === e.price) agreed = s.price
         else if (e.price === was) { if (await again(() => out.erp.write(s.sku, 'price', String(s.price), String(e.price)))) agreed = s.price }
         else if (s.price === was) patch.price = e.price
-        else await ctx.db.query(`insert into runs(id, kind, input) values($1, 'price', $2) on conflict do nothing`, [`price/${s.sku}/${was}/${e.price}/${s.price}`, { sku: s.sku, erp: e.price, store: s.price, was }])
+        // One open question for each product. The same three prices can clash again months later, so the name of the question carries this round.
+        else await ctx.db.query(`insert into runs(id, kind, input) select $1, 'price', $2 where not exists(select 1 from runs where kind = 'price' and input->>'sku' = $3 and status <> 'done') on conflict do nothing`, [`price/${s.sku}/${ctx.run}`, { sku: s.sku, erp: e.price, store: s.price, was }, s.sku])
         if (Object.keys(patch).length && (await again(() => out.store.update(s.sku, patch, s.version))) && patch.price) agreed = patch.price
         if (agreed !== null && s.price !== e.price) ctx.bomb(`copied the price of ${s.sku}, not remembered`)
         if (agreed !== null && String(agreed) !== base.get(s.sku)) await ctx.db.tx(async q => {

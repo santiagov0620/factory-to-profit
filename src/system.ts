@@ -86,7 +86,8 @@ export async function drive({ world, db, out, ai, desk, chaos = calm, onCrash, u
     for (;;) try { return await fn() } catch (e) { if (!(e instanceof Crash)) throw e; crashes++; onCrash?.(); engine = boot() }
   }
   const settle = () => survive(async () => { do { await engine.drain(); await desk(db, now) } while (await engine.drain()) })
-  const end = until ?? [plus(world.end, 1), plus(world.events.at(-1)!.at, 2)].sort()[1]!
+  // It stops after the last night's work, so nothing is left halfway to the accounting app.
+  const end = until ?? day([plus(world.end, 1), plus(world.events.at(-1)!.at, 2)].sort()[1]!) + 'T23:30'
   const night = async () => { if (nights) for (const kind of ['bank', 'sync', 'push']) await start(db, `${kind}/${day(now)}`, kind, {}); await settle() }
   let tick = day(now) + 'T23:00'
   /** Moves the clock, stopping for every appointment on the way. */

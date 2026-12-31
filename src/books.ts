@@ -4,7 +4,7 @@ import type { Q } from './db.ts'
 export type Account =
   | 'bank' | 'store balance' | 'inventory' | 'refunds due from customs'
   | 'owed for goods, not billed' | 'owed for freight, not billed' | 'owed for duty, not billed' | 'owed to suppliers' | 'owed for parcels' | 'paid by customers, not shipped' | 'opening equity'
-  | 'sales' | 'returns' | 'cost of goods sold' | 'damaged goods' | 'parcel cost' | 'store fees' | 'bank fees' | 'exchange difference'
+  | 'sales' | 'returns' | 'cost of goods sold' | 'damaged goods' | 'parcel cost' | 'store fees' | 'bank fees' | 'paid without goods' | 'exchange difference'
 
 export const accrued = { goods: 'owed for goods, not billed', freight: 'owed for freight, not billed', duty: 'owed for duty, not billed' } as const
 

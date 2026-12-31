@@ -5,7 +5,8 @@
  "date": "2026-12-31",
  "system": {
   "papers": 59,
-  "readRight": 55,
+  "readRight": 59,
+  "readWrong": [],
   "readAgain": 0,
   "unreadable": 0,
   "mistakes": 22,

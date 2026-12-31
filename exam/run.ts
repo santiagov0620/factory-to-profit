@@ -1,6 +1,7 @@
 // Plays a quarter with the saved answers of the model and prints the score.
 //   node exam/run.ts dev               the quarter we were allowed to look at while building
 //   node exam/run.ts exam              the quarter nobody had seen. It was run once, after the code was frozen
+//   node exam/run.ts scans             the exam quarter again, with every page damaged like a bad scan
 //   add --live to ask the model for the answers that are missing (VIA=claude-code, VIA=relay or an API key)
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import type { Ai } from '../src/ai/ai.ts'
@@ -12,14 +13,16 @@ import { Db } from '../src/db.ts'
 import { drive, outsiders, setup } from '../src/system.ts'
 import { build } from '../src/world/build.ts'
 import { alone, scoreAlone } from './alone.ts'
+import { scanned } from './scan.ts'
 import { score } from './score.ts'
 
-export const SEEDS = { dev: 11, exam: 20261231 } as const
-const args = process.argv.slice(2), which = args[0] === 'exam' ? 'exam' : 'dev', live = args.includes('--live')
+export const SEEDS = { dev: 11, exam: 20261231, scans: 20261231 } as const
+const args = process.argv.slice(2), which = args[0] === 'exam' || args[0] === 'scans' ? args[0] : 'dev', live = args.includes('--live')
 const file = new URL(`./answers/${which}.json`, import.meta.url)
 const saved: Saved = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { model: MODEL, date: new Date().toISOString().slice(0, 10), answers: {} }
 
-const w = build(SEEDS[which]), db = await Db.open()
+const sharp = build(SEEDS[which]), w = which === 'scans' ? scanned(sharp, 1) : sharp
+const page = new Map(sharp.events.flatMap(e => (e.type === 'document' ? [[e.doc.id, e.doc.text] as const] : []))), db = await Db.open()
 let missing = new Map<string, Question>()
 const used = new Set<string>(), recall: Ask = async q => { const a = await remember(saved)(q); used.add(await keyOf(q)); return a }
 /** While answers are missing we go on with the known ones, only to find out which questions come next. */
@@ -28,7 +31,7 @@ const later = <T>(first: Promise<T>, then: () => Promise<T>) => first.catch(asyn
 async function play() {
   used.clear()
   const real = brain(recall), known = standin(w)
-  const ai: Ai = { read: (p, x) => later(real.read(p, x), () => known.read(p, x)), investigate: (f, l) => later(real.investigate(f, l), () => known.investigate(f, l)) }
+  const ai: Ai = { read: (p, x) => later(real.read(p, x), () => known.read({ ...p, text: page.get(p.id)! }, [])), investigate: (f, l) => later(real.investigate(f, l), () => known.investigate(f, l)) }
   await db.wipe(); await setup(db, w)
   await drive({ world: w, db, out: await outsiders(), ai, desk: agreeable })
   const direct = await alone(w, q => later(recall(q), async () => ({ pay: '0', hold: false, why: '' })))
