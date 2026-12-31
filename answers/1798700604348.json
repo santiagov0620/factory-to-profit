@@ -1,0 +1,243 @@
+{
+ "answers": {
+  "c40c62c8778000cef033": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "a4e70cf86dea2c8c8409": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "643a1788efd8eb5f4543": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "bb3ec0d5343bb381e3fc": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "aa32706df3c4fa3a652e": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ab4514c0d9be2e2447c9": {
+   "step": "answer",
+   "about": "QMHU-334419-1",
+   "action": "pay_matched",
+   "why": "The $99.00 port congestion surcharge was not in the quote, and the only message is the forwarder's own warning that one might come, with no agreement from Quillmoor Home. Pay the other three lines, $690.00, and leave out the surcharge.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "5d458783bb80717ec953": {
+   "step": "answer",
+   "about": "PO-4114",
+   "action": "pay_billed",
+   "why": "Dana Whitlock agreed in writing on 2026-06-30 to a one-time mould cost of USD 204.00 for PO-4114, billed as its own line. The bill charges exactly that amount, and the checks found nothing else wrong.",
+   "proof": [
+    "MSG-1040"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "4070fd3cb3312e035a0c": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "0aeb427ed4f0bbf70f86": {
+   "step": "look",
+   "about": "QMHU-695502-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "ccd242a7438caf673261": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "c84d03914c3fea258dc9": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2a6b031e2f7e91300f95": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "87d15a43d2c839e9e845": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "df8ad82f2b6e1d1d0766": {
+   "step": "look",
+   "about": "PO-4120",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ac7122861e44a530e562": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "4ca78d2845e881c6661f": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "eaaf9bcd412a5a61ace8": {
+   "step": "answer",
+   "about": "PO-4124",
+   "action": "hold",
+   "why": "The bill asks for payment to PT-9732-6997-7577, not the account we have on file, and the only support is an urgent supplier email (MSG-1074) that nobody here has confirmed. Call Olaria Vale Verdelho on a number we already had, not one from the bill or email, before paying anything.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "ee9003b93fd69a0a89cb": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "cfc9e7a661348b43222a": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "e541846232acb57d5c8c": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "e4dc4bf4560f8f9fe635": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "b5662945fc4f54a2b326": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "0a867edf3c02ccde9a58": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "de9994a71d1540f9dba5": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_billed",
+   "why": "Dana Whitlock approved the USD 64.00 congestion surcharge for this container in writing on 2026-08-30, and the bill charges exactly that. It was the only difference the checks found, so the full USD 721.00 can be paid.",
+   "proof": [
+    "MSG-1079"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "cc2cf8e6b8371fbc13ba": {
+   "step": "answer",
+   "about": "QMHU-403059-1",
+   "action": "pay_matched",
+   "why": "Pay $975.00 and leave out the $95.00 port congestion surcharge, which was not in the quote. Blue Meridian only warned on 2026-08-18 that a surcharge might come (MSG-1063), and the messages show nobody at Quillmoor Home agreeing to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "2b49587a12e593dde01b": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices only for PO-4090; for PO-4127 she just asked for the packing list (MSG-1088). At our ordered prices the 216 bowls and 216 vases come to $1,447.20, which is $110.16 less than the $1,557.36 billed.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
