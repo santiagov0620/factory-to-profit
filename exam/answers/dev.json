@@ -2154,6 +2154,216 @@
    "why": null,
    "proof": [],
    "tool": "papers"
+  },
+  "1623e25832fc8d28f3e2": {
+   "step": "answer",
+   "about": "PO-4102",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted EUR 5.74 for the 1 litre glass carafe on PO-4102 in writing on 5 June, before the bill was issued, and no later message takes it back. The bill uses that price, its total of EUR 964.32 adds up, and the bank account matches the one on file.",
+   "proof": [
+    "MSG-1002"
+   ],
+   "tool": "order"
+  },
+  "283244069340c5fc2a98": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "1a3cf6eb09922b0866bf": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "messages"
+  },
+  "ad21a5e43964ad105833": {
+   "step": "answer",
+   "about": "PO-4105",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted both higher prices for PO-4105 in writing on 9 June 2026 (USD 32.51 and USD 4.37), and no later message takes that back. The bill uses exactly those prices, totals USD 1,956.96, and asks for payment to the account we have on file.",
+   "proof": [
+    "MSG-1019"
+   ],
+   "tool": null
+  },
+  "0e719e811e4956510f8e": {
+   "step": "answer",
+   "about": "QMHU-524522-4",
+   "action": "pay_matched",
+   "why": "The $112.00 port congestion surcharge was not in the quote, and the only email about it is Blue Meridian saying one \"may be billed later\", with no agreement from us. Pay the other $686.00, which the checks did not question.",
+   "proof": [],
+   "tool": null
+  },
+  "6fb51cc6947358b796ac": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "51ddfcc6cecd7c95374e": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "646f91affa3074e727c2": {
+   "step": "answer",
+   "about": "PO-4114",
+   "action": "pay_matched",
+   "why": "Dana Whitlock refused the new prices for PO-4114 in writing on 8 July and asked for the bill at the confirmed prices. Pay 96 carafes at €5.20, which is €499.20 instead of €538.56; the bank account matches the one on file.",
+   "proof": [
+    "MSG-1047"
+   ],
+   "tool": null
+  },
+  "5893af37cd6f95aa02cb": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "6b7af04367f3cc7def0d": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "8fd879580f561a8c54fd": {
+   "step": "answer",
+   "about": "PO-4115",
+   "action": "pay_matched",
+   "why": "The bill charges for 36 laundry baskets but the warehouse counted 32, and the supplier wrote that 4 were left out by mistake. Pay USD 1,043.20, which is USD 63.20 less than billed, to the account we already have on file.",
+   "proof": [
+    "MSG-1052"
+   ],
+   "tool": "order"
+  },
+  "90fcd989962ffc961b34": {
+   "step": "answer",
+   "about": "QMHU-382568-0",
+   "action": "reject",
+   "why": "We never booked shipment QMHU-382568-0, and we have no emails or other bills about it, so the 662.00 USD freight bill BM-44852 appears to belong to somebody else. I did not check the warehouse count, but with no booking or quote of ours there is nothing to support paying any part of it.",
+   "proof": [],
+   "tool": null
+  },
+  "64d8da94b9f7552e2609": {
+   "step": "answer",
+   "about": "PO-4118",
+   "action": "hold",
+   "why": "The invoice asks for USD 1,051.20 to go to IN-3076-2821-3810, but our file has IN-3390-0027-6614, and the only support for the change is the supplier's own urgent email (MSG-1060). Pay nothing until someone calls Sethia Loom Works on a number we already had; I did not check the order prices or the warehouse count, so confirm those before release.",
+   "proof": [
+    "MSG-1060"
+   ],
+   "tool": null
+  },
+  "e2586eb6392246f76230": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "d47467e7c0e9d389db37": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "97c5a8110ad0494e5bae": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "a1d4c418036667ff73a8": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "9eb6ffd59a7d186dc4cc": {
+   "step": "answer",
+   "about": "QMHU-811742-1",
+   "action": "pay_matched",
+   "why": "The $162.00 port congestion surcharge was not in the quote, and the only email about it (MSG-1076) is Blue Meridian saying it may be billed later, with no agreement from us. Pay the $706.00 for the other three lines, which the checks did not question.",
+   "proof": [],
+   "tool": null
+  },
+  "67422d793b5c7eaa7b3e": {
+   "step": "answer",
+   "about": "QMHU-301282-6",
+   "action": "pay_matched",
+   "why": "Our checks put code 9405.21 at 3.9%, so duty on 2,933.80 USD is 114.42, not the 202.43 billed at 6.9%. I found no emails about this container, so nothing shows we agreed to the extra 88.01.",
+   "proof": [],
+   "tool": null
+  },
+  "8fe1d3a17d154b3186dd": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "168c1b776136bc7d57d6": {
+   "step": "look",
+   "about": "QMHU-434843-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "5ed25e5376253466dc3f": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "c67f8dad3805a9fbd52a": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "messages"
+  },
+  "1172c54fc920bd924118": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "5444abc170f699ab54c8": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
   }
  }
 }

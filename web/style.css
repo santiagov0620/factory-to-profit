@@ -71,7 +71,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .dead #feed{opacity:.35}
 #feed{list-style:none;margin:12px 0 0;padding:0;font:400 14.5px/1.75 "Courier Prime",monospace}
 #feed li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#feed time{color:#8d9ab3;margin-right:12px}
-#feed .document{color:var(--goods)}#feed .scan{color:var(--freight)}#feed .night{color:#8d9ab3}#feed .crash{color:#ff7a66;font-weight:700}
+#feed .is-document{color:var(--goods)}#feed .is-scan{color:var(--freight)}#feed .is-night{color:#8d9ab3}#feed .is-crash{color:#ff7a66;font-weight:700}
 .side .big{width:100%;padding:20px;font-size:20px;background:#e8edf6;color:var(--night)}.side .kill{background:var(--stamp);color:#fff}.side .big:hover{filter:brightness(1.08)}
 .note{color:#b9c4d8;font-size:15.5px;min-height:4.6em}
 dl{display:grid;grid-template-columns:1fr auto;gap:5px 14px;margin:0;font-variant-numeric:tabular-nums}dt{color:#b9c4d8}dd{margin:0;font-weight:650;text-align:right}
@@ -94,6 +94,7 @@ dl{display:grid;grid-template-columns:1fr auto;gap:5px 14px;margin:0;font-varian
 .map{overflow-x:auto;margin:20px 0}.map svg{display:block;min-width:820px;width:100%;height:auto}
 footer{color:var(--soft);font-size:15px;padding-top:40px;padding-bottom:60px}footer p{border-top:1px solid var(--rule);padding-top:18px;max-width:80ch}
 @media (max-width:860px){
+  nav a:not(:last-child){display:none}.hero{padding-top:40px}
   .trail,.lab,.plug,.jobs,.cases .in{grid-template-columns:minmax(0,1fr);gap:24px}
   .score{grid-template-columns:1fr 1fr}.score div:nth-child(odd){padding-right:14px}
   .cases summary{grid-template-columns:1fr auto;gap:2px 12px}.cases summary .f{grid-column:1/-1;order:3;color:var(--soft);font-size:15.5px}

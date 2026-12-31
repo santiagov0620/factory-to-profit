@@ -26,7 +26,7 @@ self.addEventListener('message', async e => {
   try {
     await drive({
       world, db: farDb(call), out: farOutsiders(call), happen: farHappen(call), ai: standin(world), desk: agreeable, ...(e.data.from ? { from: e.data.from } : {}),
-      onMove: async (now, ev) => { await call('clock', now); const text = say(now, ev); if (text) { self.postMessage({ now, text, type: ev?.type ?? 'night' }); if (pace) await new Promise(r => setTimeout(r, pace)) } },
+      onMove: async (now, ev) => { await call('clock', now); const text = !ev && now < world.start ? null : say(now, ev); if (text) { self.postMessage({ now, text, type: ev?.type ?? 'night' }); if (pace) await new Promise(r => setTimeout(r, pace)) } },
     })
     self.postMessage({ finished: true })
   } catch (x) { self.postMessage({ failed: (x as Error).message }) }

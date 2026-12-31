@@ -1,6 +1,6 @@
 // The doors to the model. None of them gives it any tool of its own: it can only answer in the shape we ask for.
 import { execFile, execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { keyOf, type Ask, type Question } from './brain.ts'
@@ -45,14 +45,20 @@ export async function sideBySide(questions: Question[], width = 6): Promise<unkn
   return out
 }
 
-/** The questions travel through a git branch to another computer, where exam/relay.py answers them. */
+/** The questions travel through a git branch to another computer, where exam/relay.py answers them. Nothing is asked twice. */
 async function relay(questions: Question[]): Promise<unknown[]> {
-  const root = process.env.RELAY!, git = (...a: string[]) => execFileSync('git', ['-C', root, ...a], { stdio: 'pipe' }), name = `${Date.now()}.json`
+  const root = process.env.RELAY!, git = (...a: string[]) => execFileSync('git', ['-C', root, ...a], { stdio: 'pipe' })
   const keyed = await Promise.all(questions.map(async q => ({ key: await keyOf(q), model: MODEL, ...q })))
-  mkdirSync(`${root}/questions`, { recursive: true }); writeFileSync(`${root}/questions/${name}`, JSON.stringify(keyed, null, 1))
-  git('add', 'questions'); git('commit', '-qm', `questions ${name}`); git('pull', '-q', '--rebase'); git('push', '-q')
-  while (!existsSync(`${root}/answers/${name}`)) { await new Promise(r => setTimeout(r, 6000)); try { git('pull', '-q', '--rebase') } catch { /* try again */ } }
-  const r = JSON.parse(readFileSync(`${root}/answers/${name}`, 'utf8'))
-  if (Object.keys(r.failed).length) console.error(r.failed)
-  return keyed.map(q => r.answers[q.key])
+  const files = (d: string) => (existsSync(`${root}/${d}`) ? readdirSync(`${root}/${d}`) : []), read = (f: string) => JSON.parse(readFileSync(`${root}/${f}`, 'utf8'))
+  const known = () => Object.assign({}, ...files('answers').map(f => read(`answers/${f}`).answers)) as Record<string, unknown>
+  const waiting = () => files('questions').filter(f => !files('answers').includes(f))
+  const asked = new Set(waiting().flatMap(f => read(`questions/${f}`).map((q: { key: string }) => q.key))), have = known(), fresh = keyed.filter(q => !(q.key in have) && !asked.has(q.key))
+  if (fresh.length) {
+    const name = `${Date.now()}.json`
+    mkdirSync(`${root}/questions`, { recursive: true }); writeFileSync(`${root}/questions/${name}`, JSON.stringify(fresh, null, 1))
+    git('add', 'questions'); git('commit', '-qm', `questions ${name}`); git('pull', '-q', '--rebase'); git('push', '-q')
+  }
+  while (waiting().length) { await new Promise(r => setTimeout(r, 6000)); try { git('pull', '-q', '--rebase') } catch { /* try again */ } }
+  const all = known()
+  return keyed.map(q => all[q.key])
 }

@@ -26,7 +26,7 @@ function dollar(s: Story) {
       const p = o.pieces.find(p => p.kind === kind)!, t: Trail = p.trail!
       $('says').textContent = t.says; paper($('paper'), t.lines, t.at ? [t.at] : [], kind)
     }
-    $('bar').replaceChildren(...o.pieces.filter(p => p.amount > 0).map(p => { const b = el('button', { class: p.kind, title: `${p.label}: ${money(p.amount)}`, disabled: !p.trail }, p.amount / o.paid > 0.09 ? money(p.amount) : ''); b.style.flexGrow = String(p.amount); b.dataset.kind = p.kind; b.setAttribute('aria-label', `${p.label}, ${money(p.amount)}`); if (p.trail) b.onclick = () => choose(p.kind); return b }))
+    $('bar').replaceChildren(...o.pieces.filter(p => p.amount > 0).map(p => { const b = el('button', { class: p.kind, title: `${p.label}: ${money(p.amount)}`, disabled: !p.trail }, (p.amount / o.paid) * $('bar').clientWidth > 66 ? money(p.amount) : ''); b.style.flexGrow = String(p.amount); b.dataset.kind = p.kind; b.setAttribute('aria-label', `${p.label}, ${money(p.amount)}`); if (p.trail) b.onclick = () => choose(p.kind); return b }))
     $('parts').replaceChildren(...o.pieces.map(p => {
       const inside = [el('i', { class: p.kind }), el('span', {}, p.label), el('span', {}, money(p.amount))]
       if (!p.trail) return el('div', { class: p.kind === 'profit' ? 'sum' : 'none' }, ...inside)
@@ -66,10 +66,10 @@ function lab() {
     const kids: Node[] = [], bills = r.bills.filter(b => b.doc.startsWith('INVOICE'))
     if (r.waiting) {
       const second = r.waiting.doc === 'INVOICE-2', newBank = r.waiting.findings.some(f => f.includes('account')), full = change.price * change.count
-      kids.push(el('h3', {}, second ? 'Stopped again. The second bill has a problem.' : 'Stopped. Nobody gets paid yet.'), el('ul', {}, ...r.waiting.findings.map(f => el('li', {}, f))), el('p', {}, 'You are the owner now. What do you want to do?'))
+      kids.push(el('h3', {}, second ? 'Stopped again. The second bill has a problem.' : 'Stopped. Nobody gets paid yet.'), el('ul', {}, ...r.waiting.findings.map(f => el('li', {}, f))), el('p', {}, `${newBank ? 'The system never pays an account just because it is printed on a bill. ' : ''}You are the owner now. What do you want to do?`))
       const say = (d: Decision, t: string, sub: string) => { const b = el('button', { type: 'button' }, el('b', {}, t), el('span', {}, sub)); b.onclick = () => { answers = { ...answers, [r.waiting!.doc]: d }; void run() }; return b }
       kids.push(el('div', { class: 'choices' }, ...(second ? [] : [say({ action: 'pay_matched' }, `Pay ${money(asAgreed.price * asAgreed.count)}`, `What we ordered and counted${newBank ? ', to the account we already had' : ''}`)]),
-        say({ action: 'pay_billed' }, `Pay ${money(full)}`, 'All they ask for'), say({ action: 'hold' }, 'Hold it', 'We owe it, but someone calls the factory first'), say({ action: 'reject' }, 'Reject it', second ? 'We already have this bill' : 'We owe nothing for this')))
+        ...(newBank && !second && full === asAgreed.price * asAgreed.count ? [] : [say({ action: 'pay_billed' }, `Pay ${money(full)}`, `All they ask for${newBank ? ', to the account we already had' : ''}`)]), say({ action: 'hold' }, 'Hold it', 'We owe it, but someone calls the factory first'), say({ action: 'reject' }, 'Reject it', second ? 'We already have this bill' : 'We owe nothing for this')))
     } else {
       const words = bills.map(b => b.status === 'paid' ? `${money(b.payable!)} paid to ${b.bank}` : b.status === 'held' ? `${money(b.payable!)} booked, payment on hold` : 'rejected, nothing paid')
       kids.push(el('h3', {}, bills.length === 1 ? words[0]![0]!.toUpperCase() + words[0]!.slice(1) + '.' : `First bill: ${words[0]}. Second bill: ${words[1]}.`))
@@ -91,7 +91,7 @@ function lab() {
 function plug(s: Story) {
   const go = $('go') as HTMLButtonElement, feed = $('feed'), machine = $('machine')
   let store: Worker | null = null, ask: ReturnType<typeof caller> | null = null, engine: Worker | null = null, kills = 0, timer = 0, last = 'on' as string
-  const line = (text: string, cls: string, now = '') => { feed.prepend(el('li', { class: cls }, ...(now ? [el('time', {}, now.slice(5).replace('T', ' '))] : []), text)); while (feed.children.length > 12) feed.lastChild!.remove() }
+  const line = (text: string, cls: string, now = '') => { feed.prepend(el('li', { class: `is-${cls}` }, ...(now ? [el('time', {}, now.slice(5).replace('T', ' '))] : []), text)); while (feed.children.length > 12) feed.lastChild!.remove() }
   const state = (c: 'on' | 'dead' | '', text: string) => { machine.className = `machine ${c}`; $('state').textContent = text; last = c }
   const counts = async () => {
     if (!ask) return
