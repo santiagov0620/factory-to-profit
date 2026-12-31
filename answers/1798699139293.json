@@ -1,0 +1,31 @@
+{
+ "answers": {
+  "2bf25965c627a37eef30": {
+   "step": "answer",
+   "about": "PO-4104",
+   "action": "pay_matched",
+   "why": "The billed tray appears to be our 28 cm bread basket under the supplier's own name: 168 ordered, 168 counted, so we owe 168 x $3.30 = $554.40, not $589.68. Dana accepted the new prices on 3 June but took that back on 4 June (MSG-1011), so the extra $35.28 is not agreed.",
+   "proof": [
+    "MSG-1011"
+   ],
+   "tool": "order"
+  },
+  "1b2da3e5ce4d05fc4dea": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "The billed \"Oval tray rattan 28\" is most likely the supplier's own name for our Bread basket, 28 cm: the 132 pieces, the USD 3.30 price and the size all match, though no message confirms it. We ordered and counted 132, so our own records support USD 435.60, the bank account is the one on file, and no other bill exists for this order.",
+   "proof": [],
+   "tool": "order"
+  },
+  "d56e8db4469e64dd816e": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "pay_matched",
+   "why": "The \"oval tray rattan 28\" line appears to be our Bread basket, 28 cm under the supplier's own name: 216 pieces at USD 3.30 match our order and count, as do the 54 trays at USD 6.40, so our records support USD 1,058.40 to the account on file. A later bill, DOC-056 (JRS-7859), asks the same amount for this order and looks like a repeat, so check it before paying it as well.",
+   "proof": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
