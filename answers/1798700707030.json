@@ -1,0 +1,113 @@
+{
+ "answers": {
+  "28f7435dfdc08d70c36d": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "b80df59c1334024763ae": {
+   "step": "answer",
+   "about": "PO-4103",
+   "action": "reject",
+   "why": "Invoice NP18388 (DOC-005), already approved, bills $847.20, which is the full value of PO-4103: 144 mugs and 192 vases. This bill, NP18406, asks for the same $847.20 again under a new number, and we found no second order or message that explains it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "bf1c8874dbab6db5d424": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "f59306ab679635355fe3": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "53ade5472e3426fceb21": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "652f4e660cfd0a2cda74": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "82baf6c6a624f8eda6b6": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "a1843afd3b6bb5ff7844": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "0d405865c887d905e515": {
+   "step": "answer",
+   "about": "PO-4120",
+   "action": "pay_matched",
+   "why": "They billed 24 Arc table lamps, but the warehouse counted 18, and we found no message agreeing to pay for the other 6. Pay for the 18 received, which is USD 333.00 at the billed price of 18.50; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "072736d4fe8b4811b46f": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "reject",
+   "why": "FT 2026/740 bills PO-4123 for 1,116.80 EUR, the same amount as FT 2026/719, which is already approved. The warehouse counted only 80 bowls and 96 cups in total, enough for one bill, and we found no messages explaining a second.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "ef1d7a55d1908b5c2c9f": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "We booked 2 pallets at a quoted $429.00, but the bill charges $739.00 for 4, and we found no message agreeing to the change. Pay $704.00, which is the quoted freight plus the $95.00 handling and $180.00 delivery that the checks did not question.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "1f160871c86af36a18e4": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  }
+ },
+ "failed": {}
+}
