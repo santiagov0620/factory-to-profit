@@ -1,0 +1,134 @@
+{
+ "answers": {
+  "fd74f5f9c4e727395dfe": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices in MSG-1001 but took that back the next day in MSG-1002, so the agreed prices of $3.30 and $15.80 stand and we owe $965.20, not $1,030.54. The unknown line JR-B28 is our 28 cm bread basket under the supplier's own name, with the same size and the same 168 pieces.",
+   "proof": [
+    "MSG-1002"
+   ],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "11e893fe33fe6ed8fddb": {
+   "step": "answer",
+   "about": "QMHU-838162-4",
+   "action": "pay_matched",
+   "why": "Code 69l2.00 on line 10 looks like a misread 6912.00 (letter l for digit 1), the duty sums add up to $206.30, and we received this container with no other bill for it. I found no order or messages for the shipment, so check the entered values and the broker's bank account against our records before paying.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "11230c2c7e0c641608ca": {
+   "step": "answer",
+   "about": "PO-4105",
+   "action": "pay_matched",
+   "why": "Both lines match our order, the agreed prices and the warehouse count, and come to $1,593.60. The total asks for $431.00 more with no line explaining it, and we found no message agreeing to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "9d6c7336d4dce62637a4": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "Quantities, unit prices and the bank account all match our order, count and records, but the bill says USD while we agreed EUR and no message of ours accepts a change. Pay EUR 1,316.80 as ordered, and ask the supplier for a corrected invoice in EUR.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8ffd54a0fbd1954e8600": {
+   "step": "answer",
+   "about": "QMHU-650024-0",
+   "action": "reject",
+   "why": "We found no shipment, order, email or other bill for QMHU-650024-0, and no order under the close variant ending in 8, so nothing shows we owe this 294.40 USD duty. The entry does name us as importer, so ask the broker, through a contact we already have, to confirm the container number and send a corrected entry if it is ours.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "9a730cba538dd97a4e79": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Pay USD 856.80, not 922.56: both prices are above our order (6.88 against 6.40, 3.56 against 3.30), and the phone approval by D. Whitlock is only the supplier's claim, with no message on our side. The \"oval tray 28\" line appears to be our 28 cm bread basket, since 120 were ordered, counted and billed, and the bank account matches our file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 9,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "e15f5a1536eefbfa056f": {
+   "step": "answer",
+   "about": "PO-4115",
+   "action": "pay_matched",
+   "why": "Both prices are above our order (mug $2.29 vs $2.15, vase $3.02 vs $2.80), and we found no message from anyone here agreeing to that. All 192 mugs and 144 vases were counted and the bank account matches our file, so pay $816.00 instead of the billed $874.56, which is $58.56 less.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "3f6146c16e0357a75a85": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "The broker declared $673.20 under 6911.10 but our goods are worth $612.00, so duty at 12% should be $73.44, not $80.78, and I found no message agreeing to the difference. The other code is printed 6912.O0 with a letter O, probably a misprint of 6912.00, so check that line's $1,518.00 value against our goods before paying its $148.76.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "94bf63d218b72379aa49": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "47d882b8879254b03f60": {
+   "step": "answer",
+   "about": "PO-4121",
+   "action": "pay_matched",
+   "why": "The account differs from ours only by a letter l where we have a 1, and the same scan misreads other characters (KARA8URAN, KCAl71556), so pay EUR 957.60 to the account on file. Quantities and prices match our order and the warehouse count exactly.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "b497d374c67d06a517f7": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "Blue Meridian billed ocean freight for 4 pallets ($739.00), but we booked 2 and that charge is not in the quote. I found no message where anyone here agreed to the extra pallets, so pay only what our booking and quote support.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "898912e5b75f4ca63f32": {
+   "step": "answer",
+   "about": "QMHU-383465-4",
+   "action": "pay_matched",
+   "why": "Code 69l1.10 on line 9 looks like 6911.10 with a letter l in place of the 1, and the duty sums on the page add up to USD 261.80. Pay only the duty our own records support for this shipment; I found no written approval for any difference, and I could not check the bank account.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "9d314e1ce19bdc326c12": {
+   "step": "answer",
+   "about": "QMHU-703992-2",
+   "action": "pay_matched",
+   "why": "The checks did not find the $414.00 \"Ocean freigh 2 pallets\" line in the quote, and no message shows anyone here agreed to it, so pay only what the quote supports. The line may just be a misprint of ocean freight, so compare it with the quote before you decide.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
