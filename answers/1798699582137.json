@@ -1,0 +1,41 @@
+{
+ "answers": {
+  "c836bd99d6d2ccb269a4": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "We ordered and counted 48 lamps at USD 18.50, so we owe USD 888.00, not the EUR 888.00 on the bill. We found no message agreeing to euros, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "74cebb6ad9e90f99ac1f": {
+   "step": "answer",
+   "about": "PO-4111",
+   "action": "pay_matched",
+   "why": "The two lines match our order, agreed prices and warehouse count, and come to $2,182.00, but the printed total is $2,456.00. Nothing on the bill or in our messages explains the extra $274.00, so pay $2,182.00 to the account we have on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "08c06c8f79cf5f1b0af3": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The bill asks for 144 ribbed tumblers but the warehouse counted 96, and no message from us agrees to pay for the missing 48 (EUR 69.60). Prices, the 90 vases and the bank account all match, so pay EUR 940.20 instead of EUR 1,009.80.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "bbab5a7a7153c42001ca": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
