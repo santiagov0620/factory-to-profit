@@ -1,0 +1,1969 @@
+{
+ "answers": {
+  "c6fab018cc2ef27c6634": {
+   "number": "JRS-5007",
+   "date": "2026-06-07",
+   "order": "PO-4101",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "1030.54",
+   "lines": [
+    {
+     "at": 7,
+     "sku": null,
+     "text": "OVAL TRAY RATTAN 28",
+     "count": 168,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "584.64"
+    },
+    {
+     "at": 9,
+     "sku": "BSK-LAU-60",
+     "text": "KERANJANG ROTAN TUTUP H60",
+     "count": 26,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "445.90"
+    }
+   ],
+   "charges": []
+  },
+  "75c6d85f5ff3982ee14e": {
+   "number": "JRS-7767",
+   "date": "2026-06-07",
+   "order": "PO-4102",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "576.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "TRY-SRV-45",
+     "text": "JR-T45 ROUND TRAY W/ HANDLE 45",
+     "count": 90,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "576.00"
+    }
+   ],
+   "charges": []
+  },
+  "a46106450215a5f23aef": {
+   "number": "NP18388",
+   "date": "2026-06-12",
+   "order": "PO-4103",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "847.20",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "MUG-SPK-350",
+     "text": "S/WARE MUG SPECKLE 12OZ",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "309.60"
+    },
+    {
+     "at": 13,
+     "sku": "VAS-BUD-18",
+     "text": "VASE SLIM H18 MATT",
+     "count": 192,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "537.60"
+    }
+   ],
+   "charges": []
+  },
+  "6c1d97425cebd8b15878": {
+   "number": "NP58887",
+   "date": "2026-06-12",
+   "order": "PO-4104",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "1241.76",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "PLT-DIN-27",
+     "text": "FLAT PLATE 10.5IN REACTIVE GLAZE",
+     "count": 156,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "586.56"
+    },
+    {
+     "at": 13,
+     "sku": "BWL-RAM-900",
+     "text": "DEEP NOODLE BOWL 32OZ",
+     "count": 156,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "655.20"
+    }
+   ],
+   "charges": []
+  },
+  "33603e3eef3b9e391537": {
+   "number": "SLW/26-27/325",
+   "date": "2026-06-19",
+   "order": "PO-4105",
+   "currency": "USD",
+   "bank": "IN-3390-0027-6614",
+   "total": "2024.60",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "CSH-LIN-50",
+     "text": "CUSHION CVR FLAX 20X20IN",
+     "count": 18,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "885.60"
+    },
+    {
+     "at": 13,
+     "sku": "RUG-RUN-240",
+     "text": "FLOOR RUNNER HANDLOOM 80X240",
+     "count": 2,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "708.00"
+    }
+   ],
+   "charges": []
+  },
+  "0eb7c11784cb4de5ffbb": {
+   "number": "SLW/26-27/370",
+   "date": "2026-06-19",
+   "order": "PO-4106",
+   "currency": "USD",
+   "bank": "IN-3390-0027-6614",
+   "total": "876.00",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "THR-WOL-STR",
+     "text": "WOVEN BLANKET STRIPE 130X170",
+     "count": 5,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "876.00"
+    }
+   ],
+   "charges": []
+  },
+  "f3ad18cddcd802035e18": {
+   "number": "NP18406",
+   "date": "2026-06-22",
+   "order": "PO-4103",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "847.20",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "MUG-SPK-350",
+     "text": "S/WARE MUG SPECKLE 12OZ",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "309.60"
+    },
+    {
+     "at": 13,
+     "sku": "VAS-BUD-18",
+     "text": "VASE SLIM H18 MATT",
+     "count": 192,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "537.60"
+    }
+   ],
+   "charges": []
+  },
+  "65d4d51fbdbc6dc76ce9": {
+   "number": "QW26-4448",
+   "date": "2026-06-28",
+   "order": "PO-4107",
+   "currency": "USD",
+   "bank": "CN-6602-1180-9045",
+   "total": "1791.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "LMP-TBL-ARC",
+     "text": "QW-88 DESK LIGHT CURVED BRASS",
+     "count": 7,
+     "unit": "carton",
+     "per_carton": 6,
+     "amount": "777.00"
+    },
+    {
+     "at": 8,
+     "sku": "LMP-FLR-TRI",
+     "text": "QW-60 STANDING LIGHT 3 LEG",
+     "count": 15,
+     "unit": "carton",
+     "per_carton": 2,
+     "amount": "1014.00"
+    }
+   ],
+   "charges": []
+  },
+  "6d958e91df29f23be6a7": {
+   "number": "QW26-9701",
+   "date": "2026-06-28",
+   "order": "PO-4108",
+   "currency": "USD",
+   "bank": "CN-6602-1180-9045",
+   "total": "896.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "LMP-PEN-DOM",
+     "text": "QW-41 HANGING SHADE DOME 35",
+     "count": 10,
+     "unit": "carton",
+     "per_carton": 4,
+     "amount": "896.00"
+    }
+   ],
+   "charges": []
+  },
+  "657bd8f03ae42118dc17": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "d8145f61819e420ad77b": {
+   "number": "E-139110",
+   "date": "2026-07-03",
+   "shipment": "QMHU-249080-4",
+   "lines": [
+    {
+     "at": 9,
+     "code": "4602.12",
+     "value": "1541.20",
+     "rate": "5.00",
+     "duty": "77.06"
+    }
+   ],
+   "total": "77.06"
+  },
+  "0b20d4a86582f104538c": {
+   "number": "KCA624753",
+   "date": "2026-07-07",
+   "order": "PO-4110",
+   "currency": "EUR",
+   "bank": "TR33-0006-1005-1978-6",
+   "total": "499.20",
+   "lines": [
+    {
+     "at": 10,
+     "sku": "GLS-CAR-1L",
+     "text": "SURAHI 1L SEFFAF",
+     "count": 96,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "499.20"
+    }
+   ],
+   "charges": []
+  },
+  "fcd7b95e1aea1b44f463": {
+   "number": "KCA652692",
+   "date": "2026-07-07",
+   "order": "PO-4109",
+   "currency": "EUR",
+   "bank": "TR33-0006-1005-1978-6",
+   "total": "636.00",
+   "lines": [
+    {
+     "at": 10,
+     "sku": "GLS-VAS-30",
+     "text": "VAZO FUME 30CM",
+     "count": 48,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "427.20"
+    },
+    {
+     "at": 11,
+     "sku": "GLS-TUM-300",
+     "text": "SU BARDAGI FITILLI 30CL",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "208.80"
+    }
+   ],
+   "charges": []
+  },
+  "e6e67ccb9b50fc62a70b": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "8417e8790772424aff2a": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "850bee8120164a761325": {
+   "number": "E-904376",
+   "date": "2026-07-09",
+   "shipment": "QMHU-838162-4",
+   "lines": [
+    {
+     "at": 9,
+     "code": "6911.10",
+     "value": "530.40",
+     "rate": "12.00",
+     "duty": "63.65"
+    },
+    {
+     "at": 10,
+     "code": "6912.00",
+     "value": "1455.60",
+     "rate": "9.80",
+     "duty": "142.65"
+    }
+   ],
+   "total": "206.30"
+  },
+  "07174cfde1458df37ec8": {
+   "number": "JRS-5400",
+   "date": "2026-07-10",
+   "order": "PO-4114",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "678.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "BSK-LAU-60",
+     "text": "JR-L60  KERANJANG ROTAN TUTUP H60",
+     "count": 30,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "474.00"
+    }
+   ],
+   "charges": [
+    {
+     "at": 9,
+     "label": "Mould preparation",
+     "amount": "204.00"
+    }
+   ]
+  },
+  "49128faf021774fbfbc5": {
+   "number": "JRS-1829",
+   "date": "2026-07-10",
+   "order": "PO-4113",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "922.56",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "TRY-SRV-45",
+     "text": "JR-T45 ROUND TRAY W/ HANDLE 45",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "495.36"
+    },
+    {
+     "at": 9,
+     "sku": null,
+     "text": "JR-B28 OVAL TRAY RATTAN 28",
+     "count": 120,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "427.20"
+    }
+   ],
+   "charges": []
+  },
+  "814f4a1de996159bdaad": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "257b9bd60fcf16822d9b": {
+   "number": "NP12405",
+   "date": "2026-07-15",
+   "order": "PO-4116",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "1423.80",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "PLT-DIN-27",
+     "text": "FLAT PLATE 10.5IN REACTIVE GLAZE",
+     "count": 180,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "651.60"
+    },
+    {
+     "at": 13,
+     "sku": "BWL-RAM-900",
+     "text": "DEEP NOODLE BOWL 32OZ",
+     "count": 180,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "772.20"
+    }
+   ],
+   "charges": []
+  },
+  "cbc1b2788cf1b6285e02": {
+   "number": "E-994988",
+   "date": "2026-07-14",
+   "shipment": "QMHU-334419-1",
+   "lines": [
+    {
+     "at": 9,
+     "code": "5702.42",
+     "value": "708.00",
+     "rate": "4.10",
+     "duty": "29.03"
+    },
+    {
+     "at": 10,
+     "code": "6304.92",
+     "value": "1761.60",
+     "rate": "6.30",
+     "duty": "110.98"
+    }
+   ],
+   "total": "140.01"
+  },
+  "f433252ced4e54c4f1ec": {
+   "number": "NP84871",
+   "date": "2026-07-15",
+   "order": "PO-4115",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "874.56",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "MUG-SPK-350",
+     "text": "S/WARE MUG SPECKLE 12OZ",
+     "count": 192,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "439.68"
+    },
+    {
+     "at": 13,
+     "sku": "VAS-BUD-18",
+     "text": "VASE SLIM H18 MATT",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "434.88"
+    }
+   ],
+   "charges": []
+  },
+  "6ad0d19a908bfb54d8e5": {
+   "number": "FT 2026/126",
+   "date": "2026-07-16",
+   "order": "PO-4112",
+   "currency": "USD",
+   "bank": "PT50-0091-2207-5518-3",
+   "total": "1316.80",
+   "lines": [
+    {
+     "at": 11,
+     "sku": "BWL-SAL-28",
+     "text": "SALADEIRA GRES 28CM",
+     "count": 88,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "985.60"
+    },
+    {
+     "at": 12,
+     "sku": "CUP-ESP-90",
+     "text": "CHAVENA CAFE 9CL",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "331.20"
+    }
+   ],
+   "charges": []
+  },
+  "445543c80637b2920d92": {
+   "number": "FT 2026/902",
+   "date": "2026-07-16",
+   "order": "PO-4111",
+   "currency": "EUR",
+   "bank": "PT50-0091-2207-5518-3",
+   "total": "1252.80",
+   "lines": [
+    {
+     "at": 11,
+     "sku": "DSH-BAK-30",
+     "text": "ASSADEIRA GRES 30CM",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "705.60"
+    },
+    {
+     "at": 12,
+     "sku": "JUG-OAT-1L",
+     "text": "JARRO GRES AVEIA 1L",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "547.20"
+    }
+   ],
+   "charges": []
+  },
+  "2545fc142dbc31604374": {
+   "number": "BM-14764",
+   "date": "2026-07-19",
+   "shipment": "QMHU-249080-4",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "392.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "170.00"
+    }
+   ],
+   "total": "657.00"
+  },
+  "2fb17c65310a5f9ad005": {
+   "number": "E-445847",
+   "date": "2026-07-20",
+   "shipment": "QMHU-410924-9",
+   "lines": [
+    {
+     "at": 9,
+     "code": "9405.21",
+     "value": "2687.00",
+     "rate": "3.90",
+     "duty": "104.79"
+    }
+   ],
+   "total": "104.79"
+  },
+  "074073007e00648adb89": {
+   "number": "BM-86430",
+   "date": "2026-07-22",
+   "shipment": "QMHU-838162-4",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "444.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "173.00"
+    }
+   ],
+   "total": "712.00"
+  },
+  "1f6550a2bc5ab6a9593b": {
+   "number": "SLW/26-27/852",
+   "date": "2026-07-22",
+   "order": "PO-4118",
+   "currency": "USD",
+   "bank": "IN-3390-0027-6614",
+   "total": "1062.00",
+   "lines": [
+    {
+     "at": 12,
+     "sku": null,
+     "text": "KITCHEN TOWEL WAFFLE",
+     "count": 3,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "1062.00"
+    }
+   ],
+   "charges": []
+  },
+  "df05fdd24a390528b248": {
+   "number": "SLW/26-27/706",
+   "date": "2026-07-22",
+   "order": "PO-4117",
+   "currency": "USD",
+   "bank": "IN-3390-0027-6614",
+   "total": "1789.20",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "THR-WOL-STR",
+     "text": "WOVEN BLANKET STRIPE 130X170",
+     "count": 6,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "1051.20"
+    },
+    {
+     "at": 13,
+     "sku": "CSH-LIN-50",
+     "text": "CUSHION CVR FLAX 20X20IN",
+     "count": 15,
+     "unit": "dozen",
+     "per_carton": null,
+     "amount": "738.00"
+    }
+   ],
+   "charges": []
+  },
+  "a433e362d5357824678b": {
+   "number": "E-825064",
+   "date": "2026-07-25",
+   "shipment": "QMHU-682200-2",
+   "lines": [
+    {
+     "at": 9,
+     "code": "7013.49",
+     "value": "1294.91",
+     "rate": "11.30",
+     "duty": "146.32"
+    }
+   ],
+   "total": "146.32"
+  },
+  "77df3caa8a734746fc10": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "5cd400173178807cc0a8": {
+   "number": "QW26-5492",
+   "date": "2026-07-31",
+   "order": "PO-4120",
+   "currency": "USD",
+   "bank": "CN-6602-1180-9045",
+   "total": "444.00",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "LMP-TBL-ARC",
+     "text": "QW-88 DESK LIGHT CURVED BRASS",
+     "count": 4,
+     "unit": "carton",
+     "per_carton": 6,
+     "amount": "444.00"
+    }
+   ],
+   "charges": []
+  },
+  "5c39ad9c88babc9d410f": {
+   "number": "QW26-9821",
+   "date": "2026-07-31",
+   "order": "PO-4119",
+   "currency": "USD",
+   "bank": "CN-6602-1180-9045",
+   "total": "2650.86",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "LMP-FLR-TRI",
+     "text": "QW-60 STANDING LIGHT 3 LEG",
+     "count": 23,
+     "unit": "carton",
+     "per_carton": 2,
+     "amount": "1684.06"
+    },
+    {
+     "at": 8,
+     "sku": "LMP-PEN-DOM",
+     "text": "QW-41 HANGING SHADE DOME 35",
+     "count": 10,
+     "unit": "carton",
+     "per_carton": 4,
+     "amount": "966.80"
+    }
+   ],
+   "charges": []
+  },
+  "6fcbe958712c63b4fb79": {
+   "number": "E-343797",
+   "date": "2026-07-31",
+   "shipment": "QMHU-650024-0",
+   "lines": [
+    {
+     "at": 9,
+     "code": "6911.10",
+     "value": "376.31",
+     "rate": "12.00",
+     "duty": "45.16"
+    },
+    {
+     "at": 10,
+     "code": "6912.00",
+     "value": "2543.25",
+     "rate": "9.80",
+     "duty": "249.24"
+    }
+   ],
+   "total": "294.40"
+  },
+  "01414cd05096efd117b7": {
+   "number": "BM-96476",
+   "date": "2026-08-02",
+   "shipment": "QMHU-682200-2",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "412.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "179.00"
+    }
+   ],
+   "total": "686.00"
+  },
+  "40c4a972cc1a24f33bc6": {
+   "number": "BM-84459",
+   "date": "2026-08-03",
+   "shipment": "QMHU-334419-1",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "429.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "166.00"
+    },
+    {
+     "at": 10,
+     "label": "Port congestion surcharge",
+     "amount": "99.00"
+    }
+   ],
+   "total": "789.00"
+  },
+  "6820b4607df41e5de310": {
+   "step": "look",
+   "about": "QMHU-334419-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "381424546c97b506f1b0": {
+   "step": "look",
+   "about": "PO-4114",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9ea1be960cba0d5c7703": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "f27a4cdb0b67d115ed50": {
+   "number": "BM-93728",
+   "date": "2026-08-06",
+   "shipment": "QMHU-695502-4",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "412.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "179.00"
+    }
+   ],
+   "total": "686.00"
+  },
+  "8ee6e8d24c37741db95a": {
+   "step": "look",
+   "about": "QMHU-695502-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "f0500f2278da3fa21845": {
+   "number": "E-565016",
+   "date": "2026-08-05",
+   "shipment": "QMHU-328377-6",
+   "lines": [
+    {
+     "at": 9,
+     "code": "4602.12",
+     "value": "1330.80",
+     "rate": "5.00",
+     "duty": "66.54"
+    }
+   ],
+   "total": "66.54"
+  },
+  "01d8f5eeb342f8758d48": {
+   "number": "BM-89847",
+   "date": "2026-08-08",
+   "shipment": "QMHU-410924-9",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "428.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "183.00"
+    }
+   ],
+   "total": "706.00"
+  },
+  "801c39a2142e904f34e5": {
+   "number": "KCA261423",
+   "date": "2026-08-09",
+   "order": "PO-4122",
+   "currency": "EUR",
+   "bank": "TR33-0006-1005-1978-6",
+   "total": "684.00",
+   "lines": [
+    {
+     "at": 10,
+     "sku": "GLS-VAS-30",
+     "text": "VAZO FUME 30CM",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "684.00"
+    }
+   ],
+   "charges": []
+  },
+  "8ca3a770a6f6c502891f": {
+   "number": "KCA171556",
+   "date": "2026-08-09",
+   "order": "PO-4121",
+   "currency": "EUR",
+   "bank": "TR33-0006-1005-1978-6",
+   "total": "957.60",
+   "lines": [
+    {
+     "at": 10,
+     "sku": "GLS-CAR-1L",
+     "text": "SURAHI 1L SEFFAF",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "748.80"
+    },
+    {
+     "at": 11,
+     "sku": "GLS-TUM-300",
+     "text": "SU BARDAGI FITILLI 30CL",
+     "count": 144,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "208.80"
+    }
+   ],
+   "charges": []
+  },
+  "edeaefe04a0250f7258d": {
+   "number": "BM-65831",
+   "date": "2026-08-11",
+   "shipment": "QMHU-328377-6",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "397.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "173.00"
+    }
+   ],
+   "total": "665.00"
+  },
+  "f947afd767c6d0c63c37": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c0418fcd3e1a5c9cfba9": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9641fb04507809a1a4fe": {
+   "number": "E-773657",
+   "date": "2026-08-11",
+   "shipment": "QMHU-632708-2",
+   "lines": [
+    {
+     "at": 9,
+     "code": "6911.10",
+     "value": "673.20",
+     "rate": "12.00",
+     "duty": "80.78"
+    },
+    {
+     "at": 10,
+     "code": "6912.00",
+     "value": "1518.00",
+     "rate": "9.80",
+     "duty": "148.76"
+    }
+   ],
+   "total": "229.54"
+  },
+  "30db51df4d97c1bab94b": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "7f5b04629227be5ab369": {
+   "number": "JRS-7776",
+   "date": "2026-08-12",
+   "order": "PO-4125",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "790.80",
+   "lines": [
+    {
+     "at": 7,
+     "sku": null,
+     "text": "JR-B28 OVAL TRAY RATTAN 28",
+     "count": 96,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "316.80"
+    },
+    {
+     "at": 9,
+     "sku": "BSK-LAU-60",
+     "text": "JR-L60 KERANJANG ROTAN TUTUP H60",
+     "count": 30,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "474.00"
+    }
+   ],
+   "charges": []
+  },
+  "f99ddd11be82da3a944d": {
+   "number": "JRS-2695",
+   "date": "2026-08-12",
+   "order": "PO-4126",
+   "currency": "USD",
+   "bank": "ID-8812-5503-7721",
+   "total": "642.80",
+   "lines": [
+    {
+     "at": 7,
+     "sku": "TRY-SRV-45",
+     "text": "JR-T45  ROUND TRAY W/ HANDLE 45",
+     "count": 72,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "460.80"
+    }
+   ],
+   "charges": [
+    {
+     "at": 9,
+     "label": "Export packing surcharge",
+     "amount": "182.00"
+    }
+   ]
+  },
+  "87167a4efe83b9055ef2": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "99bfbab314afc57c79bf": {
+   "number": "E-138848",
+   "date": "2026-08-16",
+   "shipment": "QMHU-683304-4",
+   "lines": [
+    {
+     "at": 9,
+     "code": "5702.42",
+     "value": "1062.00",
+     "rate": "4.10",
+     "duty": "43.54"
+    },
+    {
+     "at": 10,
+     "code": "6304.92",
+     "value": "1789.20",
+     "rate": "6.30",
+     "duty": "112.72"
+    }
+   ],
+   "total": "156.26"
+  },
+  "9bb9b3b1dfaef002209a": {
+   "number": "NP22149",
+   "date": "2026-08-17",
+   "order": "PO-4128",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "992.40",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "PLT-DIN-27",
+     "text": "FLAT PLATE 10.5IN REACTIVE GLAZE",
+     "count": 216,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "734.40"
+    },
+    {
+     "at": 13,
+     "sku": "MUG-SPK-350",
+     "text": "S/WARE MUG SPECKLE 12OZ",
+     "count": 120,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "258.00"
+    }
+   ],
+   "charges": []
+  },
+  "fcbf23bcaec5b8d0fec1": {
+   "number": "NP26987",
+   "date": "2026-08-17",
+   "order": "PO-4127",
+   "currency": "USD",
+   "bank": "VN-0711-4420-1186",
+   "total": "1557.36",
+   "lines": [
+    {
+     "at": 12,
+     "sku": "BWL-RAM-900",
+     "text": "DEEP NOODLE BOWL 32OZ",
+     "count": 216,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "905.04"
+    },
+    {
+     "at": 13,
+     "sku": "VAS-BUD-18",
+     "text": "VASE SLIM H18 MATT",
+     "count": 216,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "652.32"
+    }
+   ],
+   "charges": []
+  },
+  "49a56553cc199f322715": {
+   "number": "FT 2026/398",
+   "date": "2026-08-18",
+   "order": "PO-4124",
+   "currency": "EUR",
+   "bank": "PT-9732-6997-7577",
+   "total": "1133.20",
+   "lines": [
+    {
+     "at": 11,
+     "sku": "JUG-OAT-1L",
+     "text": "JARRO GRES AVEIA 1L",
+     "count": 64,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "486.40"
+    },
+    {
+     "at": 12,
+     "sku": "DSH-BAK-30",
+     "text": "ASSADEIRA GRES 30CM",
+     "count": 66,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "646.80"
+    }
+   ],
+   "charges": []
+  },
+  "b97ee33d2a5e47794c52": {
+   "number": "FT 2026/719",
+   "date": "2026-08-18",
+   "order": "PO-4123",
+   "currency": "EUR",
+   "bank": "PT50-0091-2207-5518-3",
+   "total": "1116.80",
+   "lines": [
+    {
+     "at": 11,
+     "sku": "BWL-SAL-28",
+     "text": "SALADEIRA GRES 28CM",
+     "count": 80,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "896.00"
+    },
+    {
+     "at": 12,
+     "sku": "CUP-ESP-90",
+     "text": "CHAVENA CAFE 9CL",
+     "count": 96,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "220.80"
+    }
+   ],
+   "charges": []
+  },
+  "fadfb7dc7dc844cd2aec": {
+   "step": "look",
+   "about": "PO-4120",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "b01cb4fc40f28bdc78e4": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "867c0ad6902f585783af": {
+   "number": "BM-35481",
+   "date": "2026-08-23",
+   "shipment": "QMHU-650024-0",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "410.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "174.00"
+    }
+   ],
+   "total": "679.00"
+  },
+  "0c4dd68f36ecfe212c88": {
+   "number": "E-433874",
+   "date": "2026-08-22",
+   "shipment": "QMHU-403059-1",
+   "lines": [
+    {
+     "at": 9,
+     "code": "9405.21",
+     "value": "2894.80",
+     "rate": "3.90",
+     "duty": "112.90"
+    }
+   ],
+   "total": "112.90"
+  },
+  "8829a5391248a9274a4f": {
+   "number": "BM-24430",
+   "date": "2026-08-25",
+   "shipment": "QMHU-683304-4",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "429.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "188.00"
+    }
+   ],
+   "total": "712.00"
+  },
+  "20b4749c62e2fa1c8a68": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "0e484cfb3d30a8a644b3": {
+   "number": "FT 2026/740",
+   "date": "2026-08-28",
+   "order": "PO-4123",
+   "currency": "EUR",
+   "bank": "PT50-0091-2207-5518-3",
+   "total": "1116.80",
+   "lines": [
+    {
+     "at": 11,
+     "sku": "BWL-SAL-28",
+     "text": "SALADEIRA GRES 28CM",
+     "count": 80,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "896.00"
+    },
+    {
+     "at": 12,
+     "sku": "CUP-ESP-90",
+     "text": "CHAVENA CAFE 9CL",
+     "count": 96,
+     "unit": "piece",
+     "per_carton": null,
+     "amount": "220.80"
+    }
+   ],
+   "charges": []
+  },
+  "5d01d0994d1eee21be9b": {
+   "number": "E-965829",
+   "date": "2026-08-27",
+   "shipment": "QMHU-866858-8",
+   "lines": [
+    {
+     "at": 9,
+     "code": "7013.49",
+     "value": "1793.66",
+     "rate": "11.30",
+     "duty": "202.68"
+    }
+   ],
+   "total": "202.68"
+  },
+  "3e6e30ca7af3f545c30a": {
+   "step": "look",
+   "about": "PO-4124",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "33cc10450333b513363c": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "190bce53bc5e64eea86f": {
+   "number": "BM-59329",
+   "date": "2026-09-03",
+   "shipment": "QMHU-632708-2",
+   "size": "4 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 4 pallets",
+     "amount": "739.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "180.00"
+    }
+   ],
+   "total": "1014.00"
+  },
+  "0dd9ccdc5033062d30e3": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c9acf75a98410d26f6c1": {
+   "number": "E-163343",
+   "date": "2026-09-02",
+   "shipment": "QMHU-383465-4",
+   "lines": [
+    {
+     "at": 9,
+     "code": "6911.10",
+     "value": "245.67",
+     "rate": "16.50",
+     "duty": "40.54"
+    },
+    {
+     "at": 10,
+     "code": "6912.00",
+     "value": "2257.74",
+     "rate": "9.80",
+     "duty": "221.26"
+    }
+   ],
+   "total": "261.80"
+  },
+  "f19e752bcc0a223d8b5d": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "55141e4a042d3e8cf229": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e0179c165b728d9ba1fd": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3e33232fed54b615e293": {
+   "number": "E-800314",
+   "date": "2026-09-07",
+   "shipment": "QMHU-703992-2",
+   "lines": [
+    {
+     "at": 9,
+     "code": "4602.12",
+     "value": "1251.60",
+     "rate": "9.50",
+     "duty": "118.90"
+    }
+   ],
+   "total": "118.90"
+  },
+  "5e65bcaa6f42c32ca3a0": {
+   "step": "look",
+   "about": "QMHU-703992-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "f89a15f463f731656af0": {
+   "number": "BM-37612",
+   "date": "2026-09-09",
+   "shipment": "QMHU-383465-4",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "396.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "166.00"
+    },
+    {
+     "at": 10,
+     "label": "Port congestion surcharge",
+     "amount": "64.00"
+    }
+   ],
+   "total": "721.00"
+  },
+  "3dc69cb8dcc28282a7f7": {
+   "step": "look",
+   "about": "QMHU-383465-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "5080a32c59eb461f7603": {
+   "number": "BM-41667",
+   "date": "2026-09-13",
+   "shipment": "QMHU-403059-1",
+   "size": "4 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 4 pallets",
+     "amount": "712.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "168.00"
+    },
+    {
+     "at": 10,
+     "label": "Port congestion surcharge",
+     "amount": "95.00"
+    }
+   ],
+   "total": "1070.00"
+  },
+  "32a945528c5d80a7b646": {
+   "step": "look",
+   "about": "QMHU-403059-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "7ae211ab16c767bd3f8a": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "477e7538d45664969b3d": {
+   "number": "E-753748",
+   "date": "2026-09-13",
+   "shipment": "QMHU-406584-0",
+   "lines": [
+    {
+     "at": 9,
+     "code": "6911.10",
+     "value": "734.40",
+     "rate": "12.00",
+     "duty": "88.13"
+    },
+    {
+     "at": 10,
+     "code": "6912.00",
+     "value": "1705.20",
+     "rate": "9.80",
+     "duty": "167.11"
+    }
+   ],
+   "total": "255.24"
+  },
+  "ec629543b367af116a37": {
+   "number": "BM-32888",
+   "date": "2026-09-18",
+   "shipment": "QMHU-866858-8",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "429.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "168.00"
+    }
+   ],
+   "total": "692.00"
+  },
+  "8eb189ee4c76095a8200": {
+   "number": "BM-98186",
+   "date": "2026-09-24",
+   "shipment": "QMHU-703992-2",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "414.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "173.00"
+    }
+   ],
+   "total": "682.00"
+  },
+  "93c60d460ecb58805705": {
+   "number": "BM-26710",
+   "date": "2026-09-28",
+   "shipment": "QMHU-406584-0",
+   "size": "2 pallets",
+   "charges": [
+    {
+     "at": 7,
+     "label": "Ocean freight 2 pallets",
+     "amount": "410.00"
+    },
+    {
+     "at": 8,
+     "label": "Terminal handling",
+     "amount": "95.00"
+    },
+    {
+     "at": 9,
+     "label": "Delivery to warehouse",
+     "amount": "184.00"
+    }
+   ],
+   "total": "689.00"
+  },
+  "f536285d8e684434cda8": {
+   "pay": "965.20",
+   "hold": false,
+   "why": "The bill uses higher prices (3.48 and 17.15) than PO-4101 (3.30 and 15.80). Dana Whitlock agreed to the new price list on 2026-05-28 but took that back in writing on 2026-05-29, before the invoice, so the order prices apply. The quantities match the warehouse count: 168 x 3.30 = 554.40 and 26 x 15.80 = 410.80, total USD 965.20. That is 65.34 less than the 1,030.54 billed. The bank account is the one on file and there are no earlier bills for this order."
+  },
+  "6f21207c3e54e9269a9b": {
+   "pay": "576.00",
+   "hold": false,
+   "why": "The bill matches order PO-4102: 90 serving trays of 45 cm ordered at USD 6.40, 90 counted in the warehouse, 90 billed at USD 6.40, which makes USD 576.00. The supplier uses its own item code and name (JR-T45, round tray with handle 45), but size, quantity and price agree with our only order line. No earlier bill exists for this order, and the bank account is the one on file."
+  },
+  "3ab154076c46b659b2f0": {
+   "pay": "77.06",
+   "hold": false,
+   "why": "All goods fall under code 4602.12: 168 × 3.30 = 554.40, 26 × 15.80 = 410.80 and 90 × 6.40 = 576.00, total USD 1,541.20. At our 5% rate the duty is USD 77.06, which matches the bill. Both orders are in USD, so no euro conversion is needed. No earlier bill for this shipment is listed. The papers do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415; nothing indicates that it changed."
+  },
+  "569cbdccc652bc3520b0": {
+   "pay": "657.00",
+   "hold": false,
+   "why": "The bill matches our booking QMHU-249080-4 (2 pallets) and the quote line by line: ocean freight 392.00 + terminal handling 95.00 + delivery 170.00 = USD 657.00. No earlier bill for this shipment is listed, so it is not a repeat. The papers I was given do not show the bank account on file for Blue Meridian, so I could not compare it with US-4471-2290-0083. Nothing indicates a change of account, so I set no hold, but check that the account matches our file before paying."
+  },
+  "a2982d5fd208fda364e8": {
+   "pay": "847.20",
+   "hold": false,
+   "why": "The bill matches PO-4103: 144 mugs at 2.15 (309.60) plus 192 bud vases at 2.80 (537.60) come to USD 847.20. The warehouse counted the full quantities of both. The item descriptions differ in wording only; the 12 oz mug is about 350 ml and the H18 vase is 18 cm. There are no earlier bills for this order, and the bank account is the one on file."
+  },
+  "2890dab3dedbf347d091": {
+   "pay": "0",
+   "hold": false,
+   "why": "This bill repeats an earlier one. Ninh Phu Ceramics already billed PO-4103 on 2026-06-13 for the same total, USD 847.20. That amount covers the whole order: 144 mugs at 2.15 plus 192 vases at 2.80, all counted once by the warehouse. No order, extra delivery or written agreement supports a second charge, so nothing is owed on NP18406. The 847.20 is due only once, against the earlier bill. The bank account matches the one on file."
+  },
+  "83159ee1b8ed99433721": {
+   "pay": "1241.76",
+   "hold": false,
+   "why": "Dana Whitlock of Quillmoor Home accepted the higher prices in writing for PO-4104 on 2026-06-02 (plate USD 3.76, bowl USD 4.20), and nothing shows this was withdrawn. The warehouse counted 156 of each, matching the order and the bill: 156 x 3.76 = 586.56 and 156 x 4.20 = 655.20, total USD 1,241.76. No earlier bill exists for this order, and the bank account matches the one on file."
+  },
+  "e704d7ebe964ad658a32": {
+   "pay": "206.30",
+   "hold": false,
+   "why": "The duty matches our orders and rates. Code 6911.10: 156 x 3.40 = 530.40 at 12% = 63.65. Code 6912.00: 144 x 2.15 + 192 x 2.80 + 156 x 3.90 = 1,455.60 at 9.8% = 142.65. The total is 206.30 USD. Both orders are in USD, so no euro conversion is needed. The warehouse counts match the orders, and there is no earlier bill for this shipment. The papers do not show a bank account on file for Dockside, so I could not compare US-9032-7716-0415 with it; nothing provided indicates a changed account."
+  },
+  "66f2d9917aec98e7c37b": {
+   "pay": "712.00",
+   "hold": false,
+   "why": "All three lines match our quote for booking QMHU-838162-4 (2 pallets): ocean freight 444.00 + terminal handling 95.00 + delivery 173.00 = 712.00 USD. No earlier bill exists for this shipment, so it is not a repeat. The papers I was given do not show the bank account on file for Blue Meridian Forwarding, so I could not compare it with US-4471-2290-0083. Nothing indicates a change of account, so I set no hold, but check that number against the supplier record before paying and call the supplier first if it differs."
+  },
+  "57d410b884219525d562": {
+   "pay": "1593.60",
+   "hold": false,
+   "why": "Both lines match PO-4105 and the warehouse count once dozens are converted: 18 dz = 216 cushion covers at 4.10 = 885.60, and 2 dz = 24 runner rugs at 29.50 = 708.00. That totals USD 1,593.60. The invoice total is 2,024.60, which is 431.00 more than its own lines add up to. No line explains the extra, and nobody at Quillmoor Home agreed to it in writing, so it is not payable. The bank account matches the one on file, and there are no earlier bills for this order."
+  },
+  "7efe91c85b9c0133539c": {
+   "pay": "876.00",
+   "hold": false,
+   "why": "The bill is for 5 dozen, which is 60 pieces, at 175.20 per dozen, which is 14.60 each. That matches PO-4106: 60 ordered at 14.60 and 60 counted by the warehouse, so 876.00 USD. The supplier describes the item differently (woven blanket stripe rather than striped wool throw), but it cites our order and the quantity and price agree. The bank account is the one on file and no earlier bill exists for this order."
+  },
+  "11bf55c5669c40c4ce2e": {
+   "pay": "140.01",
+   "hold": false,
+   "why": "The duty matches our orders and rates. Code 6304.92: 216 x 4.10 + 60 x 14.60 = 1,761.60 USD at 6.3% = 110.98. Code 5702.42: 24 x 29.50 = 708.00 USD at 4.1% = 29.03. Total 140.01 USD. Both orders are in USD, so no euro conversion is needed. No earlier bill for this shipment is listed. The email about a possible port surcharge changes nothing, as no surcharge is billed here. The papers do not show which bank account is on file for Dockside, so I could not compare it with US-9032-7716-0415; nothing indicates a change, so no hold is set."
+  },
+  "b489b7deced7619d2dd4": {
+   "pay": "690.00",
+   "hold": false,
+   "why": "The quote for QMHU-334419-1 supports ocean freight 429.00 + terminal handling 95.00 + delivery 166.00 = 690.00 USD, and the bill matches it on those lines. The 99.00 port congestion surcharge is not in the quote. The forwarder's 2026-07-10 email only says a surcharge may be billed later, and nobody at Quillmoor Home agreed to it in writing, so it is not paid. No earlier bill exists for this shipment. No hold is set because nothing supplied shows a changed bank account, but the account on file was not included, so US-4471-2290-0083 could not be compared with it."
+  },
+  "a3b8b88b763a767a8872": {
+   "pay": "1791.00",
+   "hold": false,
+   "why": "The bill matches PO-4107 and the warehouse count. Arc table lamps: 7 cartons x 6 = 42 at 18.50 = 777.00. Tripod floor lamps: 15 cartons x 2 = 30 at 33.80 = 1,014.00. The total is USD 1,791.00. The bank account is the one on file, and no earlier bills are listed for this order."
+  },
+  "f7225c074994f2f10802": {
+   "pay": "896.00",
+   "hold": false,
+   "why": "The bill is for 10 cartons x 4 = 40 dome pendant lamps at USD 22.40, which is USD 896.00. That matches PO-4108 (40 ordered at 22.40) and the warehouse count of 40. The bank account is the one on file, and no earlier bills exist for this order."
+  },
+  "56fc536148d8b319d6ef": {
+   "pay": "104.79",
+   "hold": false,
+   "why": "The ordered goods under code 9405.21 are 42 x 18.50 = 777.00, 30 x 33.80 = 1,014.00 and 40 x 22.40 = 896.00, a total of 2,687.00 USD. At our 3.9% rate the duty is 104.79 USD, which matches the bill. The orders are in USD, so no euro conversion is needed. The warehouse counts match the orders, and no earlier bill covers this shipment. The papers provided do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415. Nothing indicates that the account changed, so I have not set a hold."
+  },
+  "135e96dde3dca81a1fb2": {
+   "pay": "706.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-410924-9 (2 pallets): ocean freight 428.00 + terminal handling 95.00 + delivery 183.00 = USD 706.00. No earlier bill for this shipment is listed, so it is not a repeat. The papers do not show which bank account we have on file for Blue Meridian, and nothing in them points to a change, so I have not set a hold. I could not check the account US-4471-2290-0083 against our records."
+  },
+  "19c61cff550d49c9a653": {
+   "pay": "636.00",
+   "hold": false,
+   "why": "The bill matches PO-4109: 48 vases at 8.90 (427.20) plus 144 tumblers at 1.45 (208.80) comes to EUR 636.00. The warehouse counted both quantities in full, the bank account is the one on file, and no earlier bill exists for this order."
+  },
+  "3134da9c6756ac111163": {
+   "pay": "499.20",
+   "hold": false,
+   "why": "The bill matches PO-4110: 96 one-litre glass carafes ordered and 96 counted at the warehouse, at the agreed 5.20 each, which makes EUR 499.20. The bank account is the one on file, and no earlier bill exists for this order."
+  },
+  "93192bf18f56429d10f0": {
+   "pay": "146.32",
+   "hold": false,
+   "why": "Pay USD 146.32, the full bill. All goods are under code 7013.49. Converted at 1.14069: vases 48 x 8.90 = EUR 427.20 = USD 487.30; tumblers 144 x 1.45 = EUR 208.80 = USD 238.18; carafes 96 x 5.20 = EUR 499.20 = USD 569.43. The total is USD 1,294.91, and at our 11.3% rate the duty is USD 146.32, which matches the bill. The warehouse counts match the orders, and no earlier bill is listed. The amount is in US dollars, as duty is billed, although the orders are in euros. The papers do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415. Nothing indicates that it changed, so I did not set a hold."
+  },
+  "05021dd98b99d366601e": {
+   "pay": "686.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-682200-2, 2 pallets: ocean freight 412.00, terminal handling 95.00 and delivery 179.00, which add up to USD 686.00. There are no earlier bills for this shipment, so it is not a repeat. The papers given do not show the bank account on file for Blue Meridian, so I could not compare it with US-4471-2290-0083. Nothing indicates it has changed, so I set no hold, but check it against the supplier record before paying."
+  },
+  "94c9dc18046d9a44227d": {
+   "pay": "0",
+   "hold": false,
+   "why": "Invoice BM-93728 for USD 686.00 is for container QMHU-695502-4, and we have no order or shipment with that number. There is no quote, warehouse count or written agreement from anyone at Quillmoor Home to support it, so the bill is not ours and nothing is owed."
+  },
+  "3f4d1371965aee701867": {
+   "pay": "1252.80",
+   "hold": false,
+   "why": "The bill matches PO-4111: 72 baking dishes at EUR 9.80 (705.60) and 72 oat glaze jugs at EUR 7.60 (547.20), total EUR 1,252.80. The warehouse counted all 72 of each, the prices are the ones ordered, no earlier bill exists for this order, and the bank account is the one on file."
+  },
+  "8024a61b5450a4fb6259": {
+   "pay": "1316.80",
+   "hold": false,
+   "why": "Pay EUR 1316.80. The quantities and prices on the bill match PO-4112 and the warehouse count: 88 x 11.20 = 985.60 and 144 x 2.30 = 331.20. The bill labels the total USD, but our order is in EUR and nobody at Quillmoor Home agreed to a change of currency, so the amount is owed in EUR. The bank account matches the one on file, and there are no earlier bills for this order."
+  },
+  "30c7b62407490eb6d8f0": {
+   "pay": "294.40",
+   "hold": false,
+   "why": "The duty matches our orders, rates and exchange rate, in USD. Code 6912.00: 705.60, 547.20 and 985.60 EUR at 1.136192 convert to 801.70 + 621.72 + 1,119.83 = 2,543.25, and 9.8% of that is 249.24. Code 6911.10: 331.20 EUR converts to 376.31, and 12% of that is 45.16. The total is 294.40 USD, the same as the bill. The warehouse counts match the orders, and there are no earlier bills for this shipment. The papers do not show which bank account is on file for Dockside, so I could not compare it with US-9032-7716-0415; nothing indicates a change, so I set no hold."
+  },
+  "383e0a7c239bfe276d6e": {
+   "pay": "679.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-650024-0 (2 pallets): ocean freight 410.00 + terminal handling 95.00 + delivery 174.00 = USD 679.00. No earlier bill for this shipment is listed, so it is not a repeat. The bill asks for payment to US-4471-2290-0083. The papers I was given do not show the account on file for Blue Meridian, so I could not compare it, and nothing in them points to a change of account."
+  },
+  "b28e3c96dc12e573b041": {
+   "pay": "856.80",
+   "hold": false,
+   "why": "Pay USD 856.80 at our order prices: 72 trays at 6.40 = 460.80, plus 120 baskets at 3.30 = 396.00. The warehouse counted both quantities in full. The bill asks for 922.56, using higher prices of 6.88 and 3.56. The only support for those is the supplier's own remark that D. Whitlock approved them by phone. We have nothing in writing from anyone at Quillmoor Home, so the extra 65.76 is not owed. The supplier's \"oval tray 28\" is taken to be our 28 cm bread basket, as the size and quantity match. The bank account is the one on file, and no earlier bill exists for this order."
+  },
+  "ae461191111fbe4a5449": {
+   "pay": "678.00",
+   "hold": false,
+   "why": "The goods match the order and the warehouse count: 30 baskets at USD 15.80 is USD 474.00. Dana Whitlock of Quillmoor Home agreed in writing on 2026-06-30 to the one-time mould cost of USD 204.00 for PO-4114, billed as its own line, and nothing shows it was withdrawn. The total is USD 678.00. The bank account matches the one on file, and no earlier bills exist for this order."
+  },
+  "9f52f4a6382ee6b31895": {
+   "pay": "66.54",
+   "hold": false,
+   "why": "Ordered goods under 4602.12 are 72 x 6.40 = 460.80, 120 x 3.30 = 396.00 and 30 x 15.80 = 474.00, for a total of 1,330.80 USD. At our 5% rate the duty is 66.54 USD, which matches the bill. Both orders are in USD, so no euro conversion is needed. The warehouse counts match the orders, and no earlier bill for this shipment is listed. The papers do not show the bank account on file for Dockside, so I could not compare it with US-9032-7716-0415; nothing given indicates a change."
+  },
+  "f479ea6766251f35eb36": {
+   "pay": "665.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-328377-6 (2 pallets): ocean freight 397.00 + terminal handling 95.00 + delivery 173.00 = USD 665.00. No earlier bill for this shipment is listed, so it is not a repeat. The papers given do not show the bank account on file for Blue Meridian, so I could not compare it with US-4471-2290-0083; nothing indicates that it changed."
+  },
+  "4073ab14ea876bd3831f": {
+   "pay": "816.00",
+   "hold": false,
+   "why": "All ordered pieces were counted in the warehouse, but the bill uses higher prices than PO-4115: mugs at 2.29 instead of 2.15, and vases at 3.02 instead of 2.80. Nobody at Quillmoor Home agreed to the increase in writing, so the order prices apply: 192 x 2.15 = 412.80, plus 144 x 2.80 = 403.20, which makes USD 816.00. That is 58.56 less than the 874.56 billed. The bank account matches the one on file, and no earlier bill exists for this order."
+  },
+  "8768badbb81ddc198e06": {
+   "pay": "1314.00",
+   "hold": false,
+   "why": "Pay our order prices for the 180 of each item ordered and counted: 180 × 3.40 = 612.00 for the plates and 180 × 3.90 = 702.00 for the bowls, total USD 1,314.00. The bill asks for 1,423.80 because it uses higher prices (3.62 and 4.29), a difference of 109.80. The supplier announced the increase, but Dana Whitlock only said she had to check with finance, and nobody at Quillmoor Home agreed to it in writing. The bank account matches the one on file, and there is no earlier bill for this order."
+  },
+  "31246199a436db20a5c6": {
+   "pay": "222.20",
+   "hold": false,
+   "why": "Code 6911.10: our order is 180 dinner plates at 3.40 = 612.00 USD, not the 673.20 entered. Duty at 12% is 73.44, not 80.78. Code 6912.00: 412.80 + 403.20 + 702.00 = 1,518.00 USD, which matches the bill; duty at 9.8% is 148.76. Total owed is 222.20 USD, which is 7.34 less than the 229.54 billed. Nobody at Quillmoor Home agreed in writing to the higher value, and there are no earlier bills for this shipment. The orders are in USD, so no euro conversion is needed. The papers given do not show the broker's bank account on file, so I could not compare it with the one on the bill; nothing in them indicates a change of account."
+  },
+  "30525452264f7f6b8e47": {
+   "pay": "704.00",
+   "hold": false,
+   "why": "Our booking QMHU-632708-2 is for 2 pallets, but the bill charges ocean freight for 4 pallets (739.00). The quote supports 429.00 ocean freight + 95.00 terminal handling + 180.00 delivery = USD 704.00. Nobody at Quillmoor Home agreed in writing to the extra 310.00, so it is not payable. There are no earlier bills for this shipment. The papers do not show the bank account on file, so I could not compare it with US-4471-2290-0083; nothing indicates that it changed."
+  },
+  "78ae169b18e56af6bc14": {
+   "pay": "1789.20",
+   "hold": false,
+   "why": "The bill is priced per dozen and matches PO-4117. 6 dozen throws is 72 at 14.60 (175.20 per dozen), or 1,051.20. 15 dozen cushion covers is 180 at 4.10 (49.20 per dozen), or 738.00. The warehouse counted the full quantities of both. The total is USD 1,789.20. The bank account is the one on file, and no earlier bills are listed for this order."
+  },
+  "8ec9c64d85ced9a2b7b7": {
+   "pay": "0",
+   "hold": false,
+   "why": "Nothing is owed on this bill now. PO-4118 is for 36 runner rugs (RUG-RUN-240) at USD 29.50, and the warehouse counted 0 received. The bill is for 3 dozen kitchen towels at 354.00 per dozen. That comes to the same quantity and price as our order (36 at 29.50 = 1,062.00), but the item described is not the one we ordered. Nobody at Quillmoor Home agreed in writing to a different item or to paying before the goods arrive. The bank account matches the one on file, so no hold is needed."
+  },
+  "c8129045ff25f3d27d31": {
+   "pay": "156.26",
+   "hold": false,
+   "why": "Duty is the ordered value in each code times our rate. Code 6304.92: 72 x 14.60 + 180 x 4.10 = 1,789.20 at 6.3% = 112.72. Code 5702.42: 36 x 29.50 = 1,062.00 at 4.1% = 43.54. The total is 156.26 USD, which matches the bill. The warehouse counted 0 of the 36 runner rugs, but duty follows the ordered goods, so this does not reduce it; the missing rugs should be taken up separately. Both orders are in USD, so no euro conversion is needed. No earlier bills were listed, so this is not a repeat. The papers do not show which bank account is on file for Dockside, so I found no mismatch to justify a hold, but I could not confirm that US-9032-7716-0415 is the right account."
+  },
+  "623eafc9b6dee69286b8": {
+   "pay": "712.00",
+   "hold": false,
+   "why": "The container QMHU-683304-4 and its 2 pallets match our booking. Every line matches the quote: ocean freight 429.00, terminal handling 95.00 and delivery 188.00, for a total of USD 712.00. No earlier bill for this shipment is listed, so it is not a repeat. The papers given do not show the bank account on file, so I could not compare it with US-4471-2290-0083. Nothing indicates that the account changed, so I have not set a hold."
+  },
+  "6cd7dfef4be8f4cd09d9": {
+   "pay": "2650.86",
+   "hold": false,
+   "why": "Dana Whitlock of Quillmoor Home accepted the higher prices for PO-4119 in writing on 2026-07-21: tripod floor lamp at USD 36.61 and dome pendant lamp at USD 24.17. Billed quantities match the order and the warehouse count: 46 x 36.61 = 1,684.06 and 40 x 24.17 = 966.80, total USD 2,650.86. No earlier bill exists for this order, and the bank account matches the one on file."
+  },
+  "015e7c616b5ed6827761": {
+   "pay": "333.00",
+   "hold": false,
+   "why": "The bill charges 24 lamps (4 cartons of 6) at 18.50 USD, which matches the order price, but the warehouse counted only 18. 18 x 18.50 = 333.00 USD. Nobody at Quillmoor Home agreed in writing to pay for the 6 missing lamps (111.00 USD). The bank account matches the one on file, and there are no earlier bills for this order."
+  },
+  "0f3280364c6cc69ac061": {
+   "pay": "112.90",
+   "hold": false,
+   "why": "Duty is due on the ordered goods, all under code 9405.21: 46 x 33.80 = 1,554.80, 40 x 22.40 = 896.00 and 24 x 18.50 = 444.00, for a total of USD 2,894.80. At our 3.9% rate that is USD 112.90, which matches the bill. The short count on the arc table lamps (18 of 24) does not change this, because duty follows the ordered value. All orders are in USD, so no euro conversion is needed. The surcharge email is not relevant, as no surcharge is billed here. No earlier bill is listed, so this is not a repeat. The papers do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415; nothing indicates that it changed."
+  },
+  "0ef4c4d73343963278ec": {
+   "pay": "975.00",
+   "hold": false,
+   "why": "The quote for booking QMHU-403059-1 (4 pallets) supports ocean freight 712.00 + terminal handling 95.00 + delivery 168.00 = USD 975.00. The 95.00 port congestion surcharge is not in the quote. The only email about it is the forwarder's own notice that a surcharge may be billed, and nobody at Quillmoor Home agreed to it in writing. No earlier bill for this shipment is listed. I was not shown the bank account on file, so I could not compare it with US-4471-2290-0083. Nothing supplied shows a change of account, so hold is not set, but check the account against the supplier record before paying."
+  },
+  "34d500c33dc10a2d2f57": {
+   "pay": "957.60",
+   "hold": false,
+   "why": "The bill matches PO-4121. 144 carafes at 5.20 = 748.80 and 144 ribbed tumblers at 1.45 = 208.80, total EUR 957.60. Quantities match both the order and the warehouse count, and prices match the order. The bank account is the one on file, and no earlier bill exists for this order."
+  },
+  "a49b1a2ae6652ba4b64e": {
+   "pay": "640.80",
+   "hold": false,
+   "why": "PO-4122 is 72 vases at EUR 8.90 = EUR 640.80, and the warehouse counted all 72. The bill charges 9.50 each (EUR 684.00), which is EUR 43.20 too much. Dana Whitlock accepted the new prices only from the next order onwards and asked for PO-4122 to be invoiced at the confirmed prices. The bank account matches the one on file, and no earlier bill exists for this order."
+  },
+  "ba133efc2153c7432aee": {
+   "pay": "202.68",
+   "hold": false,
+   "why": "Pay USD 202.68, the full bill. All three order lines fall under code 7013.49. Converted at 1.122156: carafes EUR 748.80 = USD 840.27, tumblers EUR 208.80 = USD 234.31, vases EUR 640.80 = USD 719.08. The total is USD 1,793.66, which matches the entered value. At our 11.3% rate the duty is USD 202.68, as billed. The amount is in dollars because duty is worked out and billed in dollars, although the orders are in euros. The warehouse counts match the orders, and no earlier bill exists for this shipment. The papers I was given do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415. Nothing indicates that it changed, so I set no hold, but check it against the file before paying."
+  },
+  "017001d71995ac8eabf3": {
+   "pay": "692.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-866858-8 (2 pallets): ocean freight 429.00 + terminal handling 95.00 + delivery 168.00 = USD 692.00. No earlier bill for this shipment is listed, so it is not a repeat. The papers given do not show the bank account on file for Blue Meridian, so I could not compare it with US-4471-2290-0083; nothing indicates that it changed."
+  },
+  "be05e69cb4400ed942f5": {
+   "pay": "1116.80",
+   "hold": false,
+   "why": "Both lines match PO-4123 in quantity and price, and the warehouse counted everything ordered: 80 salad bowls at 11.20 = 896.00 and 96 espresso cups at 2.30 = 220.80, total EUR 1,116.80. The bank account is the one on file, and no earlier bill exists for this order."
+  },
+  "848fbe13f8fb2f8d259a": {
+   "pay": "0",
+   "hold": false,
+   "why": "This bill repeats an earlier one. Olaria Vale Verdelho already billed EUR 1116.80 for PO-4123 on 2026-08-19, which is the full value of the order (80 x 11.20 + 96 x 2.30). The warehouse counted only one delivery of 80 bowls and 96 cups, so nothing more is owed on this second bill. The earlier bill is the one to pay, if it has not been paid already. The bank account matches the one on file."
+  },
+  "b4ea8addbdfcb114dc73": {
+   "pay": "1133.20",
+   "hold": true,
+   "why": "The bill matches PO-4124 and the warehouse count: 64 jugs at 7.60 = 486.40 and 66 baking dishes at 9.80 = 646.80, total EUR 1,133.20. No earlier bill for this order. The IBAN on the bill (PT-9732-6997-7577) is not the account on file (PT50-0091-2207-5518-3), and the only support for the change is an urgent email from the supplier's side, which is a claim and not proof. Call the supplier on a number already on file, not one from the email or bill, before anyone pays."
+  },
+  "a8b7cde40bfee17974f8": {
+   "pay": "250.74",
+   "hold": false,
+   "why": "Amount is in USD, the currency of the customs bill. The entered values match our orders and the warehouse counts, converted line by line at 1.112624.\n6912.00: 996.91 + 541.18 + 719.65 = 2,257.74 at 9.8% = 221.26, as billed.\n6911.10: 245.67 at our rate of 12% = 29.48. The broker used 16.5% and billed 40.54, which is 11.06 too much, and nobody at Quillmoor Home agreed to that rate.\nTotal owed is 250.74, not 261.80.\nThe USD 64.00 congestion surcharge Dana Whitlock approved was for Blue Meridian Forwarding and is not on this bill, so it is not added here.\nNo earlier bill repeats this one. Nothing supplied shows a changed bank account, but the account on file was not included, so I could not compare it with US-9032-7716-0415."
+  },
+  "95a7fbe36f9ebccaac98": {
+   "pay": "721.00",
+   "hold": false,
+   "why": "The three quoted lines match our booking QMHU-383465-4 for 2 pallets: 396.00 + 95.00 + 166.00 = USD 657.00. The port congestion surcharge of USD 64.00 was not in the quote, but Dana Whitlock of Quillmoor Home approved that exact amount in writing for this container on 2026-08-30, and nothing shows it was withdrawn. Total: USD 721.00. There are no earlier bills for this shipment. The papers do not show which bank account is on file, and nothing in them points to a change, so no hold is set. Check that US-4471-2290-0083 matches the account on file before paying."
+  },
+  "75c7fc91fe430d10d8d2": {
+   "pay": "711.60",
+   "hold": false,
+   "why": "The bill charges for 96 bread baskets (JR-B28), but the warehouse counted 72, and the supplier's email confirms 24 were left out by mistake. Pay 72 x 3.30 = USD 237.60. All 30 laundry baskets arrived at the ordered price: 30 x 15.80 = USD 474.00. The total is USD 711.60, which is USD 79.20 less than the USD 790.80 billed. Nobody at Quillmoor Home agreed to pay for the missing pieces. The bank account matches the one on file, and no earlier bills exist for this order."
+  },
+  "beb3f64f07a78cbc26fc": {
+   "pay": "460.80",
+   "hold": false,
+   "why": "The 72 trays at USD 6.40 match order PO-4126 and the warehouse count of 72, which gives USD 460.80. The export packing surcharge of USD 182.00 is not on our order, and nobody at Quillmoor Home agreed to it in writing, so it is not paid. The bank account matches the one on file, and there are no earlier bills for this order."
+  },
+  "cae74b6d0fa615357193": {
+   "pay": "62.58",
+   "hold": false,
+   "why": "The ordered goods under code 4602.12 are worth 316.80 + 474.00 + 460.80 = 1,251.60 USD, which matches the entered value. Our duty rate for that code is 5%, so the duty is 62.58 USD. The broker charged 9.50% (118.90), which is 56.32 too much, and nobody at Quillmoor Home agreed to that in writing. Duty is based on the ordered value, so the bread basket shortage (72 counted of 96) does not change it. All prices are in USD, so no euro conversion is needed. There are no earlier bills for this shipment. The papers do not show the bank account on file for this broker, so I could not compare it with US-9032-7716-0415; nothing given indicates it has changed."
+  },
+  "ff8cc70aa4a7efc29f2e": {
+   "pay": "682.00",
+   "hold": false,
+   "why": "All three charges match our quote for booking QMHU-703992-2 (2 pallets): ocean freight 414.00 + terminal handling 95.00 + delivery 173.00 = USD 682.00. No earlier bill exists for this shipment. The bread basket shortage on PO-4125 (72 counted of 96 ordered) concerns the goods supplier's bill, not this freight charge. The papers I was given do not show the bank account on file, so I could not compare it with US-4471-2290-0083; nothing in them indicates a change of account."
+  },
+  "d25f731865264f33842f": {
+   "pay": "1447.20",
+   "hold": false,
+   "why": "Pay USD 1,447.20 at the PO-4127 prices: 216 ramen bowls at 3.90 = 842.40, plus 216 bud vases at 2.80 = 604.80. The warehouse counted all 432 pieces. The bill asks for 1,557.36 because it uses the supplier's new prices (4.19 and 3.02), which is 110.16 too much. Dana Whitlock accepted the new prices in writing only for PO-4090. For PO-4127 she only asked for the packing list, so the new prices were not agreed for this order. The bank account matches the one on file, and there are no earlier bills for this order."
+  },
+  "1e04855ed52d8e0dba0f": {
+   "pay": "992.40",
+   "hold": false,
+   "why": "The bill matches PO-4128: 216 plates at 3.40 (734.40) and 120 mugs at 2.15 (258.00), total USD 992.40. The warehouse counted the full quantities. The descriptions differ only in wording (10.5 in is about 27 cm, 12 oz is about 350 ml). No earlier bill exists for this order, and the bank account is the one on file."
+  },
+  "f591abaa3fc21b156d66": {
+   "pay": "255.24",
+   "hold": false,
+   "why": "The bill matches our orders. Code 6912.00: 842.40 + 604.80 + 258.00 = 1,705.20 at 9.8% = 167.11. Code 6911.10: 734.40 at 12% = 88.13. Total duty is 255.24 USD. All orders are in USD, so no euro conversion is needed. No earlier bill for this shipment is listed, so it is not a repeat. The papers do not show the broker's bank account on file, so I could not compare it with US-9032-7716-0415; nothing given indicates that it changed."
+  },
+  "a3f80dca742367112cde": {
+   "pay": "689.00",
+   "hold": false,
+   "why": "The container QMHU-406584-0 and its 2 pallets match our booking. All three charges match the quote: ocean freight 410.00, terminal handling 95.00 and delivery 184.00, which add up to USD 689.00. No earlier bill exists for this shipment, so it is not a repeat. The papers I was given do not show the supplier's bank account on file, so I could not compare it with US-4471-2290-0083. Nothing indicates a change of account, so I set no hold, but check that the account matches the file before paying."
+  }
+ },
+ "failed": {}
+}
