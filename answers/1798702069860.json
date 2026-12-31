@@ -1,0 +1,232 @@
+{
+ "answers": {
+  "2a30cd19cf0eb2c6a9b0": {
+   "step": "look",
+   "about": "PO-4103",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "0da996f0f67561a242b8": {
+   "step": "look",
+   "about": "QMHU-687695-5",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "ca219c76546c950734d6": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "ad5edb197c278cf50f8f": {
+   "step": "look",
+   "about": "PO-414",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "319ffe0346dbd23bcf20": {
+   "step": "look",
+   "about": "PO-4108",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "60b90da07555bd9a125f": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "329c668f259611b6eee5": {
+   "step": "look",
+   "about": "PO-4110",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "5eeb56174846576e240a": {
+   "step": "look",
+   "about": "PO-4109",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c3ae08fb3c430ebed8ec": {
+   "step": "look",
+   "about": "QMHU-445431-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "9c90bd0ef2dfc3be60a2": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "523b1543134f56755080": {
+   "step": "look",
+   "about": "QMHU-759936-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "d40302b250ca373cdbdd": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "592e6eb2bf9791d338f6": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "cf2a6c7d26489ce97695": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "8d72785e1d08fd9689cc": {
+   "step": "look",
+   "about": "QMHU-722309-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "5c4d060abc312f5d3929": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "af72dcbe536e8ee7d673": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "e6c33667e5a6a75e7542": {
+   "step": "look",
+   "about": "PO-4124",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "763fd2f48c7003415c3c": {
+   "step": "answer",
+   "about": "QMHU-388729-3",
+   "action": "pay_matched",
+   "why": "Terminal handling reads $5.00, but the quoted $95.00 makes the lines add up to the printed total of $974.00, so a digit was probably lost on the page. Pay the $974.00 our quote supports; the only other paper for this container is a customs entry, not a repeat of this bill.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "601bfbdba3a5395b7a44": {
+   "step": "answer",
+   "about": "PO-4126",
+   "action": "pay_matched",
+   "why": "They billed the ribbed tumblers at €1.60 instead of the ordered €1.45, and Dana only said she would check with finance, so nobody agreed to the increase. Pay €208.80 for the 144 pieces, not €230.40; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "246212bb7476fe40e925": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "Both prices are above our order, and the phone approval by D. Whitlock is only the supplier's claim: we found no message confirming it. Pay €979.80 at the agreed prices instead of €1,061.76; the bank account matches the one on file, apart from smudged characters.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "2db49a109712caf25534": {
+   "step": "answer",
+   "about": "PO-4128",
+   "action": "pay_matched",
+   "why": "Ninh Phu billed its new prices, but Dana Whitlock refused them for PO-4128 in writing on 7 August and asked for an invoice at the confirmed prices. At those prices the billed pieces come to $880.80, which is $71.52 less than the $952.32 billed.",
+   "proof": [
+    "MSG-1088"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "d53b18115b7b8c084882": {
+   "step": "answer",
+   "about": "QMHU-744226-2",
+   "action": "pay_matched",
+   "why": "Code 6911.10 was charged at 18.5% instead of 12%, so its duty should be 68.54 USD and the whole bill 187.79 USD, which is 37.13 less than billed. The messages show nobody at Quillmoor Home agreeing to the higher rate, and no other bill turned up for this container.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "aa90681480e53b8b975b": {
+   "step": "answer",
+   "about": "QMHU-877305-9",
+   "action": "reject",
+   "why": "We never booked shipment QMHU-877305-9, and there are no emails or other papers about it. This 688.00 freight bill appears to belong to somebody else, so we do not owe it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "ca815255ffc566b9c1aa": {
+   "step": "look",
+   "about": "QMHU-595605-9",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  }
+ },
+ "failed": {}
+}
