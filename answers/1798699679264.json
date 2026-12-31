@@ -1,0 +1,14 @@
+{
+ "answers": {
+  "71ef99492b5eef0998c4": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "reject",
+   "why": "Invoice JRS-7819 (DOC-055), already approved, bills the same USD 1,058.40, which is the full value of PO-4127. This second invoice covers the same 216 and 54 pieces, and we found no messages about an extra order.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
