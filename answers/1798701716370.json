@@ -1,0 +1,23 @@
+{
+ "answers": {
+  "03d3e0c1c553f30727d2": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "The broker declared $673.20 under code 6911.10 but our goods are worth $612.00, so duty at 12% should be $73.44, not $80.78. Nobody here agreed to the higher value in the messages I found, so pay $222.20 instead of $229.54 and ask the broker to correct the entry.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "76dfee85e3bf3258892a": {
+   "step": "answer",
+   "about": "PO-4126",
+   "action": "pay_matched",
+   "why": "Pay USD 460.80 for the 72 trays we ordered and counted at the agreed USD 6.40, and leave out the USD 182.00 export packing, which is not on the order and which no message shows we agreed to. The account on the page reads S503 where ours on file is 5503, which looks like a scanning slip (72 also reads as 7Z), so pay only to the account on file.",
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
