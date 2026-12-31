@@ -1,9 +1,9 @@
-// Two doors to the same model. Neither gives it any tool of its own: it can only answer in the shape we ask for.
-import { execFile } from 'node:child_process'
-import { mkdtempSync, rmSync } from 'node:fs'
+// The doors to the model. None of them gives it any tool of its own: it can only answer in the shape we ask for.
+import { execFile, execFileSync } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import type { Ask } from './brain.ts'
+import { keyOf, type Ask, type Question } from './brain.ts'
 
 export const MODEL = process.env.MODEL ?? 'claude-opus-5-6'
 
@@ -32,4 +32,27 @@ export const claudeCode: Ask = async q => {
     if (a.is_error || a.structured_output === undefined) throw new Error(`no usable answer: ${String(a.result).slice(0, 200)}`)
     return a.structured_output
   } finally { rmSync(cwd, { recursive: true, force: true }) }
+}
+
+/** Asks many questions at once. A question that fails three times comes back empty. */
+export async function sideBySide(questions: Question[], width = 6): Promise<unknown[]> {
+  if (process.env.VIA === 'relay') return relay(questions)
+  const ask = process.env.VIA === 'claude-code' ? claudeCode : await api(), out: unknown[] = Array(questions.length).fill(undefined)
+  let next = 0
+  await Promise.all(Array.from({ length: width }, async () => {
+    for (let i; (i = next++) < questions.length; ) for (let t = 1; t <= 3 && out[i] === undefined; t++) try { out[i] = await ask(questions[i]!) } catch (e) { console.error((e as Error).message); await new Promise(r => setTimeout(r, t * 10_000)) }
+  }))
+  return out
+}
+
+/** The questions travel through a git branch to another computer, where exam/relay.py answers them. */
+async function relay(questions: Question[]): Promise<unknown[]> {
+  const root = process.env.RELAY!, git = (...a: string[]) => execFileSync('git', ['-C', root, ...a], { stdio: 'pipe' }), name = `${Date.now()}.json`
+  const keyed = await Promise.all(questions.map(async q => ({ key: await keyOf(q), model: MODEL, ...q })))
+  mkdirSync(`${root}/questions`, { recursive: true }); writeFileSync(`${root}/questions/${name}`, JSON.stringify(keyed, null, 1))
+  git('add', 'questions'); git('commit', '-qm', `questions ${name}`); git('pull', '-q', '--rebase'); git('push', '-q')
+  while (!existsSync(`${root}/answers/${name}`)) { await new Promise(r => setTimeout(r, 6000)); try { git('pull', '-q', '--rebase') } catch { /* try again */ } }
+  const r = JSON.parse(readFileSync(`${root}/answers/${name}`, 'utf8'))
+  if (Object.keys(r.failed).length) console.error(r.failed)
+  return keyed.map(q => r.answers[q.key])
 }

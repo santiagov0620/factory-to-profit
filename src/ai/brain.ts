@@ -88,12 +88,10 @@ export function shaped<T>(schema: any, v: any, where = 'answer'): T {
 
 export interface Saved { model: string; date: string; answers: Record<string, unknown> }
 export const keyOf = async (q: Question) => (await sha256(q.system + '\n' + q.input)).slice(0, 20)
-/** Saved answers first. What is missing goes to `next`, and its answer is saved too. */
-export const remember = (saved: Saved, next?: Ask, onNew?: () => void): Ask => async q => {
+export class NoAnswer extends Error { question: Question; constructor(q: Question) { super('this question has no saved answer'); this.question = q } }
+/** The model as it answered on the day of the exam. */
+export const remember = (saved: Saved): Ask => async q => {
   const key = await keyOf(q)
-  if (key in saved.answers) return structuredClone(saved.answers[key])
-  if (!next) throw new Error(`no saved answer for ${key}`)
-  const a = await next(q)
-  saved.answers[key] = a; onNew?.()
-  return structuredClone(a)
+  if (!(key in saved.answers)) throw new NoAnswer(q)
+  return structuredClone(saved.answers[key])
 }
