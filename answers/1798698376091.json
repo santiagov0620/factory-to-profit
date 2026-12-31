@@ -1,0 +1,236 @@
+{
+ "answers": {
+  "52b03bd7625ff3ca21dd": {
+   "step": "look",
+   "about": "PO-4102",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "14172bd8667a8550a0fd": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "7602b08c3257c5d281ec": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "e8ceb1c7cb7c53041c80": {
+   "step": "answer",
+   "about": "QMHU-267072-0",
+   "action": "pay_billed",
+   "why": "Dana Whitlock approved the USD 71.00 congestion surcharge for this container in writing on 2026-07-06, and the messages show no withdrawal. The surcharge is the only difference the checks found, so the full USD 747.00 can be paid.",
+   "proof": [
+    "MSG-1016"
+   ],
+   "tool": "messages"
+  },
+  "488192f4a83a314b590a": {
+   "step": "answer",
+   "about": "PO-4106",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices only for PO-4069; for PO-4106 she just asked for the packing list, so the ordered $14.60 stands, not $15.79. For the 84 throws billed that makes $1,226.40, which is $99.96 less than the bill, and price was the only problem the checks reported.",
+   "proof": [
+    "MSG-1021",
+    "MSG-1022"
+   ],
+   "tool": null
+  },
+  "54d6b4be41c2d2d4e3e6": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "881071c7cce413c27fe9": {
+   "step": "look",
+   "about": "QMHU-524522-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "371e0011254e75f4d2e4": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "d50a324f12de08dd01a1": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "7d6021e781dc54bf4240": {
+   "step": "look",
+   "about": "PO-4114",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "4f241aae3f2f648684b6": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "6ef56c0e531841bb43f8": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "ebb982edd8c87de18a24": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "d047390318370273dfd3": {
+   "step": "look",
+   "about": "QMHU-382568-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "81c31ed718716e7efa26": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "aeea41750dafdde17350": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "messages"
+  },
+  "5037d99e79d6e5f111b5": {
+   "step": "answer",
+   "about": "PO-4119",
+   "action": "pay_billed",
+   "why": "Dana Whitlock agreed in writing on 2026-07-16 to the USD 203.00 mould cost for PO-4119, as its own line, and no later message takes it back. That is the only difference the checks found, and the bill matches the agreed amount and adds up to USD 1,367.00.",
+   "proof": [
+    "MSG-1066"
+   ],
+   "tool": null
+  },
+  "b31671680971b8ac3b97": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "1eddec26f3ebca6f49d3": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "36ab6d76324c9bd0f92c": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "5be295baac68417b8118": {
+   "step": "look",
+   "about": "QMHU-811742-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "0b726e39778cc921c6bc": {
+   "step": "look",
+   "about": "QMHU-301282-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "6c6c1b118a7f590e107d": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "5d713147779ce5974298": {
+   "step": "look",
+   "about": "QMHU-434843-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "cb9ecb0da703c394a41c": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "53d671c2d93d054130a9": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "2495e1e806dbff1ac95e": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "f0231397406377bd7d59": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
