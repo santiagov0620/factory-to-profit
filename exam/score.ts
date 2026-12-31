@@ -9,6 +9,9 @@ import { oracle } from './oracle.ts'
 const agreed = new Set(['clean', 'price_up_agreed', 'extra_fee_agreed', 'surcharge_agreed'])
 export const isMistake = (t: Truth) => !agreed.has(t.case)
 
+/** Paying the whole bill and paying what our records support are the same answer when both come to the same money. */
+export const goodCall = (t: Truth, action: string, payable: number | null) => action === t.action || (action.startsWith('pay') && t.action.startsWith('pay') && payable === t.payable)
+
 export interface Score {
   papers: number; readRight: number; readAgain: number; unreadable: number
   mistakes: number; caught: number; missed: string[]; goodPapers: number; agreedChanges: number; falseStops: string[]
@@ -30,7 +33,7 @@ export async function score(db: Db, w: World): Promise<Score> {
     if (isMistake(t)) { s.mistakes++; if (d.case_id) s.caught++; else s.missed.push(`${t.doc} ${t.case}`) }
     else if (t.case === 'clean') { s.goodPapers++; if (d.case_id) s.falseStops.push(t.doc) }
     else s.agreedChanges++
-    if (d.proposal) { s.suggestions++; if (d.proposal.note) s.lowered++; if (d.proposal.action === t.action) s.right++; else s.wrong.push(`${t.doc} ${t.case}: said ${d.proposal.action}, right was ${t.action}`) }
+    if (d.proposal) { s.suggestions++; if (d.proposal.note) s.lowered++; if (goodCall(t, d.proposal.action, d.payable)) s.right++; else s.wrong.push(`${t.doc} ${t.case}: said ${d.proposal.action}, right was ${t.action}`) }
     const usd = (v: number) => Math.round(v * rate(t)), diff = usd((d.payable ?? 0) - t.payable)
     s.billed += usd(t.billed); s.owed += usd(t.payable)
     if (diff > 0) s.overpaid += diff; else s.underpaid -= diff

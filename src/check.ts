@@ -22,8 +22,9 @@ export interface Checked {
   parts: { billed: Record<string, number>; matched: Record<string, number> }
 }
 
+/** Letters and digits only, so a missing space or dash does not make a new name. */
+export const clean = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 const digits = (s: string) => s.replace(/\D/g, '').replace(/^0+/, '')
-const clean = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0)
 
 /** The AI must point at the line it read. If the number is not on that line, the reading is refused. */

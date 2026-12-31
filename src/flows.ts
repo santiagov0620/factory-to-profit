@@ -1,7 +1,7 @@
 // The work itself. Each function below is one piece of work from start to finish, even if it takes six weeks.
-import { looker, guard, type Ai, type CaseFile, type Proposal } from './ai/ai.ts'
+import { guard, looker, newNames, type Ai, type CaseFile, type Proposal } from './ai/ai.ts'
 import { accrued, post, type Account } from './books.ts'
-import { checkCustoms, checkFreight, checkInvoice, proof, type Checked, type CustomsReading, type FreightReading, type InvoiceReading, type Reading } from './check.ts'
+import { checkCustoms, checkFreight, checkInvoice, clean, proof, type Checked, type CustomsReading, type FreightReading, type InvoiceReading, type Reading } from './check.ts'
 import type { Q, Row } from './db.ts'
 import { log, type Decision } from './desk.ts'
 import { Busy, signal, type Workflow } from './engine.ts'
@@ -70,12 +70,17 @@ export function flows(ai: Ai, out: Outsiders): Record<string, Workflow> {
         await ctx.step('ask a person', async q => {
           const g = idea ? await guard(q, idea, file) : null
           await q.query(`insert into exceptions(id, at, kind, ref, run, findings, at_risk, proposal) values($1, $2, $3, $4, $5, $6, $7, $8)`,
-            [`CASE-${doc}`, ctx.now(), kind, doc, ctx.run, JSON.stringify(checked.findings), checked.atRisk, g && { ...g.proposal, raw: idea!.action, note: g.note }])
+            [`CASE-${doc}`, ctx.now(), kind, doc, ctx.run, JSON.stringify(checked.findings), checked.atRisk, g && { ...g.proposal, raw: idea!.action, note: g.note, names: await newNames(q, idea!, file) }])
           await q.query(`update documents set status = 'waiting for a person' where id = $1`, [doc])
           await log(q, ctx.now(), 'rules', 'stopped', doc, { findings: checked.findings.map(f => f.text) })
         })
         const d = (await ctx.wait<Decision & { by: string }>('decision'))!
         action = d.action; by = d.by
+        if (kind === 'invoice' && action !== 'reject' && idea?.names?.length) await ctx.step('remember names', async q => {
+          const names = await newNames(q, idea, file)
+          for (const n of names) await q.query('insert into known_names(supplier, name, sku, doc) select factory, $2, $3, $4 from purchase_orders where id = $1 on conflict do nothing', [ref, clean(n.text), n.sku, doc])
+          if (names.length) await log(q, ctx.now(), by, 'taught a name', doc, { names })
+        })
       }
       if (action === 'reject' || bad.length) { await ctx.step('reject', async q => { await q.query(`update documents set status = 'rejected', payable = 0 where id = $1`, [doc]); await log(q, ctx.now(), by, 'rejected', doc) }); return }
 
@@ -243,6 +248,7 @@ async function compare(q: Q, kind: DocKind, doc: string, ref: string, reading: R
   const earlier = twin ? `${kind === 'invoice' ? 'Invoice' : 'Bill'} ${twin.number}` : null
   if (kind === 'invoice') {
     const r = reading as InvoiceReading, [po] = await q.query('select o.*, s.bank from purchase_orders o join suppliers s on s.id = o.factory where o.id = $1', [ref])
+    if (po) for (const x of r.lines) if (x.sku === null) x.sku = (await q.query('select sku from known_names where supplier = $1 and name = $2', [po.factory, clean(x.text)]))[0]?.sku ?? null
     const lines = po ? await q.query(`select l.sku, l.qty, l.price, coalesce((select sum(units)::int from lots where po = l.po and sku = l.sku), 0) as received from po_lines l where l.po = $1 order by l.sku`, [ref]) : []
     return checkInvoice(r, { po: po ? { id: po.id, currency: po.currency, bank: po.bank, lines: lines as any } : null, earlier, rate: await rate(q, r.currency, r.date) })
   }

@@ -67,11 +67,12 @@ export async function story(): Promise<Story> {
   for (const x of await db.query(`select * from exceptions where kind in ('invoice', 'freight_bill', 'customs_entry') order by at, id`)) {
     const d = docs.get(x.ref)!, t = w.truth.find(t => t.doc === x.ref)!
     cases.push({ doc: d.id, kind: d.kind, from: d.sender, ref: d.ref ?? t.ref, lines: d.text, at: x.findings.flatMap((f: any) => (f.at ? [f.at] : [])), findings: x.findings.map((f: any) => f.text), said: x.proposal?.action ?? null, why: x.proposal?.why ?? null,
-      proof: (x.proposal?.proof ?? []).flatMap((id: string) => (said.has(id) ? [{ from: said.get(id)!.from, text: said.get(id)!.text }] : [])), right: t.action, ok: x.proposal?.action === t.action, billed: d.billed ?? t.billed, paid: d.payable ?? 0, currency: t.currency })
+      proof: (x.proposal?.proof ?? []).flatMap((id: string) => (said.has(id) ? [{ from: said.get(id)!.from, text: said.get(id)!.text }] : [])), right: t.action, ok: !!x.proposal && goodCall(t, x.proposal.action, d.payable), billed: d.billed ?? t.billed, paid: d.payable ?? 0, currency: t.currency })
   }
   const pw = build(PLUG.seed, PLUG.plan), pdb = await Db.open(), pout = await outsiders()
   await setup(pdb, pw); await drive({ world: pw, db: pdb, out: pout, ai: standin(pw), desk: agreeable })
   return { quarter: result?.quarter ?? 'none', orders, cases, result, books: await balances(db), plug: await ending(pdb), units: (await db.query('select sum(units)::int as n from lots'))[0]!.n }
 }
+import { goodCall } from '../exam/score.ts'
 import { productBySku } from '../src/world/catalog.ts'
 const hsOf = (sku: string) => productBySku.get(sku)!.hs

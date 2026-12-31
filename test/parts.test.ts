@@ -1,15 +1,16 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { guard } from '../src/ai/ai.ts'
+import { guard, type Ai } from '../src/ai/ai.ts'
+import { agreeable } from '../src/ai/people.ts'
 import { post } from '../src/books.ts'
-import { proof } from '../src/check.ts'
+import { proof, type InvoiceReading } from '../src/check.ts'
 import { Db } from '../src/db.ts'
 import { decide, log, logIsIntact } from '../src/desk.ts'
 import { allocate, cents, slice, toUsd } from '../src/money.ts'
 import { rng } from '../src/rng.ts'
 import { flows } from '../src/flows.ts'
 import { Engine, start } from '../src/engine.ts'
-import { outsiders, setup } from '../src/system.ts'
+import { drive, outsiders, setup } from '../src/system.ts'
 import { build, WEEKS } from '../src/world/build.ts'
 import { standin } from '../src/ai/standin.ts'
 
@@ -62,6 +63,20 @@ test('the AI cannot talk us into paying more without a yes from our side', async
   assert.equal((await guard(db, idea(['ours']), file)).proposal.action, 'pay_billed')
   for (const p of [[], ['theirs'], ['invented']]) assert.equal((await guard(db, idea(p), file)).proposal.action, 'pay_matched')
   assert.equal((await guard(db, idea(['ours']), { ref: 'PO-2' } as any)).proposal.action, 'pay_matched')
+})
+
+test('a strange product name is asked once and then remembered', async () => {
+  const w = build(11), db = await Db.open(), known = standin(w)
+  const strange = w.truth.filter(t => t.case === 'clean' && t.bill).map(t => t.bill!.lines[0]!).find((l, _, all) => all.filter(x => x.alias === l.alias).length > 1)!
+  const ai: Ai = {
+    async read(p, bad) { const r = await known.read(p, bad); if (p.kind === 'invoice') for (const l of (r as InvoiceReading).lines) if (l.sku === strange.sku) l.sku = null; return r },
+    async investigate(f, look) { const l = f.kind === 'invoice' ? (f.reading as InvoiceReading).lines.find(x => x.sku === null) : undefined; return { ...(await known.investigate(f, look))!, names: l ? [{ at: l.at, sku: strange.sku! }] : [] } },
+  }
+  await setup(db, w); await drive({ world: w, db, out: await outsiders(), ai, desk: agreeable })
+  const stops = (await db.query(`select * from exceptions where kind = 'invoice' order by at`)).filter(x => x.findings.some((f: any) => f.code === 'unknown item' && f.text.includes(strange.alias)))
+  assert.ok(w.truth.filter(t => t.bill?.lines.some(l => l.sku === strange.sku)).length > 1)
+  assert.equal(stops.length, 1, 'only the first bill stopped for its name')
+  assert.equal((await db.query('select * from known_names')).length, 1)
 })
 
 test('two systems that people keep editing end up the same', async () => {

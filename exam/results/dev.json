@@ -1,0 +1,37 @@
+{
+ "quarter": "dev",
+ "seed": 11,
+ "model": "claude-opus-5-6",
+ "date": "2026-12-31",
+ "system": {
+  "papers": 59,
+  "readRight": 55,
+  "readAgain": 0,
+  "unreadable": 0,
+  "mistakes": 22,
+  "caught": 22,
+  "missed": [],
+  "goodPapers": 33,
+  "agreedChanges": 4,
+  "falseStops": [],
+  "suggestions": 26,
+  "right": 26,
+  "wrong": [],
+  "lowered": 0,
+  "billed": 4991239,
+  "owed": 4412616,
+  "overpaid": 0,
+  "underpaid": 0,
+  "orders": 965,
+  "ordersExact": 965,
+  "profitTrue": 6358344,
+  "profitError": 0
+ },
+ "modelAlone": {
+  "papers": 59,
+  "right": 59,
+  "wrong": [],
+  "overpaid": 0,
+  "underpaid": 0
+ }
+}

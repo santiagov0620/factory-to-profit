@@ -1,10 +1,10 @@
 // What the AI may do here: read a page, and look around before it suggests what to do. It never says how much to pay.
-import type { Finding, Reading } from '../check.ts'
+import type { Finding, InvoiceReading, Reading } from '../check.ts'
 import type { Q } from '../db.ts'
 import type { Action, DocKind } from '../world/build.ts'
 
 export interface Page { id: string; kind: DocKind; sender: string; text: string[] }
-export interface Proposal { action: Action; why: string; /** Ids of the messages that support it. */ proof: string[] }
+export interface Proposal { action: Action; why: string; /** Ids of the messages that support it. */ proof: string[]; /** Lines that are one of our products under a name we did not know. */ names?: { at: number; sku: string }[] }
 export interface CaseFile { doc: string; kind: DocKind; ref: string; at: string; page: string[]; reading: Reading; findings: Finding[] }
 export type Tool = (name: string, about: string) => Promise<string>
 export interface Ai {
@@ -25,6 +25,13 @@ export const looker = (q: Q, now: string): Tool => async (name, about) => {
   }
 }
 export const TOOLS = ['messages', 'order', 'receipt', 'supplier', 'papers'] as const
+
+/** A new name counts only for a line nobody could place, and for a product of that order that no other line bills. */
+export async function newNames(q: Q, p: Proposal, file: CaseFile): Promise<{ text: string; sku: string }[]> {
+  if (file.kind !== 'invoice' || !p.names?.length) return []
+  const lines = (file.reading as InvoiceReading).lines, free = new Set((await q.query('select sku from po_lines where po = $1', [file.ref])).map(r => r.sku as string).filter(s => !lines.some(l => l.sku === s)))
+  return p.names.flatMap(n => { const l = lines.find(x => x.at === n.at && x.sku === null); return l && free.delete(n.sku) ? [{ text: l.text, sku: n.sku }] : [] })
+}
 
 /** Paying more than we agreed needs a yes from our own side, written down, in a message the AI can point at. */
 export async function guard(q: Q, p: Proposal, file: CaseFile): Promise<{ proposal: Proposal; note: string | null }> {

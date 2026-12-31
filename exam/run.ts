@@ -4,7 +4,7 @@
 //   add --live to ask the model for the answers that are missing (VIA=claude-code, VIA=relay or an API key)
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import type { Ai } from '../src/ai/ai.ts'
-import { brain, keyOf, NoAnswer, remember, type Question, type Saved } from '../src/ai/brain.ts'
+import { brain, keyOf, NoAnswer, remember, type Ask, type Question, type Saved } from '../src/ai/brain.ts'
 import { MODEL, sideBySide } from '../src/ai/claude.ts'
 import { agreeable } from '../src/ai/people.ts'
 import { standin } from '../src/ai/standin.ts'
@@ -21,15 +21,17 @@ const saved: Saved = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) :
 
 const w = build(SEEDS[which]), db = await Db.open()
 let missing = new Map<string, Question>()
+const used = new Set<string>(), recall: Ask = async q => { const a = await remember(saved)(q); used.add(await keyOf(q)); return a }
 /** While answers are missing we go on with the known ones, only to find out which questions come next. */
 const later = <T>(first: Promise<T>, then: () => Promise<T>) => first.catch(async e => { if (!(e instanceof NoAnswer) || !live) throw e; missing.set(await keyOf(e.question), e.question); return then() })
 
 async function play() {
-  const real = brain(remember(saved)), known = standin(w)
+  used.clear()
+  const real = brain(recall), known = standin(w)
   const ai: Ai = { read: (p, x) => later(real.read(p, x), () => known.read(p, x)), investigate: (f, l) => later(real.investigate(f, l), () => known.investigate(f, l)) }
   await db.wipe(); await setup(db, w)
   await drive({ world: w, db, out: await outsiders(), ai, desk: agreeable })
-  const direct = await alone(w, q => later(remember(saved)(q), async () => ({ pay: '0', hold: false, why: '' })))
+  const direct = await alone(w, q => later(recall(q), async () => ({ pay: '0', hold: false, why: '' })))
   return { quarter: which, seed: SEEDS[which], model: saved.model, date: saved.date, system: await score(db, w), modelAlone: scoreAlone(w, direct) }
 }
 
@@ -42,5 +44,10 @@ while (missing.size) {
   if (got.every(a => a === undefined)) throw new Error('the model did not answer')
   missing = new Map(); result = await play()
 }
-if (args.includes('--save')) writeFileSync(new URL(`./results/${which}.json`, import.meta.url), JSON.stringify(result, null, 1) + '\n')
+if (args.includes('--save')) {
+  // Keep only the answers this version of the code really asks for.
+  saved.answers = Object.fromEntries(Object.entries(saved.answers).filter(([k]) => used.has(k)))
+  writeFileSync(file, JSON.stringify(saved, null, 1) + '\n')
+  writeFileSync(new URL(`./results/${which}.json`, import.meta.url), JSON.stringify(result, null, 1) + '\n')
+}
 console.log(JSON.stringify(result, null, 1))

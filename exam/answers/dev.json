@@ -207,22 +207,6 @@
    ],
    "charges": []
   },
-  "5d5a87a252b25fc038f0": {
-   "step": "look",
-   "about": "PO-4102",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "4a3ee147ffe08ef52af1": {
-   "step": "look",
-   "about": "PO-4101",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "486bbcccfd67792ab974": {
    "number": "E-235556",
    "date": "2026-07-03",
@@ -237,14 +221,6 @@
     }
    ],
    "total": "244.61"
-  },
-  "f914d28911ee0586edc2": {
-   "step": "look",
-   "about": "PO-4104",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "4b9efab69ea16c3abeb1": {
    "number": "QW26-2834",
@@ -396,30 +372,6 @@
     }
    ],
    "total": "747.00"
-  },
-  "c022f0ddfb6a4df40221": {
-   "step": "look",
-   "about": "QMHU-267072-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "2498b43c4c0b6f6d3f28": {
-   "step": "look",
-   "about": "PO-4106",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "bb7993fbdc47491b59f1": {
-   "step": "look",
-   "about": "PO-4105",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "9d9262dcd4653cef64d9": {
    "number": "E-289273",
@@ -641,14 +593,6 @@
    ],
    "total": "798.00"
   },
-  "5ef6924a153d2d401f34": {
-   "step": "look",
-   "about": "QMHU-524522-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "5f32850d77aed8064a9a": {
    "number": "NP38475",
    "date": "2026-07-26",
@@ -735,22 +679,6 @@
    ],
    "charges": []
   },
-  "d45b889196ffccd74312": {
-   "step": "look",
-   "about": "PO-4112",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "2862292fcef079a9cda3": {
-   "step": "look",
-   "about": "PO-4111",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "f91871f23b7a32e9dd85": {
    "number": "SLW/26-27/930",
    "date": "2026-08-01",
@@ -819,22 +747,6 @@
    ],
    "total": "711.00"
   },
-  "c96efe7cff79ca1b8fc3": {
-   "step": "look",
-   "about": "PO-4114",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "692df67d7a7c10d91c4a": {
-   "step": "look",
-   "about": "PO-4113",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "c55d253de8a57949e896": {
    "number": "E-945628",
    "date": "2026-08-05",
@@ -897,14 +809,6 @@
     }
    ],
    "total": "662.00"
-  },
-  "3bec5a3743699dc96d5c": {
-   "step": "look",
-   "about": "PO-4115",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "b2f458886e243ec05983": {
    "number": "QW26-6213",
@@ -1082,30 +986,6 @@
    ],
    "total": "662.00"
   },
-  "f947023e26e573d2fc8a": {
-   "step": "look",
-   "about": "QMHU-382568-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "83731c99932f22c66f62": {
-   "step": "look",
-   "about": "PO-4118",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "b09679b77b83c467d11e": {
-   "step": "look",
-   "about": "PO-4117",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "papers"
-  },
   "5028d87cae14abf05266": {
    "number": "E-595892",
    "date": "2026-08-16",
@@ -1274,14 +1154,6 @@
    ],
    "charges": []
   },
-  "8df8e27d7827d6155734": {
-   "step": "look",
-   "about": "PO-4119",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "3bdb837713219ec43611": {
    "number": "E-997912",
    "date": "2026-08-22",
@@ -1303,22 +1175,6 @@
     }
    ],
    "total": "216.12"
-  },
-  "97b97a3356db7298736f": {
-   "step": "look",
-   "about": "PO-4121",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
-  "9be1dd00fa640f22ec13": {
-   "step": "look",
-   "about": "PO-4122",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "ddd2c3d6de18c22bbc6f": {
    "number": "JRS-7859",
@@ -1371,14 +1227,6 @@
    ],
    "total": "279.53"
   },
-  "88ce64389989995432f4": {
-   "step": "look",
-   "about": "PO-4123",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "fd7aa962626eb17bdb30": {
    "number": "BM-70983",
    "date": "2026-09-03",
@@ -1408,14 +1256,6 @@
    ],
    "total": "868.00"
   },
-  "770e00c19bd1bdf8b92b": {
-   "step": "look",
-   "about": "QMHU-811742-1",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "15c43c643925f03161fe": {
    "number": "E-258565",
    "date": "2026-09-02",
@@ -1430,14 +1270,6 @@
     }
    ],
    "total": "202.43"
-  },
-  "3d982d0c5594f93a9ca6": {
-   "step": "look",
-   "about": "QMHU-301282-6",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "6021ed5d6b6183bd73cc": {
    "number": "BM-98091",
@@ -1487,14 +1319,6 @@
    ],
    "total": "653.00"
   },
-  "f755f0cced801c413c19": {
-   "step": "look",
-   "about": "PO-4125",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "b2801c657919d4df7a5c": {
    "number": "BM-72530",
    "date": "2026-09-08",
@@ -1534,14 +1358,6 @@
    ],
    "total": "264.23"
   },
-  "a672359055b7ca02c63a": {
-   "step": "look",
-   "about": "QMHU-434843-1",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
-  },
   "bb005f9647d0bef056e1": {
    "number": "BM-31413",
    "date": "2026-09-13",
@@ -1566,14 +1382,6 @@
    ],
    "total": "679.00"
   },
-  "e389cfeb7a48acaf995c": {
-   "step": "look",
-   "about": "PO-4127",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "papers"
-  },
   "6580ab65813807d86e3c": {
    "number": "E-527400",
    "date": "2026-09-13",
@@ -1588,14 +1396,6 @@
     }
    ],
    "total": "205.30"
-  },
-  "4d291e4e9724ef16438d": {
-   "step": "look",
-   "about": "QMHU-314449-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "0ea65cc24419d67dec4d": {
    "number": "BM-13957",
@@ -1620,14 +1420,6 @@
     }
    ],
    "total": "1281.00"
-  },
-  "a95926028e2ec295cd88": {
-   "step": "look",
-   "about": "QMHU-314449-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "messages"
   },
   "b0412d776e971a74eedb": {
    "pay": "208.80",
@@ -1924,446 +1716,832 @@
    "hold": false,
    "why": "Our booking QMHU-314449-0 is for 4 pallets, quoted at 686.00 ocean freight + 95.00 terminal handling + 190.00 delivery = USD 971.00. The bill charges ocean freight for 8 pallets at 996.00, which is 310.00 over the quote, and nobody at Quillmoor Home agreed in writing to that. Terminal handling and delivery match the quote. No earlier bill exists for this shipment. The papers do not show the bank account on file, so I could not compare it with US-4471-2290-0083; nothing given indicates a change."
   },
-  "52b03bd7625ff3ca21dd": {
+  "20fb0ed5b0f9af33770e": {
    "step": "look",
    "about": "PO-4102",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": "messages"
   },
-  "14172bd8667a8550a0fd": {
+  "aa9dcdb2d2f6f3fcedb8": {
    "step": "look",
    "about": "PO-4101",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": "order"
   },
-  "7602b08c3257c5d281ec": {
+  "8148cb14a5531a495bec": {
    "step": "look",
    "about": "PO-4104",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "99ee83f3517e3b68103e": {
+   "step": "look",
+   "about": "QMHU-267072-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9882215ed503c7a41ec4": {
+   "step": "look",
+   "about": "PO-4106",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "c2f2a7af7c6ba713d856": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "37fc2799fe0097238b8d": {
+   "step": "look",
+   "about": "QMHU-524522-4",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "0f0182c0e1102c82edbe": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "2236ba7fa68bd4d38350": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "08501a687b159e382501": {
+   "step": "look",
+   "about": "PO-4114",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9e2aa51129248d46ace6": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "3ae9386153b896537b0f": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "2714e9435964322b03e6": {
+   "step": "look",
+   "about": "QMHU-382568-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "239784039769f52a5e59": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ee6cc4c80126e9b29233": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "38c2fbab47bb322d2ad8": {
+   "step": "look",
+   "about": "PO-4119",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "246eb87775a790d3dc69": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3c11dab36b974c407283": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9cf8414f0868d9ae78bc": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "e988be605a353372760a": {
+   "step": "look",
+   "about": "QMHU-811742-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "d27161dbb678dfed60a7": {
+   "step": "look",
+   "about": "QMHU-301282-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "4c36f18f5a61a35f9404": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "91ff3f68b59ee0bf8479": {
+   "step": "look",
+   "about": "QMHU-434843-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "0b311290367962d3d00d": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "9345275307c277c381ff": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3a13f31def50115f4f46": {
+   "step": "look",
+   "about": "PO-4102",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "ad29e851e7ba60659369": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ee04f409bee990c3c4d6": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
    "tool": "order"
   },
-  "e8ceb1c7cb7c53041c80": {
+  "e4949a36e4023cce23d8": {
    "step": "answer",
    "about": "QMHU-267072-0",
    "action": "pay_billed",
-   "why": "Dana Whitlock approved the USD 71.00 congestion surcharge for this container in writing on 2026-07-06, and the messages show no withdrawal. The surcharge is the only difference the checks found, so the full USD 747.00 can be paid.",
+   "why": "Dana Whitlock approved the USD 71.00 congestion surcharge for QMHU-267072-0 in writing on 2026-07-06, and no later message takes it back. The surcharge is the only thing the checks flagged, and the bill charges exactly that amount within the USD 747.00 total.",
    "proof": [
     "MSG-1016"
    ],
-   "tool": "messages"
-  },
-  "488192f4a83a314b590a": {
-   "step": "answer",
-   "about": "PO-4106",
-   "action": "pay_matched",
-   "why": "Dana accepted the new prices only for PO-4069; for PO-4106 she just asked for the packing list, so the ordered $14.60 stands, not $15.79. For the 84 throws billed that makes $1,226.40, which is $99.96 less than the bill, and price was the only problem the checks reported.",
-   "proof": [
-    "MSG-1021",
-    "MSG-1022"
-   ],
+   "names": [],
    "tool": null
   },
-  "54d6b4be41c2d2d4e3e6": {
+  "563710e44fd848acab11": {
    "step": "look",
-   "about": "PO-4105",
+   "about": "PO-4106",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "881071c7cce413c27fe9": {
-   "step": "look",
-   "about": "QMHU-524522-4",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "papers"
+  "d8ab85c7eb6e2c44b24a": {
+   "step": "answer",
+   "about": "PO-4105",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted the higher prices for PO-4105 in writing on 9 June 2026: $32.51 for the runner rug and $4.37 for the cushion cover. The bill charges exactly those prices, and the checks raised nothing else.",
+   "proof": [
+    "MSG-1019"
+   ],
+   "names": [],
+   "tool": null
   },
-  "371e0011254e75f4d2e4": {
+  "c4d8757536a8480a1b4a": {
+   "step": "answer",
+   "about": "QMHU-524522-4",
+   "action": "pay_matched",
+   "why": "The $112.00 port congestion surcharge was not in the quote, and the only message about it (MSG-1006) is the forwarder saying it may be billed, with no agreement from us. Pay the quoted $686.00 and leave out the surcharge.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8bc52305cd481e20ba93": {
    "step": "look",
    "about": "PO-4112",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "order"
   },
-  "d50a324f12de08dd01a1": {
+  "4367f1bfc27929b00917": {
    "step": "look",
    "about": "PO-4111",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": "order"
   },
-  "7d6021e781dc54bf4240": {
+  "012f6ae963ab6c179a57": {
    "step": "look",
    "about": "PO-4114",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "4f241aae3f2f648684b6": {
+  "6ee42b81586220a6a762": {
    "step": "look",
    "about": "PO-4113",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": "messages"
   },
-  "6ef56c0e531841bb43f8": {
-   "step": "look",
-   "about": "PO-4116",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "order"
-  },
-  "ebb982edd8c87de18a24": {
-   "step": "look",
+  "4aaf5a08df2c344b32e5": {
+   "step": "answer",
    "about": "PO-4115",
-   "action": null,
-   "why": null,
+   "action": "pay_matched",
+   "why": "The bill charges for 36 lidded laundry baskets but we received 32, and the supplier admits in MSG-1052 that 4 were left out by mistake. Pay for the 32 baskets and the 84 trays, USD 1,043.20 instead of USD 1,106.40.",
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": null
   },
-  "d047390318370273dfd3": {
+  "d4e349276d5516fc28fc": {
    "step": "look",
    "about": "QMHU-382568-0",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "papers"
   },
-  "81c31ed718716e7efa26": {
+  "4aff196e4dedf37c6d30": {
    "step": "look",
    "about": "PO-4118",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "papers"
   },
-  "aeea41750dafdde17350": {
+  "137a5840fc12ef06c5f7": {
    "step": "look",
    "about": "PO-4117",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "messages"
   },
-  "5037d99e79d6e5f111b5": {
+  "d1df41dcf336c848e261": {
    "step": "answer",
    "about": "PO-4119",
    "action": "pay_billed",
-   "why": "Dana Whitlock agreed in writing on 2026-07-16 to the USD 203.00 mould cost for PO-4119, as its own line, and no later message takes it back. That is the only difference the checks found, and the bill matches the agreed amount and adds up to USD 1,367.00.",
+   "why": "Dana Whitlock agreed in writing on 2026-07-16 to a one-time mould cost of $203.00 for PO-4119, billed as its own line. The bill charges exactly that amount, and it is the only difference the checks found.",
    "proof": [
     "MSG-1066"
    ],
+   "names": [],
    "tool": null
   },
-  "b31671680971b8ac3b97": {
+  "79a4abac3c9e93d0567a": {
    "step": "look",
    "about": "PO-4121",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "1eddec26f3ebca6f49d3": {
+  "2779be7e443456ff7ba8": {
    "step": "look",
    "about": "PO-4122",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "36ab6d76324c9bd0f92c": {
+  "81084a54ee429e8d2971": {
    "step": "look",
    "about": "PO-4123",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "5be295baac68417b8118": {
-   "step": "look",
+  "14ba7f6a24930b30de5e": {
+   "step": "answer",
    "about": "QMHU-811742-1",
-   "action": null,
-   "why": null,
+   "action": "pay_matched",
+   "why": "Pay $706.00 and leave out the $162.00 port congestion surcharge, which was not in the quote. Blue Meridian only warned on 2026-08-23 that a surcharge might come (MSG-1076), and the messages show nobody at Quillmoor Home agreeing to it.",
    "proof": [],
-   "tool": "papers"
+   "names": [],
+   "tool": null
   },
-  "0b726e39778cc921c6bc": {
+  "0cd4ddc21851184a5f47": {
    "step": "look",
    "about": "QMHU-301282-6",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "papers"
+   "names": [],
+   "tool": "messages"
   },
-  "6c6c1b118a7f590e107d": {
+  "b85299ad3b6c8a12f79d": {
    "step": "look",
    "about": "PO-4125",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "5d713147779ce5974298": {
+  "7c57967de1ddc6111521": {
    "step": "look",
    "about": "QMHU-434843-1",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "papers"
   },
-  "cb9ecb0da703c394a41c": {
-   "step": "look",
-   "about": "PO-4127",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "order"
-  },
-  "53d671c2d93d054130a9": {
-   "step": "look",
-   "about": "PO-4127",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "papers"
-  },
-  "2495e1e806dbff1ac95e": {
+  "802115fd50a6613a2a86": {
    "step": "look",
    "about": "QMHU-314449-0",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "papers"
   },
-  "f0231397406377bd7d59": {
+  "c43837377a4008859739": {
    "step": "look",
    "about": "QMHU-314449-0",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "papers"
   },
-  "1623e25832fc8d28f3e2": {
+  "371e3c9aa3762d10ddfe": {
    "step": "answer",
    "about": "PO-4102",
    "action": "pay_billed",
-   "why": "Dana Whitlock accepted EUR 5.74 for the 1 litre glass carafe on PO-4102 in writing on 5 June, before the bill was issued, and no later message takes it back. The bill uses that price, its total of EUR 964.32 adds up, and the bank account matches the one on file.",
+   "why": "Dana Whitlock accepted EUR 5.74 for the 1 litre glass carafe on PO-4102 in writing on 5 June, and no later message takes it back. The price is the only difference the checks found, and the bank account matches the one on file.",
    "proof": [
     "MSG-1002"
    ],
-   "tool": "order"
+   "names": [],
+   "tool": null
   },
-  "283244069340c5fc2a98": {
+  "cee30c51fc63ddd5b623": {
    "step": "look",
    "about": "PO-4101",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": "receipt"
   },
-  "1a3cf6eb09922b0866bf": {
+  "eb1374824fa8a4a3ac46": {
    "step": "look",
    "about": "PO-4104",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "messages"
   },
-  "ad21a5e43964ad105833": {
+  "27ffdf6000dbf73f5ebc": {
    "step": "answer",
-   "about": "PO-4105",
-   "action": "pay_billed",
-   "why": "Dana Whitlock accepted both higher prices for PO-4105 in writing on 9 June 2026 (USD 32.51 and USD 4.37), and no later message takes that back. The bill uses exactly those prices, totals USD 1,956.96, and asks for payment to the account we have on file.",
-   "proof": [
-    "MSG-1019"
-   ],
-   "tool": null
-  },
-  "0e719e811e4956510f8e": {
-   "step": "answer",
-   "about": "QMHU-524522-4",
+   "about": "PO-4106",
    "action": "pay_matched",
-   "why": "The $112.00 port congestion surcharge was not in the quote, and the only email about it is Blue Meridian saying one \"may be billed later\", with no agreement from us. Pay the other $686.00, which the checks did not question.",
+   "why": "Dana accepted the new prices only for PO-4069, and for PO-4106 she just asked for the packing list. Pay the 84 throws at the ordered $14.60, which is $1,226.40 and $99.96 less than billed.",
    "proof": [],
+   "names": [],
    "tool": null
   },
-  "6fb51cc6947358b796ac": {
+  "1981bfd3911dd911eef9": {
    "step": "look",
    "about": "PO-4112",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "supplier"
+   "names": [],
+   "tool": "messages"
   },
-  "51ddfcc6cecd7c95374e": {
+  "3e6cb5fa7ab6f500ac1f": {
    "step": "look",
    "about": "PO-4111",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": "supplier"
   },
-  "646f91affa3074e727c2": {
+  "01d6e6229b0462c0df28": {
    "step": "answer",
    "about": "PO-4114",
    "action": "pay_matched",
-   "why": "Dana Whitlock refused the new prices for PO-4114 in writing on 8 July and asked for the bill at the confirmed prices. Pay 96 carafes at €5.20, which is €499.20 instead of €538.56; the bank account matches the one on file.",
+   "why": "The supplier billed the carafes at €5.61 instead of the agreed €5.20, and Dana Whitlock refused the new prices for this order in writing on 8 July (MSG-1047). At the agreed price, the 96 billed come to €499.20, which is €39.36 less than the bill.",
    "proof": [
     "MSG-1047"
    ],
+   "names": [],
    "tool": null
   },
-  "5893af37cd6f95aa02cb": {
+  "da3d432e4078f53febbc": {
    "step": "look",
    "about": "PO-4113",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "papers"
-  },
-  "6b7af04367f3cc7def0d": {
-   "step": "look",
-   "about": "PO-4116",
-   "action": null,
-   "why": null,
-   "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "8fd879580f561a8c54fd": {
-   "step": "answer",
-   "about": "PO-4115",
-   "action": "pay_matched",
-   "why": "The bill charges for 36 laundry baskets but the warehouse counted 32, and the supplier wrote that 4 were left out by mistake. Pay USD 1,043.20, which is USD 63.20 less than billed, to the account we already have on file.",
-   "proof": [
-    "MSG-1052"
-   ],
-   "tool": "order"
-  },
-  "90fcd989962ffc961b34": {
+  "969dbd9b558c206fffd3": {
    "step": "answer",
    "about": "QMHU-382568-0",
    "action": "reject",
-   "why": "We never booked shipment QMHU-382568-0, and we have no emails or other bills about it, so the 662.00 USD freight bill BM-44852 appears to belong to somebody else. I did not check the warehouse count, but with no booking or quote of ours there is nothing to support paying any part of it.",
+   "why": "We never booked container QMHU-382568-0, and there are no emails or other bills about it. The 662.00 USD freight bill BM-44852 appears to belong to somebody else, so we do not owe it.",
    "proof": [],
+   "names": [],
    "tool": null
   },
-  "64d8da94b9f7552e2609": {
-   "step": "answer",
+  "c7dcb57f5f9e9b90f858": {
+   "step": "look",
    "about": "PO-4118",
-   "action": "hold",
-   "why": "The invoice asks for USD 1,051.20 to go to IN-3076-2821-3810, but our file has IN-3390-0027-6614, and the only support for the change is the supplier's own urgent email (MSG-1060). Pay nothing until someone calls Sethia Loom Works on a number we already had; I did not check the order prices or the warehouse count, so confirm those before release.",
-   "proof": [
-    "MSG-1060"
-   ],
-   "tool": null
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
   },
-  "e2586eb6392246f76230": {
+  "33312d7601633969c04d": {
    "step": "look",
    "about": "PO-4117",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": "receipt"
   },
-  "d47467e7c0e9d389db37": {
-   "step": "look",
+  "f8b7d76dfd721ad5df72": {
+   "step": "answer",
    "about": "PO-4121",
-   "action": null,
-   "why": null,
+   "action": "pay_matched",
+   "why": "Both prices are above our order, and the only sign of approval is the supplier's own note about a phone call, with no message from us to back it up. At the ordered prices the billed quantities come to €1,250.80, which is €121.62 less than the €1,372.42 billed; the bank account matches our file.",
    "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": null
   },
-  "97c5a8110ad0494e5bae": {
-   "step": "look",
+  "a7f08cc02d14ebd9c5fa": {
+   "step": "answer",
    "about": "PO-4122",
-   "action": null,
-   "why": null,
+   "action": "pay_matched",
+   "why": "Both prices are above our order (salad bowl €11.82 against €11.20, espresso cup €2.42 against €2.30), and I found no message where anyone here agreed to that. Pay €1,192.80 instead of €1,257.60, which is €64.80 less; the bank account matches the one on file.",
    "proof": [],
-   "tool": "papers"
+   "names": [],
+   "tool": null
   },
-  "a1d4c418036667ff73a8": {
+  "2660a4db87954e1ab693": {
    "step": "look",
    "about": "PO-4123",
    "action": null,
    "why": null,
    "proof": [],
-   "tool": "papers"
+   "names": [],
+   "tool": "receipt"
   },
-  "9eb6ffd59a7d186dc4cc": {
-   "step": "answer",
-   "about": "QMHU-811742-1",
-   "action": "pay_matched",
-   "why": "The $162.00 port congestion surcharge was not in the quote, and the only email about it (MSG-1076) is Blue Meridian saying it may be billed later, with no agreement from us. Pay the $706.00 for the other three lines, which the checks did not question.",
-   "proof": [],
-   "tool": null
-  },
-  "67422d793b5c7eaa7b3e": {
+  "55737565bcd2d969c7ff": {
    "step": "answer",
    "about": "QMHU-301282-6",
    "action": "pay_matched",
-   "why": "Our checks put code 9405.21 at 3.9%, so duty on 2,933.80 USD is 114.42, not the 202.43 billed at 6.9%. I found no emails about this container, so nothing shows we agreed to the extra 88.01.",
+   "why": "Code 9405.21 pays 3.9%, but the broker charged 6.9%, so on 2,933.80 USD the duty should be 114.42 USD, not 202.43 USD (88.01 USD too much). We found no messages about this container, so nobody here agreed to the higher rate.",
    "proof": [],
+   "names": [],
    "tool": null
   },
-  "8fe1d3a17d154b3186dd": {
+  "de273ba41911a5ec5d35": {
    "step": "look",
    "about": "PO-4125",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "receipt"
   },
-  "168c1b776136bc7d57d6": {
-   "step": "look",
+  "aa212a776af8b511377c": {
+   "step": "answer",
    "about": "QMHU-434843-1",
-   "action": null,
-   "why": null,
+   "action": "pay_matched",
+   "why": "The broker declared $2,338.36 but our goods are worth $2,125.78, so duty at 11.30% should be $240.21, not $264.23. I found no message agreeing to the extra $24.02 and no other bill for this container.",
    "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": null
   },
-  "5ed25e5376253466dc3f": {
+  "a5bfd9407dc6a1a9977c": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "Code 4602.12 pays 5%, so duty on 1,785.20 USD is 89.26, not the 205.30 billed at 11.5%. We found no message agreeing to the extra 116.04, so pay 89.26 and ask the broker to correct the entry.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "728c7faabd2328832b75": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "We booked 4 pallets at a quoted $686.00, but the bill charges $996.00 for 8, and I found no message agreeing to the change. Pay $971.00 (quoted freight plus the handling and delivery lines, which the checks did not flag), which is $310.00 less than billed.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "06a6d7e64f04496963ce": {
    "step": "look",
-   "about": "PO-4127",
+   "about": "PO-4101",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
    "tool": "supplier"
   },
-  "c67f8dad3805a9fbd52a": {
+  "4d0e457343e3848557db": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "f110d3febeb0cb040a88": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "dd440c26a4b3e180a2dd": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "144d82bfb29759130140": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Karaburan billed its new prices, but Dana only said she would check with finance (MSG-1044) and nobody agreed to them. All goods were counted in, so pay €814.80 at the ordered prices instead of €869.76, which is €54.96 less.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "b31862aa1981205ce0f4": {
+   "step": "answer",
+   "about": "PO-4118",
+   "action": "hold",
+   "why": "The bill asks for payment to IN-3076-2821-3810, but our file has IN-3390-0027-6614, and the only support for the change is an urgent email from the supplier's side (MSG-1060). Call Sethia Loom Works on a number we already had before anyone pays.",
+   "proof": [
+    "MSG-1060"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "5d3a5f3b32aaa008c982": {
+   "step": "answer",
+   "about": "PO-4117",
+   "action": "reject",
+   "why": "Invoice SLW/26-27/924 for PO-4117 is already approved for the same total, 1,200.00 USD. The warehouse counted 120 cushion covers and 24 runners, which is only enough for one bill of 10 dozen and 2 dozen, and we found no messages explaining a second one.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "04a0a7145c4d5eb66903": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "pay_matched",
+   "why": "The $231.00 export packing surcharge is not on our order, and we found no message agreeing to it. The warehouse counted all 48 shades and 42 lamps and the bank account matches our file, so pay $1,852.20 for the goods only.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "c95a9c696f5bf869b243": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "002c7450ed4a5b0c1e6e": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Pay €208.80 for the 144 tumblers, which match our order and the warehouse count. Line 11 (€854.40) is for lidded sugar bowls, which we did not order; the quantity and price match our smoked glass vases, but the product is different and the warehouse counted neither.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8c29010055bd9780b254": {
+   "step": "answer",
+   "about": "PO-4104",
+   "action": "pay_matched",
+   "why": "The rattan tray line is clearly our 28 cm bread basket: 168 ordered, counted and billed, but at $3.51 instead of the agreed $3.30, so pay $554.40, which is $35.28 less than billed. Dana accepted the new prices on 3 June but took that back on 4 June (MSG-1011), and the bank account matches the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "1fbe06985546252541f0": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ea29fca195c211f0f1a6": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "19379ad606c3ae2783d9": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "c836bd99d6d2ccb269a4": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "We ordered and counted 48 lamps at USD 18.50, so we owe USD 888.00, not the EUR 888.00 on the bill. We found no message agreeing to euros, and the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "74cebb6ad9e90f99ac1f": {
+   "step": "answer",
+   "about": "PO-4111",
+   "action": "pay_matched",
+   "why": "The two lines match our order, agreed prices and warehouse count, and come to $2,182.00, but the printed total is $2,456.00. Nothing on the bill or in our messages explains the extra $274.00, so pay $2,182.00 to the account we have on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "08c06c8f79cf5f1b0af3": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The bill asks for 144 ribbed tumblers but the warehouse counted 96, and no message from us agrees to pay for the missing 48 (EUR 69.60). Prices, the 90 vases and the bank account all match, so pay EUR 940.20 instead of EUR 1,009.80.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "bbab5a7a7153c42001ca": {
    "step": "look",
    "about": "PO-4127",
    "action": null,
    "why": null,
    "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "c7f8d65ec7678febe997": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "60b1fe1e0523d8946d8b": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
    "tool": "messages"
   },
-  "1172c54fc920bd924118": {
-   "step": "look",
-   "about": "QMHU-314449-0",
-   "action": null,
-   "why": null,
+  "71ef99492b5eef0998c4": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "reject",
+   "why": "Invoice JRS-7819 (DOC-055), already approved, bills the same USD 1,058.40, which is the full value of PO-4127. This second invoice covers the same 216 and 54 pieces, and we found no messages about an extra order.",
    "proof": [],
-   "tool": "order"
-  },
-  "5444abc170f699ab54c8": {
-   "step": "look",
-   "about": "QMHU-314449-0",
-   "action": null,
-   "why": null,
-   "proof": [],
-   "tool": "order"
+   "names": [],
+   "tool": null
   }
  }
 }

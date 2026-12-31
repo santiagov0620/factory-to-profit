@@ -48,6 +48,7 @@ flowchart LR
 ```
 
 * **The AI reads and suggests. It never says how much to pay.** Code computes every amount, and a suggestion to pay more needs a written yes from our own side.
+* **It asks once.** When a factory uses its own name for a product, a person confirms it the first time and the system remembers.
 * **It survives being killed.** Every step is saved together with what it changed. Calls to other systems are written down first, so nothing is paid or booked twice.
 * **It works with the old system.** The invented company has an ERP without an API, with prices as text and names cut at 30 letters, and people keep typing in it. The two-way sync copes with that. Changing the ERP means writing six functions.
 * **Late bills correct the right orders.** Every unit has a number, so a freight bill that arrives three weeks later changes the profit of the orders that sold those units and no others.

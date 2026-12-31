@@ -8,6 +8,8 @@ It has two jobs. The **reader** copies a page into data and names the line where
 
 Code computes every amount. A suggestion to pay more than we agreed is lowered by `guard()` in [`src/ai/ai.ts`](src/ai/ai.ts) unless it points at a message, about that same order, written by our own side. That catches a supplier who claims an agreement. It does not catch a yes that was taken back later: the model has to read that, and a person still decides.
 
+The practice quarter also showed that the system asked about the same strange product name on every bill of one factory. Now the investigator may say which product it is. If the person approves, code saves the name for that supplier and the next bill passes without a question. A name only counts for a line nobody could place, and for a product on that order that no other line bills.
+
 ## 2. A step and its effect are saved together
 
 [`src/engine.ts`](src/engine.ts) is a small durable workflow engine on Postgres. A workflow is an ordinary function made of named steps. Each step commits its changes and its journal line in one transaction. After a crash the function runs again from the top and finished steps return what they saved.

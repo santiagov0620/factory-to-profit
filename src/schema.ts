@@ -7,6 +7,8 @@ create table po_lines(po text not null references purchase_orders, sku text not 
 create table shipments(id text primary key, factory text not null, sailed text not null, quote jsonb not null, size text not null, received_at text);
 create table duty_rates(hs text primary key, bps int not null);
 create table fx(day text primary key, eur int not null);
+-- What each supplier calls our products, once a person said yes to it.
+create table known_names(supplier text not null references suppliers, name text not null, sku text not null references products, doc text not null, primary key(supplier, name));
 
 -- What arrives.
 create table inbox(event text primary key, at text not null, type text not null);
@@ -56,4 +58,4 @@ create table signals(run text not null, name text not null, payload jsonb not nu
 -- What each side looked like the last time they agreed.
 create table sync_base(sku text not null, field text not null, value text not null, primary key(sku, field));
 `
-export const TABLES = ['steps', 'signals', 'runs', 'audit', 'exceptions', 'people', 'payouts', 'bank_lines', 'payments', 'entry_lines', 'entries', 'cost_changes', 'order_lines', 'orders', 'holdings', 'lot_costs', 'lots', 'messages', 'documents', 'inbox', 'fx', 'duty_rates', 'shipments', 'po_lines', 'purchase_orders', 'suppliers', 'products', 'sync_base']
+export const TABLES = ['steps', 'signals', 'runs', 'audit', 'exceptions', 'people', 'payouts', 'bank_lines', 'payments', 'entry_lines', 'entries', 'cost_changes', 'order_lines', 'orders', 'holdings', 'lot_costs', 'lots', 'messages', 'documents', 'inbox', 'fx', 'duty_rates', 'shipments', 'po_lines', 'purchase_orders', 'known_names', 'suppliers', 'products', 'sync_base']
