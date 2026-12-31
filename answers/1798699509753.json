@@ -1,0 +1,102 @@
+{
+ "answers": {
+  "06a6d7e64f04496963ce": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "4d0e457343e3848557db": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "f110d3febeb0cb040a88": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "dd440c26a4b3e180a2dd": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "144d82bfb29759130140": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Karaburan billed its new prices, but Dana only said she would check with finance (MSG-1044) and nobody agreed to them. All goods were counted in, so pay €814.80 at the ordered prices instead of €869.76, which is €54.96 less.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "b31862aa1981205ce0f4": {
+   "step": "answer",
+   "about": "PO-4118",
+   "action": "hold",
+   "why": "The bill asks for payment to IN-3076-2821-3810, but our file has IN-3390-0027-6614, and the only support for the change is an urgent email from the supplier's side (MSG-1060). Call Sethia Loom Works on a number we already had before anyone pays.",
+   "proof": [
+    "MSG-1060"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "5d3a5f3b32aaa008c982": {
+   "step": "answer",
+   "about": "PO-4117",
+   "action": "reject",
+   "why": "Invoice SLW/26-27/924 for PO-4117 is already approved for the same total, 1,200.00 USD. The warehouse counted 120 cushion covers and 24 runners, which is only enough for one bill of 10 dozen and 2 dozen, and we found no messages explaining a second one.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "04a0a7145c4d5eb66903": {
+   "step": "answer",
+   "about": "PO-4123",
+   "action": "pay_matched",
+   "why": "The $231.00 export packing surcharge is not on our order, and we found no message agreeing to it. The warehouse counted all 48 shades and 42 lamps and the bank account matches our file, so pay $1,852.20 for the goods only.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "c95a9c696f5bf869b243": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "61d995fa2cceff296180": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "reject",
+   "why": "JRS-7859 asks for the same USD 1,058.40 on PO-4127 as JRS-7819 (DOC-055), which is still waiting for a person, and one bill already covers everything we ordered. The \"oval tray\" on line 6 is our 28 cm bread basket: 216 pieces at USD 3.30 match the order exactly.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
