@@ -1,0 +1,136 @@
+{
+ "answers": {
+  "ecb1205f8ebdc977a10f": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "f19d7af4e5e48fb4c9c7": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "supplier"
+  },
+  "4e7a1be3503025dbae4c": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "94935517d75be104bb50": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "7f0705b44c5dfc1fdd59": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Karaburan billed both items above the ordered prices, and Dana only replied that she had to check with finance, so nobody agreed to the increase. At the ordered prices the billed quantities come to €814.80, which is €54.96 less than the €869.76 billed.",
+   "proof": [
+    "MSG-1043",
+    "MSG-1044"
+   ],
+   "tool": null
+  },
+  "3db5b1c0b4e37003df11": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "messages"
+  },
+  "4ba2db9fcf61059b37ff": {
+   "step": "answer",
+   "about": "PO-4117",
+   "action": "reject",
+   "why": "Invoice SLW/26-27/924 (DOC-034, already approved) bills USD 1,200.00, which is the full value of PO-4117. This bill, SLW/26-27/930, asks for the same USD 1,200.00 again under a new number, and we found no messages about a second order or delivery.",
+   "proof": [],
+   "tool": "papers"
+  },
+  "2f423b132055b59baee6": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "79461f998ddea88ebbf8": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "173a7a26bee970aa6fe6": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "ec376bb982fc6e49e5ec": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "c02d22cda387c6f0add6": {
+   "step": "look",
+   "about": "QMHU-434843-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "bf3c33ce193456653d59": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "messages"
+  },
+  "68653b7743908ee5ce8b": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "a79dc83b5704d98adeda": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "1bd84ee0a02df6d56b28": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  }
+ },
+ "failed": {}
+}
