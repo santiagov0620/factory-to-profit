@@ -1,0 +1,22 @@
+{
+  "name": "factory-to-profit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runs an invented importing company from the factory's invoice to the real profit on each order.",
+  "scripts": {
+    "test": "node --test --test-reporter=dot 'test/*.test.ts'",
+    "types": "tsc --noEmit",
+    "crash": "node test/crash-everywhere.ts",
+    "exam": "node exam/run.ts",
+    "build": "node web/build.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}
