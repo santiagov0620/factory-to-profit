@@ -1,0 +1,117 @@
+{
+ "answers": {
+  "800609027f39815ece6e": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "1553230a62da1ee2dce1": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "206de14b309fcc00b9ed": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "519dff56fc3da5d310d6": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "41bbc4399595dc5c4e18": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "591dfe376cfbda474cfc": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "ca1875d101cda1863da5": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "17cb5917c768a7ceed72": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "6d94f9ead3431fef91dc": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "order"
+  },
+  "f853f21dea9b6be40aef": {
+   "step": "answer",
+   "about": "QMHU-434843-1",
+   "action": "pay_matched",
+   "why": "The broker declared $2,338.36 but our goods are worth $2,125.78, so duty at 11.30% should be $240.21, not $264.23. I found no message agreeing to the extra $24.02, and I could not compare the bank account with one on file.",
+   "proof": [],
+   "tool": null
+  },
+  "39aa8ed60eae5580b9d4": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "papers"
+  },
+  "33a291f5bb968011d164": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "tool": "receipt"
+  },
+  "baeddae067efeba15c6b": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "Code 4602.12 pays 5%, so duty on 1,785.20 USD is 89.26 USD, not the 205.30 USD billed at 11.5%. We found no message agreeing to the extra 116.04 USD, and I could not compare the broker's bank account with one on file.",
+   "proof": [],
+   "tool": null
+  },
+  "df7097f8ff54a2aec49f": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "We booked 4 pallets with ocean freight quoted at $686.00, but the bill charges $996.00 for 8, and I found no message agreeing to the extra $310.00. Pay $971.00 (quoted freight plus $95.00 handling and $190.00 delivery, which the checks did not flag); I could not compare the bank account with one on file.",
+   "proof": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
