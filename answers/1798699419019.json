@@ -1,0 +1,263 @@
+{
+ "answers": {
+  "3a13f31def50115f4f46": {
+   "step": "look",
+   "about": "PO-4102",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "ad29e851e7ba60659369": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "ee04f409bee990c3c4d6": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "e4949a36e4023cce23d8": {
+   "step": "answer",
+   "about": "QMHU-267072-0",
+   "action": "pay_billed",
+   "why": "Dana Whitlock approved the USD 71.00 congestion surcharge for QMHU-267072-0 in writing on 2026-07-06, and no later message takes it back. The surcharge is the only thing the checks flagged, and the bill charges exactly that amount within the USD 747.00 total.",
+   "proof": [
+    "MSG-1016"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "563710e44fd848acab11": {
+   "step": "look",
+   "about": "PO-4106",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "d8ab85c7eb6e2c44b24a": {
+   "step": "answer",
+   "about": "PO-4105",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted the higher prices for PO-4105 in writing on 9 June 2026: $32.51 for the runner rug and $4.37 for the cushion cover. The bill charges exactly those prices, and the checks raised nothing else.",
+   "proof": [
+    "MSG-1019"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "c4d8757536a8480a1b4a": {
+   "step": "answer",
+   "about": "QMHU-524522-4",
+   "action": "pay_matched",
+   "why": "The $112.00 port congestion surcharge was not in the quote, and the only message about it (MSG-1006) is the forwarder saying it may be billed, with no agreement from us. Pay the quoted $686.00 and leave out the surcharge.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8bc52305cd481e20ba93": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "4367f1bfc27929b00917": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "012f6ae963ab6c179a57": {
+   "step": "look",
+   "about": "PO-4114",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "6ee42b81586220a6a762": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "da394e42f574d4ccae99": {
+   "step": "look",
+   "about": "PO-4116",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "4aaf5a08df2c344b32e5": {
+   "step": "answer",
+   "about": "PO-4115",
+   "action": "pay_matched",
+   "why": "The bill charges for 36 lidded laundry baskets but we received 32, and the supplier admits in MSG-1052 that 4 were left out by mistake. Pay for the 32 baskets and the 84 trays, USD 1,043.20 instead of USD 1,106.40.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "d4e349276d5516fc28fc": {
+   "step": "look",
+   "about": "QMHU-382568-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "4aff196e4dedf37c6d30": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "137a5840fc12ef06c5f7": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "d1df41dcf336c848e261": {
+   "step": "answer",
+   "about": "PO-4119",
+   "action": "pay_billed",
+   "why": "Dana Whitlock agreed in writing on 2026-07-16 to a one-time mould cost of $203.00 for PO-4119, billed as its own line. The bill charges exactly that amount, and it is the only difference the checks found.",
+   "proof": [
+    "MSG-1066"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "79a4abac3c9e93d0567a": {
+   "step": "look",
+   "about": "PO-4121",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2779be7e443456ff7ba8": {
+   "step": "look",
+   "about": "PO-4122",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "81084a54ee429e8d2971": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "14ba7f6a24930b30de5e": {
+   "step": "answer",
+   "about": "QMHU-811742-1",
+   "action": "pay_matched",
+   "why": "Pay $706.00 and leave out the $162.00 port congestion surcharge, which was not in the quote. Blue Meridian only warned on 2026-08-23 that a surcharge might come (MSG-1076), and the messages show nobody at Quillmoor Home agreeing to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "0cd4ddc21851184a5f47": {
+   "step": "look",
+   "about": "QMHU-301282-6",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "b85299ad3b6c8a12f79d": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "7c57967de1ddc6111521": {
+   "step": "look",
+   "about": "QMHU-434843-1",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "d2c75b61d09f5e6a7b94": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2ef5be8e4dabbdbcaf6b": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "802115fd50a6613a2a86": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "c43837377a4008859739": {
+   "step": "look",
+   "about": "QMHU-314449-0",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  }
+ },
+ "failed": {}
+}
