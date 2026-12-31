@@ -1,0 +1,71 @@
+{
+ "answers": {
+  "df756e5accd58c173281": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Dana first accepted the new prices but took that back the next day (MSG-1002), so the agreed prices of $3.30 and $15.80 stand and we owe $965.20, not $1,030.54. The \"Oval tray rattan 28\" line is clearly our 28 cm bread basket, with the same size and the same 168 pieces.",
+   "proof": [
+    "MSG-1002"
+   ],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "4563f9823df111eb9e0b": {
+   "step": "answer",
+   "about": "PO-4105",
+   "action": "pay_matched",
+   "why": "Both lines match our order, agreed prices and warehouse count, and come to $1,593.60. The stated total of $2,024.60 is $431.00 higher, with no line explaining it and no message from us agreeing to it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "5cac14b2e7a3495a45cd": {
+   "step": "answer",
+   "about": "PO-4112",
+   "action": "pay_matched",
+   "why": "Quantities, unit prices and the bank account all match our order, count and file, but the bill says USD while we agreed EUR and nobody here approved a change. Pay EUR 1,316.80 as ordered, and ask the supplier for a corrected invoice in EUR.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "fc9a377ef1c4be43540f": {
+   "step": "answer",
+   "about": "PO-4113",
+   "action": "pay_matched",
+   "why": "Pay $856.80 instead of $922.56: both prices are above our order, and the phone approval by D. Whitlock is only the supplier's claim, with no message from us to support it. JR-B28 appears to be our 28 cm bread basket, as the size and the 120 pieces match, and the bank account is the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 9,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "935a0cb18c44513aeadd": {
+   "step": "answer",
+   "about": "PO-4115",
+   "action": "pay_matched",
+   "why": "All 192 mugs and 144 vases arrived, but both are billed above our agreed prices ($2.29 against $2.15, and $3.02 against $2.80), and we found no message agreeing to that. Pay $816.00 instead of $874.56, which is $58.56 less; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "c6940a5dbd2ab12c2718": {
+   "step": "answer",
+   "about": "PO-4118",
+   "action": "pay_matched",
+   "why": "The bill is for 3 dozen waffle kitchen towels, but PO-4118 is only for 36 runner rugs; the quantity and price match exactly ($29.50 each, $1,062.00), yet a towel is not clearly our rug, so I did not link the names. We found no warehouse count and no message agreeing to towels, so nothing is supported for payment until someone confirms what arrived.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
