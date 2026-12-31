@@ -47,6 +47,8 @@
   <p class="lead" id="exam-lead"></p>
   <div class="score" id="score"></div>
   <p class="under" id="exam-note"></p>
+  <h3>The same exam with bad scans</h3>
+  <p class="under" id="scans"></p>
   <h3>Every bill it stopped</h3>
   <p class="under">The AI read the page, looked at the emails and records it needed, and suggested what to do. It never says how much to pay. Code works that out. Open any of them.</p>
   <div class="cases" id="cases"></div>
@@ -56,7 +58,7 @@
   <h2>How it is built</h2>
   <div class="jobs">
     <div><h3>The AI reads and asks around</h3><p>It turns six very different invoices into the same data, and must name the line where it read each amount. Code checks that the number is on that line. When a bill looks wrong, a second job looks at orders, counts and emails, and suggests an action with its reason.</p></div>
-    <div><h3>Code does the money</h3><p>Matching, exchange rates, shared freight, duty, double-entry books. Every unit in the warehouse has a number, so a bill that arrives three weeks late corrects the exact orders that sold those units.</p></div>
+    <div><h3>Code does the money</h3><p>Matching, exchange rates, shared freight, duty, double-entry books. Every unit in the warehouse has a number, so a bill that arrives after the sale corrects the exact orders that sold those units.</p></div>
     <div><h3>A person decides</h3><p>Nothing odd is paid without a yes, each person has a limit, and a new bank account needs the owner. Each decision goes into a log that cannot be edited without breaking it.</p></div>
   </div>
   <div class="map" id="map"></div>

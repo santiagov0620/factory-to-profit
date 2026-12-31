@@ -75,7 +75,7 @@ export async function story(): Promise<Story> {
   }
   const pw = build(PLUG.seed, PLUG.plan), pdb = await Db.open(), pout = await outsiders()
   await setup(pdb, pw); await drive({ world: pw, db: pdb, out: pout, ai: standin(pw), desk: agreeable })
-  return { quarter: 'exam', orders, cases, result: sat.result, scans: read('results/scans'), books: await balances(db), plug: await ending(pdb), units: (await db.query('select sum(units)::int as n from lots'))[0]!.n }
+  return { quarter: 'exam', orders, cases, result: sat.result, scans: { before: read('results/scans-before'), after: read('results/scans'), fresh: read('results/fresh') }, books: await balances(db), plug: await ending(pdb), units: (await db.query('select sum(units)::int as n from lots'))[0]!.n }
 }
 import { goodCall } from '../exam/score.ts'
 import { productBySku } from '../src/world/catalog.ts'
