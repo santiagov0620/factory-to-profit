@@ -1,0 +1,82 @@
+{
+ "answers": {
+  "f7e627cdaa8c18aa5e40": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "2e2c4ffa521348bf5731": {
+   "step": "look",
+   "about": "PO-4105",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "35eea6181acb6ef2b141": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "cdcbab5b0dc5c46be5c7": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "132c4ac9dbb114da467d": {
+   "step": "look",
+   "about": "PO-4115",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "2a33bf55cfb18b0d94a5": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "The broker declared $673.20 under code 6911.10 but our goods are worth $612.00, so duty at 12% should be $73.44, not $80.78. Pay $222.20 instead of $229.54, as I found no message from us agreeing to the extra $7.34.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "5b2579db159f556ceba6": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "acf592bf99fd7afc0144": {
+   "step": "answer",
+   "about": "PO-4125",
+   "action": "pay_matched",
+   "why": "The oval tray is our 28 cm bread basket under the supplier's name, but 96 were billed and only 72 arrived, which the supplier admits in MSG-1081. Pay USD 711.60 instead of USD 790.80, leaving out USD 79.20 for the 24 missing pieces.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
