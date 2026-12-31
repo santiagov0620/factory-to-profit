@@ -1,0 +1,32 @@
+{
+ "answers": {
+  "4491abc93c56964cd62e": {
+   "step": "look",
+   "about": "QMHU-632708-2",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "b36ba94c1c62b6414e08": {
+   "step": "answer",
+   "about": "QMHU-632708-2",
+   "action": "pay_matched",
+   "why": "We booked 2 pallets at a quoted $429.00 for ocean freight, but the bill charges $739.00 for 4 pallets. I found no message where anyone at Quillmoor Home agreed to the extra $310.00, so pay only what the booking and quote support.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "1a11486a5b8de597284f": {
+   "step": "look",
+   "about": "PO-4126",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  }
+ },
+ "failed": {}
+}
