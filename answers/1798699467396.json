@@ -1,0 +1,217 @@
+{
+ "answers": {
+  "371e3c9aa3762d10ddfe": {
+   "step": "answer",
+   "about": "PO-4102",
+   "action": "pay_billed",
+   "why": "Dana Whitlock accepted EUR 5.74 for the 1 litre glass carafe on PO-4102 in writing on 5 June, and no later message takes it back. The price is the only difference the checks found, and the bank account matches the one on file.",
+   "proof": [
+    "MSG-1002"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "cee30c51fc63ddd5b623": {
+   "step": "look",
+   "about": "PO-4101",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "eb1374824fa8a4a3ac46": {
+   "step": "look",
+   "about": "PO-4104",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "27ffdf6000dbf73f5ebc": {
+   "step": "answer",
+   "about": "PO-4106",
+   "action": "pay_matched",
+   "why": "Dana accepted the new prices only for PO-4069, and for PO-4106 she just asked for the packing list. Pay the 84 throws at the ordered $14.60, which is $1,226.40 and $99.96 less than billed.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "1981bfd3911dd911eef9": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "messages"
+  },
+  "3e6cb5fa7ab6f500ac1f": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "01d6e6229b0462c0df28": {
+   "step": "answer",
+   "about": "PO-4114",
+   "action": "pay_matched",
+   "why": "The supplier billed the carafes at €5.61 instead of the agreed €5.20, and Dana Whitlock refused the new prices for this order in writing on 8 July (MSG-1047). At the agreed price, the 96 billed come to €499.20, which is €39.36 less than the bill.",
+   "proof": [
+    "MSG-1047"
+   ],
+   "names": [],
+   "tool": null
+  },
+  "da3d432e4078f53febbc": {
+   "step": "look",
+   "about": "PO-4113",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "fc5bb55a373a802f63c2": {
+   "step": "answer",
+   "about": "PO-4116",
+   "action": "pay_matched",
+   "why": "The \"oval tray rattan 28\" appears to be our 28 cm bread basket under the supplier's own name: it is the only product on the order, and the 132 pieces at $3.30 match our order and the warehouse count. The full $435.60 is supported, nothing has been billed for these goods yet, and the bank account is the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 6,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "969dbd9b558c206fffd3": {
+   "step": "answer",
+   "about": "QMHU-382568-0",
+   "action": "reject",
+   "why": "We never booked container QMHU-382568-0, and there are no emails or other bills about it. The 662.00 USD freight bill BM-44852 appears to belong to somebody else, so we do not owe it.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "c7dcb57f5f9e9b90f858": {
+   "step": "look",
+   "about": "PO-4118",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "supplier"
+  },
+  "33312d7601633969c04d": {
+   "step": "look",
+   "about": "PO-4117",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "f8b7d76dfd721ad5df72": {
+   "step": "answer",
+   "about": "PO-4121",
+   "action": "pay_matched",
+   "why": "Both prices are above our order, and the only sign of approval is the supplier's own note about a phone call, with no message from us to back it up. At the ordered prices the billed quantities come to €1,250.80, which is €121.62 less than the €1,372.42 billed; the bank account matches our file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "a7f08cc02d14ebd9c5fa": {
+   "step": "answer",
+   "about": "PO-4122",
+   "action": "pay_matched",
+   "why": "Both prices are above our order (salad bowl €11.82 against €11.20, espresso cup €2.42 against €2.30), and I found no message where anyone here agreed to that. Pay €1,192.80 instead of €1,257.60, which is €64.80 less; the bank account matches the one on file.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "2660a4db87954e1ab693": {
+   "step": "look",
+   "about": "PO-4123",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "55737565bcd2d969c7ff": {
+   "step": "answer",
+   "about": "QMHU-301282-6",
+   "action": "pay_matched",
+   "why": "Code 9405.21 pays 3.9%, but the broker charged 6.9%, so on 2,933.80 USD the duty should be 114.42 USD, not 202.43 USD (88.01 USD too much). We found no messages about this container, so nobody here agreed to the higher rate.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "de273ba41911a5ec5d35": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "aa212a776af8b511377c": {
+   "step": "answer",
+   "about": "QMHU-434843-1",
+   "action": "pay_matched",
+   "why": "The broker declared $2,338.36 but our goods are worth $2,125.78, so duty at 11.30% should be $240.21, not $264.23. I found no message agreeing to the extra $24.02 and no other bill for this container.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "af3c9fb7d3cb0e10b5fd": {
+   "step": "answer",
+   "about": "PO-4127",
+   "action": "pay_matched",
+   "why": "The unknown line, JR-B28 oval rattan tray 28, fits our 28 cm bread basket: same size, 216 pieces received and the agreed USD 3.30 each. With that name matched, our order supports the full USD 1,058.40, and the bank account is the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "b9332c6ac687f6fd1a9d": {
+   "step": "look",
+   "about": "PO-4127",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  },
+  "a5bfd9407dc6a1a9977c": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "Code 4602.12 pays 5%, so duty on 1,785.20 USD is 89.26, not the 205.30 billed at 11.5%. We found no message agreeing to the extra 116.04, so pay 89.26 and ask the broker to correct the entry.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "728c7faabd2328832b75": {
+   "step": "answer",
+   "about": "QMHU-314449-0",
+   "action": "pay_matched",
+   "why": "We booked 4 pallets at a quoted $686.00, but the bill charges $996.00 for 8, and I found no message agreeing to the change. Pay $971.00 (quoted freight plus the handling and delivery lines, which the checks did not flag), which is $310.00 less than billed.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  }
+ },
+ "failed": {}
+}
