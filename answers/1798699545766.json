@@ -1,0 +1,55 @@
+{
+ "answers": {
+  "002c7450ed4a5b0c1e6e": {
+   "step": "answer",
+   "about": "PO-4101",
+   "action": "pay_matched",
+   "why": "Pay €208.80 for the 144 tumblers, which match our order and the warehouse count. Line 11 (€854.40) is for lidded sugar bowls, which we did not order; the quantity and price match our smoked glass vases, but the product is different and the warehouse counted neither.",
+   "proof": [],
+   "names": [],
+   "tool": null
+  },
+  "8c29010055bd9780b254": {
+   "step": "answer",
+   "about": "PO-4104",
+   "action": "pay_matched",
+   "why": "The rattan tray line is clearly our 28 cm bread basket: 168 ordered, counted and billed, but at $3.51 instead of the agreed $3.30, so pay $554.40, which is $35.28 less than billed. Dana accepted the new prices on 3 June but took that back on 4 June (MSG-1011), and the bank account matches the one on file.",
+   "proof": [],
+   "names": [
+    {
+     "at": 7,
+     "sku": "BSK-BRD-28"
+    }
+   ],
+   "tool": null
+  },
+  "1fbe06985546252541f0": {
+   "step": "look",
+   "about": "PO-4112",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "receipt"
+  },
+  "ea29fca195c211f0f1a6": {
+   "step": "look",
+   "about": "PO-4111",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "papers"
+  },
+  "19379ad606c3ae2783d9": {
+   "step": "look",
+   "about": "PO-4125",
+   "action": null,
+   "why": null,
+   "proof": [],
+   "names": [],
+   "tool": "order"
+  }
+ },
+ "failed": {}
+}
