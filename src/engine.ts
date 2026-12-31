@@ -9,7 +9,7 @@ import type { Db, Q, Row } from './db.ts'
 import { plus } from './time.ts'
 
 export class Crash extends Error {}
-export class Busy extends Error {}
+export class Busy extends Error { override name = 'Busy' }
 class Suspend extends Error {
   until: string | null; signal: string | null
   constructor(until: string | null, signal: string | null) { super('waiting'); this.until = until; this.signal = signal }

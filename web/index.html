@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory to profit</title>
+<meta name="description" content="A system that reads factory paperwork, stops the bills that are wrong and works out what every order really earned, to the cent. Try it in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <p class="who">Factory to profit <span>by Santiago Vargas</span></p>
+  <nav><a href="#dollar">Follow a dollar</a><a href="#change">Change the invoice</a><a href="#plug">Pull the plug</a><a href="#exam">The exam</a><a href="https://github.com/santiagov0620/factory-to-profit">Code</a></nav>
+</header>
+<main>
+<section class="hero wrap" id="dollar">
+  <h1>A customer paid <b id="h-paid">$119.00</b>. What did we really earn?</h1>
+  <p class="lead">Quillmoor Home buys from six factories and sells online. This system reads the paperwork, stops the bills that are wrong, keeps the books, and answers that question for every order, to the cent. The company is invented. The engine is real.</p>
+  <div class="pick" id="orders" role="group" aria-label="Choose an order"></div>
+  <div class="bar" id="bar" role="group" aria-label="Where the money went"></div>
+  <div class="trail">
+    <div class="parts" id="parts"></div>
+    <div class="paperside"><p class="says" id="says"></p><div class="paper" id="paper" aria-live="polite"></div></div>
+  </div>
+</section>
+
+<section class="wrap" id="change">
+  <h2>Now be the factory. Change the invoice.</h2>
+  <p class="lead">We ordered 48 lamps at $18.50. Ask for more, bill lamps you did not send, or put in another bank account. The whole engine runs again on this page, with a real Postgres inside your browser.</p>
+  <div class="lab">
+    <form class="paper edit" id="bill" autocomplete="off"></form>
+    <div class="out" id="out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="dark" id="plug"><div class="wrap">
+  <h2>Pull the plug.</h2>
+  <p class="lead">A month of business is about to run: orders, bills, payments, a bank, an old ERP and an accounting app. Kill the program whenever you like, as many times as you like. The books must end the same, to the cent.</p>
+  <div class="plug">
+    <div class="machine" id="machine"><div class="lamp"><i></i><span id="state">Off</span><time id="clock"></time></div><ol id="feed"></ol></div>
+    <div class="side"><button id="go" class="big">Start the month</button><p id="note" class="note">The first start brings Postgres to your browser, about 5 MB.</p><dl id="counts"></dl><p id="verdict" class="verdict" hidden></p></div>
+  </div>
+</div></section>
+
+<section class="wrap" id="exam">
+  <h2>The exam</h2>
+  <p class="lead" id="exam-lead"></p>
+  <div class="score" id="score"></div>
+  <p class="under" id="exam-note"></p>
+  <h3>Every bill it stopped</h3>
+  <p class="under">The AI read the page, looked at the emails and records it needed, and suggested what to do. It never says how much to pay. Code works that out. Open any of them.</p>
+  <div class="cases" id="cases"></div>
+</section>
+
+<section class="wrap how" id="how">
+  <h2>How it is built</h2>
+  <div class="jobs">
+    <div><h3>The AI reads and asks around</h3><p>It turns six very different invoices into the same data, and must name the line where it read each amount. Code checks that the number is on that line. When a bill looks wrong, a second job looks at orders, counts and emails, and suggests an action with its reason.</p></div>
+    <div><h3>Code does the money</h3><p>Matching, exchange rates, shared freight, duty, double-entry books. Every unit in the warehouse has a number, so a bill that arrives three weeks late corrects the exact orders that sold those units.</p></div>
+    <div><h3>A person decides</h3><p>Nothing odd is paid without a yes, each person has a limit, and a new bank account needs the owner. Each decision goes into a log that cannot be edited without breaking it.</p></div>
+  </div>
+  <div class="map" id="map"></div>
+  <p class="under">Written in TypeScript on Postgres. The other systems are stand-ins that fail the way real ones do: they time out after doing the work, refuse too many calls, and the old ERP cuts names at 30 letters and has no way to say "you already sent me this".</p>
+</section>
+</main>
+<footer class="wrap"><p>Quillmoor Home, its factories, its people and its bills are invented. The answers of the AI were saved on the day of the exam and are played back here. Everything else on this page is computed while you watch.</p></footer>
+<script type="module" src="page.js"></script>
+</body>
+</html>

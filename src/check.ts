@@ -29,15 +29,18 @@ const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0)
 /** The AI must point at the line it read. If the number is not on that line, the reading is refused. */
 export function proof(kind: string, r: any, text: string[]): string[] {
   const bad: string[] = [], line = (n: number) => text[n - 1] ?? ''
-  const has = (n: number, amount: string, what: string) => { if (!digits(line(n)).includes(digits(cents(amount).toString()))) bad.push(`${what} ${amount} is not on line ${n}`) }
-  const anywhere = (v: string, what: string) => { if (!clean(text.join(' ')).includes(clean(v))) bad.push(`${what} ${v} is not on the page`) }
+  const numbers = (l: string) => (l.match(/\d[\d.,]*/g) ?? []).map(digits)
+  const on = (l: string, amount: string) => numbers(l).includes(digits(String(cents(amount))))
+  const has = (n: number, amount: string, what: string) => { if (!on(line(n), amount)) bad.push(`${what} ${amount} is not on line ${n}`) }
+  /** The same letters and digits in the same order, as a whole word. Spaces and dashes may differ. */
+  const anywhere = (v: string, what: string) => { const c = clean(v); if (!c || !new RegExp(`(?<![a-z0-9])${[...c].join('[^a-z0-9]*')}(?![a-z0-9])`).test(text.join('\n').toLowerCase())) bad.push(`${what} ${v} is not on the page`) }
   try {
     anywhere(r.number, 'number'); anywhere(kind === 'invoice' ? r.order : r.shipment, 'reference')
-    if (!text.some(t => digits(t).endsWith(digits(cents(r.total).toString())) || digits(t).includes(digits(cents(r.total).toString())))) bad.push(`total ${r.total} is not on the page`)
+    if (!text.some(t => on(t, r.total))) bad.push(`total ${r.total} is not on the page`)
     if (!/^\d{4}-\d\d-\d\d$/.test(r.date)) bad.push(`date ${r.date}`)
     if (kind === 'invoice') {
       anywhere(r.bank, 'account')
-      for (const x of r.lines) { has(x.at, x.amount, 'amount'); if (!digits(line(x.at)).includes(String(x.count))) bad.push(`count ${x.count} is not on line ${x.at}`); if (x.unit === 'carton' && !x.per_carton) bad.push(`line ${x.at} has cartons without their size`) }
+      for (const x of r.lines) { has(x.at, x.amount, 'amount'); if (!numbers(line(x.at)).includes(String(x.count))) bad.push(`count ${x.count} is not on line ${x.at}`); if (x.unit === 'carton' && !x.per_carton) bad.push(`line ${x.at} has cartons without their size`) }
     }
     if (kind === 'customs_entry') for (const x of r.lines) { has(x.at, x.value, 'value'); has(x.at, x.duty, 'duty'); if (!line(x.at).includes(x.code)) bad.push(`code ${x.code} is not on line ${x.at}`) }
     else for (const x of r.charges) has(x.at, x.amount, 'charge')

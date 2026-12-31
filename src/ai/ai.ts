@@ -9,7 +9,7 @@ export interface CaseFile { doc: string; kind: DocKind; ref: string; at: string;
 export type Tool = (name: string, about: string) => Promise<string>
 export interface Ai {
   read(page: Page, problems: string[]): Promise<Reading>
-  investigate(file: CaseFile, look: Tool): Promise<Proposal>
+  investigate(file: CaseFile, look: Tool): Promise<Proposal | null>
 }
 
 /** The rooms the investigator may enter. All of them are read only. */

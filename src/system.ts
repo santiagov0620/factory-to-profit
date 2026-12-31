@@ -58,17 +58,27 @@ export const receive = (db: Db, e: Event) => db.tx(async q => {
 
 /** Things that happen in the other systems, whether we are running or not. */
 export async function elsewhere(out: Outsiders, e: Event) {
-  if (e.type === 'edit') { if (e.side === 'erp') await out.erp.edit(e.sku, 'price', e.value, e.at); else out.store.edit(e.sku, e.field === 'price' ? { price: Number(e.value) } : { title: e.value }) }
-  if (e.type === 'payout') out.bank.receive(`IN-${e.id}`, e.at, e.banked, `STORE PAYOUT ${e.id}`)
-  if (e.type === 'bank') out.bank.receive(`IN-${e.id}`, e.at, e.amount, e.text)
+  if (e.type === 'edit') { if (e.side === 'erp') await out.erp.edit(e.sku, 'price', e.value, e.at); else await out.store.edit(e.sku, e.field === 'price' ? { price: Number(e.value) } : { title: e.value }) }
+  if (e.type === 'payout') await out.bank.receive(`IN-${e.id}`, e.at, e.banked, `STORE PAYOUT ${e.id}`)
+  if (e.type === 'bank') await out.bank.receive(`IN-${e.id}`, e.at, e.amount, e.text)
+}
+
+export function once(out: Outsiders) {
+  const seen = new Set<string>()
+  return async (e: Event) => { if (seen.has(e.id)) return; seen.add(e.id); await elsewhere(out, e) }
 }
 
 export type Desk = (db: Db, now: string) => Promise<void>
-export interface Drive { world: World; db: Db; out: Outsiders; ai: Ai; desk: Desk; chaos?: Chaos; /** Called after a crash, before the restart. */ onCrash?: () => void; until?: string; onMove?: (now: string, e: Event | null) => Promise<void> | void }
+export interface Drive {
+  /** Lets something happen in the other systems. It must happen once, even if a new program asks for it again. */ happen?: (e: Event) => Promise<void>
+  world: World; db: Db; out: Outsiders; ai: Ai; desk: Desk; chaos?: Chaos; /** Called after a crash, before the restart. */ onCrash?: () => void; until?: string
+  /** Where the clock was when an earlier program died. */ from?: string
+  /** False leaves out the nightly work with the bank, the ERP and the accounting app. */ nights?: boolean
+  onMove?: (now: string, e: Event | null) => Promise<void> | void }
 
 /** Plays the quarter from start to end. If the program dies, a new one starts and continues from the log. */
-export async function drive({ world, db, out, ai, desk, chaos = calm, onCrash, until, onMove }: Drive): Promise<{ crashes: number }> {
-  let now = world.events[0]!.at, crashes = 0
+export async function drive({ world, db, out, ai, desk, chaos = calm, onCrash, until, from, nights = true, onMove, happen = once(out) }: Drive): Promise<{ crashes: number }> {
+  let now = from ?? world.events[0]!.at, crashes = 0
   const clock = { now: () => now }, boot = () => new Engine(db, clock, flows(ai, out), chaos)
   let engine = boot()
   /** Repeats the work until it is done, however many times the program dies in the middle. */
@@ -77,8 +87,7 @@ export async function drive({ world, db, out, ai, desk, chaos = calm, onCrash, u
   }
   const settle = () => survive(async () => { do { await engine.drain(); await desk(db, now) } while (await engine.drain()) })
   const end = until ?? [plus(world.end, 1), plus(world.events.at(-1)!.at, 2)].sort()[1]!
-  const night = async () => { for (const kind of ['bank', 'sync', 'push']) await start(db, `${kind}/${day(now)}`, kind, {}); await settle() }
-  const happened = new Set<string>()
+  const night = async () => { if (nights) for (const kind of ['bank', 'sync', 'push']) await start(db, `${kind}/${day(now)}`, kind, {}); await settle() }
   let tick = day(now) + 'T23:00'
   /** Moves the clock, stopping for every appointment on the way. */
   const goto = async (t: string) => {
@@ -91,11 +100,13 @@ export async function drive({ world, db, out, ai, desk, chaos = calm, onCrash, u
     }
     now = t
   }
+  if (from) await settle()
   for (const e of world.events) {
     if (e.at > end) break
+    if (from && e.at < from) continue
     await goto(e.at)
     // Things happen once. The news about them can arrive any number of times.
-    if (!happened.has(e.id)) { happened.add(e.id); await elsewhere(out, e) }
+    await happen(e)
     await survive(() => { chaos.point(`before receiving ${e.id}`); return receive(db, e).then(() => chaos.point(`received ${e.id}, not confirmed`)) })
     await settle()
     await onMove?.(now, e)
